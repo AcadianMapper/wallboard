@@ -22,6 +22,7 @@ node sim/play-game.mjs <game id>         play a game once, save it and lock it
 node sim/play-season.mjs 1950            play every scheduled game that is not locked, in order
 node tools/build.mjs                     rebuild data/core.json after any change to content or data
 node tools/test.mjs                      check sums, locks, schedule rules and links
+node tools/test-board.mjs                check the 1951 board maker (`wallroom.html`)
 node tools/crawl.mjs http://localhost:8000   open every page at desktop and phone width (needs Playwright)
 ```
 
