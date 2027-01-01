@@ -19,7 +19,15 @@ In 1950 the [[Federal-Football-League|Federal Football League]] began play besid
 |-
 | '''Television''' || None || Rams and Redskins games<ref name="nfl50" />
 |-
-| '''Champion''' || ''Season in progress'' || Cleveland Browns
+| '''Champion''' || [[Louisville-Packets|Louisville Packets]] || Cleveland Browns
+|-
+| '''Title game''' || [[1950-FFL-Championship-Game|Louisville 34, Houston 28]] || Cleveland 30, Los Angeles 28<ref name="nflt">[https://en.wikipedia.org/wiki/1950_NFL_Championship_Game "1950 NFL Championship Game"]. ''Wikipedia''.</ref>
+|-
+| '''Title game crowd''' || 13,852 || 29,751<ref name="nflt" />
+|-
+| '''Winner's share''' || $301 || $1,113<ref name="nflt" />
+|-
+| '''Points per team per game''' || 20.9 || 22.9
 |}
 
 == Cities ==
@@ -27,6 +35,11 @@ The FFL put no team in an NFL city in its first year. Dressel's reasoning was th
 
 == Style of play ==
 NFL teams in 1950 averaged 22.9 points, 37.1 runs and 27.6 passes a game, completed 46.6 percent and threw 2.2 interceptions.<ref>[https://www.pro-football-reference.com/years/NFL/index.htm "NFL Season by Season Team Offense"]. ''Pro Football Reference''.</ref> Most used the T formation. In the FFL's opening game Buffalo ran the T, and Minneapolis ran the single wing that the University of Minnesota had won its championships with.
+
+Over its season the FFL ran a little more than the NFL and threw about as often. Its teams averaged 20.9 points, 38.9 runs and 27.5 passes a game, completed 45.4 percent and threw 2.2 interceptions.
+
+== Crowds ==
+The FFL's 40 games drew 443,876, an average of about 11,100. Only Buffalo regularly played to more than 15,000. The NFL's title game drew twice what the FFL's did, in colder weather, and its players were paid nearly four times as much for winning it.
 
 == References ==
 {{reflist}}

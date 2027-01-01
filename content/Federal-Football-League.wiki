@@ -7,6 +7,7 @@
 |Sport=American football
 |Founded=February 11, 1950, at the Hotel Lafayette, Buffalo, New York
 |Founder=[[August-Dressel|August Dressel]]
+|First champion=[[Louisville-Packets|Louisville Packets]] (1950)
 |First game=[[1950-FFL-opening-game|September 24, 1950]]
 |Teams=8 (1950)
 |Divisions=Eastern, Western
@@ -50,6 +51,17 @@ None of the eight cities had an NFL team in 1950.
 ''Main article: [[1950-FFL-season|1950 FFL season]]''
 
 Each club was given ten games over ten Sundays. The league opened on September 24, 1950, the afternoon that smoke from forest fires in western Canada turned the sky over Lake Erie black. In the [[1950-FFL-opening-game|game at Buffalo]] the Minneapolis Sawyers beat Dressel's own team, 16–14. Louisville, St. Louis and Houston won the other three games that Sunday.
+
+Houston finished 9–1 and Louisville 6–4. They met on December 10 for the first title, and Louisville won the [[1950-FFL-Championship-Game|championship game]] 34–28.
+
+All eight clubs completed the schedule and kept their bonds. Six lost money. Providence could not pay its players at the end of the season without a loan from the other seven.
+
+== Champions ==
+{| class="wikitable"
+! Season !! Champion !! Score !! Runner-up !! Played at
+|-
+| [[1950-FFL-season|1950]] || [[Louisville-Packets|Louisville Packets]] || [[1950-FFL-Championship-Game|34–28]] || [[Houston-Derrickmen|Houston Derrickmen]] || Houston
+|}
 
 == Rules ==
 The first rule book was 61 pages and followed the professional rules of the day, including the free substitution that the NFL made permanent the same year.<ref>[https://en.wikipedia.org/wiki/1950_NFL_season "1950 NFL season"]. ''Wikipedia''.</ref> Goal posts stood on the goal line. Kickoffs were from the 40.

@@ -1,0 +1,88 @@
+{
+ "away": "LOU",
+ "home": "HOU",
+ "seed": 1950121001,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 13,
+   "x": "The roughneck had climbed the derrick in a necktie."
+  },
+  {
+   "q": 1,
+   "before": 6,
+   "x": "Nell Garrity had come down by train and was sitting in the ninth row with a program folded to the blank side."
+  },
+  {
+   "q": 2,
+   "before": 11,
+   "x": "The Packets had brought the calliope's whistle on a length of pipe, and a boy was blowing it by mouth."
+  },
+  {
+   "q": 2,
+   "before": 5,
+   "x": "Dub Satterlee and Cordelia Pell had been put in the same box, with a sheriff between them as a joke."
+  },
+  {
+   "q": 3,
+   "before": 11,
+   "x": "The ropes at the north end had been moved back twice and were moving forward again."
+  },
+  {
+   "q": 3,
+   "before": 4,
+   "x": "Coach Creel had put down his pencil."
+  },
+  {
+   "q": 4,
+   "before": 11,
+   "x": "Orange paint from the derrick was on a good many Sunday coats."
+  },
+  {
+   "q": 4,
+   "before": 4,
+   "x": "The sun was behind the west stand, and nobody was leaving."
+  }
+ ],
+ "attendance": 13852,
+ "weather": "Clear and mild, high of 62 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "LOU": [],
+  "HOU": []
+ },
+ "post": "Title game",
+ "book": "Louisville-at-Houston-1950-12-10",
+ "article": "1950-FFL-Championship-Game",
+ "nickname": "Ladder Game"
+}

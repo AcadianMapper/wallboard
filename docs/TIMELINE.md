@@ -17,8 +17,13 @@ Check new material against this list. **Real** means it happened and has a sourc
 | Sep 24, 1950 | Ours, locked | First FFL game. Minneapolis 16, Buffalo 14 |
 | Sep 24, 1950 | Real | People in Detroit and Cleveland call police about the dark sky ([source](https://bulletin.cmos.ca/the-great-smoke-pall-of-1950-and-other-dark-days-that-have-blanketed-eastern-north-america/)) |
 | Sep 24, 1950 | Ours, locked | Louisville 29, Toledo 0. St. Louis 42, Providence 0. Houston 35, Kansas City 24 |
-| Nov 26, 1950 | Ours | Last Sunday of the FFL regular season |
-| Dec 10, 1950 | Ours | FFL title game |
+| Oct 29, 1950 | Ours, locked | Houston 69, Providence 21. Buffalo and Toledo play the league's first tie |
+| Nov 19, 1950 | Ours, locked | Louisville wins the East (while losing to Toledo), Houston the West |
+| Nov 24 to 27, 1950 | Real | Great Appalachian Storm. Louisville has its lowest November temperature ([source](https://en.wikipedia.org/wiki/Great_Appalachian_Storm_of_1950)) |
+| Nov 26, 1950 | Ours, locked | Last Sunday of the regular season. All 40 games played on the dates shown |
+| Dec 10, 1950 | Ours, locked | Title game at Houston. Louisville 34, Houston 28. No trophy existed, so Nell Garrity gave the winner its tag |
+| Dec 11, 1950 | Ours | Owners lend Providence $15,000 against its place on the board. Houston and St. Louis made money, the other six lost it |
+| Dec 24, 1950 | Real | Cleveland 30, Los Angeles 28 for the NFL title, 29,751 there ([source](https://en.wikipedia.org/wiki/1950_NFL_Championship_Game)) |
 | 1950s | Plan | The league nearly dies. Clubs fold and move |
 | 1960s | Plan | It fights the AFL for the same cities |
 | Dec 1993 | Real, then Plan | CBS loses the NFL to Fox ([source](https://en.wikipedia.org/wiki/NFL_on_Fox)) and bets on the FFL |
@@ -29,7 +34,8 @@ Check new material against this list. **Real** means it happened and has a sourc
 
 - That Civic Stadium had lights good enough for football in 1950.
 - That Parkway Field and Sportsman's Park were free on Sundays in October and November 1950. The NFL's Cardinals were in Chicago and the baseball clubs were done by October 1.
-- The sky over Toledo on September 24, 1950. Detroit and Cleveland, on either side, were both dark. The high haze at Providence and the 88 degrees at Houston are guesses from the region and the season.
+- The sky over Toledo on September 24, 1950. Detroit and Cleveland, on either side, were both dark. The high haze at Providence is a guess from the region. Houston's locked plays say 88 degrees; the weather bureau's high was 84, and the season article gives both.
+- Real daily weather for every 1950 game comes from NOAA's GHCN station files (highs, lows, rain and snow). The hour it rained is not known. Attendance, shares and club finances are ours.
 - Exact 1950 penalty yardages. The simulator uses 5 yards for offside, motion and defensive holding, and 15 for holding, clipping and roughing.
 
 ## Standing choices

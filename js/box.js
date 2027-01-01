@@ -83,6 +83,6 @@
     return bad;
   }
   // everything a box score page needs, from the plays
-  function summary(g) { const b = tally(g); return { ids: b.ids, n: g.plays.length, T: b.T, P: b.P, drives: b.drives, scoring: b.scoring.map(({ p, tm, pts, how, s }) => ({ q: p.q, t: p.e, tm, how, s, o: p.o, y: how === 'KR' || how === 'PR' || how === 'IR' ? p.ry : p.y, kd: p.kd, k: p.p.k, by: p.p.q, who: how === 'SF' ? p.p.q ?? p.p.r : pts === 6 ? scorer(p) : undefined, tk: p.p.t?.[0] })) }; }
+  function summary(g) { const b = tally(g); return { ids: b.ids, n: g.plays.length, T: b.T, P: b.P, drives: b.drives, scoring: b.scoring.map(({ p, tm, pts, how, s }) => ({ q: p.q, t: p.e, tm, how, s, o: p.o, y: how === 'KR' || how === 'PR' || how === 'IR' ? p.ry : how === 'FR' ? p.fum.y || 0 : p.y, kd: p.kd, k: p.p.k, by: p.p.q, who: how === 'SF' ? p.p.q ?? p.p.r : pts === 6 ? scorer(p) : undefined, tk: p.p.t?.[0] })) }; }
   root.Box = { summary, tally, drives, check, sec, mmss, elapsed, scorer };
 })(typeof window !== 'undefined' ? window : globalThis);

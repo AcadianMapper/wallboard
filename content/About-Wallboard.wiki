@@ -12,5 +12,7 @@ Each game is played out one play at a time by a simulator tuned to the professio
 The accounts of famous games are written by hand from the play-by-play.
 
 == What is here so far ==
-The founding of the league, the eight charter teams, the first schedule board, and one complete game: the opener of September 24, 1950. The seasons after that have not been played yet.
+The founding of the league, the eight charter teams and their 256 players, the first schedule board, and the whole 1950 season: 40 games and the championship game, with every play. The seasons after that have not been played yet.
+
+Temperatures, rain and snow on the day of each game are taken from the real daily records of the nearest weather station. Attendance, pay and club finances are invented.
 [[Category:Wallboard]]
