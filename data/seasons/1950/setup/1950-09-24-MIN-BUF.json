@@ -1,0 +1,101 @@
+{
+ "away": "MIN",
+ "home": "BUF",
+ "seed": 19500933,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   0.72
+  ],
+  [
+   20,
+   0.5
+  ],
+  [
+   80,
+   0.45
+  ],
+  [
+   112,
+   0.75
+  ],
+  [
+   125,
+   0.95
+  ],
+  [
+   140,
+   1
+  ]
+ ],
+ "colour": [
+  {
+   "q": 1,
+   "before": 13,
+   "x": "The lights had been on since the coin toss, and now they were needed."
+  },
+  {
+   "q": 1,
+   "before": 6,
+   "x": "The sky over the east end had gone the color of weak tea."
+  },
+  {
+   "q": 2,
+   "before": 13,
+   "x": "The public-address announcer told the crowd the darkness was smoke from forest fires in western Canada and asked everyone to stay seated."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Referee Ted Lasher stopped play to change to a white-painted ball."
+  },
+  {
+   "q": 2,
+   "before": 3,
+   "x": "Streetlights were burning on Jefferson Avenue outside the gate."
+  },
+  {
+   "q": 3,
+   "before": 12,
+   "x": "A band of yellow light had opened low in the southeast."
+  },
+  {
+   "q": 3,
+   "before": 4,
+   "x": "By now the far stands could be made out again."
+  },
+  {
+   "q": 4,
+   "before": 13,
+   "x": "The sun was back, pale and blue, and the crowd cheered it."
+  }
+ ],
+ "attendance": 21304,
+ "weather": "Smoke overhead, dark and cool, light wind",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "book": "Minneapolis-at-Buffalo-1950-09-24",
+ "article": "1950-FFL-opening-game"
+}

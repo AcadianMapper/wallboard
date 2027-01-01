@@ -1,0 +1,1 @@
+{"name":"wallboard","private":true,"type":"module","scripts":{"calibrate":"node sim/calibrate.mjs","build":"node tools/build.mjs","test":"node tools/test.mjs"}}

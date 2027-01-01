@@ -1,0 +1,15 @@
+{
+ "about": "Broadcast windows on the schedule board. A game's \"window\" names one of these ids and its \"carriers\" lists who airs it. Later years add rows with one carrier per window (for example a Sunday night or Thanksgiving window); the schedule makers still hang every game by hand.",
+ "windows": [
+  {
+   "id": "SUN",
+   "from": 1950,
+   "to": null,
+   "name": "Sunday afternoon",
+   "day": "Sunday",
+   "kickoff": "about 2:00 p.m. local",
+   "carrier": null,
+   "games": "all"
+  }
+ ]
+}

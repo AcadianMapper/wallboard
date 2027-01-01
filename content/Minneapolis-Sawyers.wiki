@@ -1,0 +1,34 @@
+{{title|Minneapolis Sawyers}}
+{{teambox|MIN|Founded=1950|Fight song="Down the Line"|Mascot=None|Depth=32}}
+The '''Minneapolis Sawyers''' are a professional American football team in Minneapolis, Minnesota, and a charter member of the [[Federal-Football-League|Federal Football League]]. They won the [[1950-FFL-opening-game|first game]] the league played.
+
+== History ==
+=== Founding ===
+Thorvald Aasgaard sold lumber. He came to the Hotel Lafayette meeting because [[August-Dressel|August Dressel]] had written that Buffalo would be glad to play Minneapolis at football "since there is no longer any contest in flour." Aasgaard kept the letter and had it framed for the visitors' dressing room.
+
+He hired Sig Brandvold, a high school coach who had played in the single wing at Minnesota in the 1930s and saw no reason to change. The university was still running it under Bernie Bierman.<ref>[https://en.wikipedia.org/wiki/Minnesota_Golden_Gophers_football "Minnesota Golden Gophers football"]. ''Wikipedia''.</ref> Most professional clubs had gone to the T formation, and Brandvold thought they would have forgotten how to stop anything else.
+
+=== 1950 ===
+The Sawyers fell behind 14–0 at Buffalo in the smoke and won 16–14 on [[Harlan-Lindqvist|Harlan Lindqvist]]'s 25-yard pass to [[Lowell-Crandall|Lowell Crandall]] with 1:04 to play.
+
+{{teamschedule|MIN|1950}}
+
+== Uniforms ==
+{{uniform|MIN}}
+Forest green with pale buff numerals and buff pants. Aasgaard had the green matched to the paint on his lumber trucks. The helmets are buff with a green stripe that the players put on themselves with tape.
+
+== Stadium ==
+Home games are at Nicollet Park, a small ballpark at Nicollet Avenue and Lake Street that has been home to baseball's Minneapolis Millers since 1896.<ref>[https://en.wikipedia.org/wiki/Nicollet_Park "Nicollet Park"]. ''Wikipedia''.</ref> The right-field wall is so close that one end zone finishes two feet short of it. Mattresses are hung there on Sundays.
+
+== Traditions ==
+Before each home game a log is cut in two at midfield with a two-man saw. The captains keep the halves of the log until the next home game and are expected to do something with them. [[Russ-Halloran|Russ Halloran]] has made a stool.
+
+== Roster ==
+{{roster|MIN}}
+
+== Depth chart ==
+{{depth|MIN}}
+
+== References ==
+{{reflist}}
+[[Category:Minneapolis Sawyers]] [[Category:FFL teams]] [[Category:Sports teams in Minneapolis]]

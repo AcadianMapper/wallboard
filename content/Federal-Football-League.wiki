@@ -1,0 +1,69 @@
+{{title|Federal Football League}}
+{{hat|"FFL" redirects here. For the older league it once tried to join, see [https://en.wikipedia.org/wiki/National_Football_League National Football League].}}
+{{infobox
+|title=Federal Football League
+|art=ffl
+|caption=League mark: a tin-rimmed grain-car tag, used since 1950
+|Sport=American football
+|Founded=February 11, 1950, at the Hotel Lafayette, Buffalo, New York
+|Founder=[[August-Dressel|August Dressel]]
+|First game=[[1950-FFL-opening-game|September 24, 1950]]
+|Teams=8 (1950)
+|Divisions=Eastern, Western
+|First commissioner=Harold Pease
+|Schedule maker=[[Nell-Garrity|Nell Garrity]] (from 1950)
+|Country=United States
+}}
+The '''Federal Football League''' ('''FFL''') is a professional American football league. It was founded in 1950 by [[August-Dressel|August Dressel]], a Buffalo grain broker, with eight teams in cities the National Football League had passed over. It was the smaller league for decades and overtook the NFL during the 2000s.
+
+The league is known for its [[Schedule-board|schedule board]]. Every FFL schedule has been made by hand, by people hanging tags on hooks, and the first board is older than the league itself.
+
+== Background ==
+The All-America Football Conference played four seasons against the NFL and gave up in December 1949. Cleveland, San Francisco and Baltimore were taken into the older league. Buffalo was not, although it had drawn better than the NFL average.<ref name="aafc">[https://en.wikipedia.org/wiki/Buffalo_Bills_(AAFC) "Buffalo Bills (AAFC)"]. ''Wikipedia''.</ref>
+
+Buffalo's supporters collected more than 15,000 season-ticket pledges, sold $175,000 in stock and applied on their own. The owners voted on January 20, 1950. Nine were in favor and four against, and the rule required all thirteen.<ref name="aafc" /> Dan Reeves of the Los Angeles Rams said it was "silly to vote in a new city without first having a good idea where my teams would be playing and when."<ref name="aafc" />
+
+== Founding ==
+Dressel had bought $5,000 of the stock. He was less angry about the vote than about the reason. His business was getting lake boats, elevators and rail cars to the same place on the same day, and he did not believe thirteen football teams were harder than that.
+
+He put the problem to [[Nell-Garrity|Nell Garrity]], the clerk who booked his boats. She asked for a sheet of plywood. In nine evenings she hung a complete season for eight teams that did not exist, in cities picked from the railway guide because their ballparks could be reached overnight and had no NFL team.<ref name="log">Garrity, Nell. ''Schedule Log'', vol. 1, entries for January 23 to February 1, 1950. Wall Room collection.</ref>
+
+Fourteen men and one woman were invited to the Hotel Lafayette on February 11. Seven came. The board was leaning against the wall with a bedsheet over it. Dressel pulled off the sheet, pointed to a hook and told each of them where his team would be on the last Sunday in October. All seven signed before supper.<ref name="minutes">Federal Football League. Minutes of the organizing meeting, February 11, 1950.</ref>
+
+Dressel had wanted to call it the Continental league. Cordelia Pell of Louisville said that sounded like a breakfast.<ref name="minutes" /> "Federal" was taken from the brass plate on the office across the hall from his.
+
+=== Terms ===
+* An entry fee of $10,000 and a $50,000 bond, forfeited by any club that failed to finish the season
+* A roster limit of 32, the same as the NFL's that summer<ref>[https://profootballarchives.com/nflrosterlimits.html "NFL Roster Limits"]. ''Pro Football Archives''. The NFL went to 33 on September 18, 1950.</ref>
+* Forty percent of each gate to the visiting club, after the park's share
+* No signing of a man under contract to an NFL club
+* Every club to play on the date shown on the board, "flood excepted"
+
+The last clause has been amended eleven times. The flood is still in it.
+
+== Charter teams ==
+{{teams}}
+
+None of the eight cities had an NFL team in 1950.
+
+== First season ==
+''Main article: [[1950-FFL-season|1950 FFL season]]''
+
+Each club was given ten games over ten Sundays. The league opened on September 24, 1950, the afternoon that smoke from forest fires in western Canada turned the sky over Lake Erie black. In the [[1950-FFL-opening-game|game at Buffalo]] the Minneapolis Sawyers beat Dressel's own team, 16–14.
+
+== Rules ==
+The first rule book was 61 pages and followed the professional rules of the day, including the free substitution that the NFL made permanent the same year.<ref>[https://en.wikipedia.org/wiki/1950_NFL_season "1950 NFL season"]. ''Wikipedia''.</ref> Goal posts stood on the goal line. Kickoffs were from the 40.
+
+== Schedule ==
+''Main article: [[Schedule-board|Schedule board]]''
+
+The NFL later turned to computers. The FFL did not. Schedules are made in a room with no windows, by a small group trained by the group before it, and are shown to the public once a year when a sheet is pulled off the board.
+
+== See also ==
+* [[FFL-and-NFL-in-1950|FFL and NFL in 1950]]
+* [[1950-FFL-schedule|1950 FFL schedule]]
+* [[List-of-FFL-teams|List of FFL teams]]
+
+== References ==
+{{reflist}}
+[[Category:Federal Football League]] [[Category:Professional American football leagues]] [[Category:Organizations established in 1950]]

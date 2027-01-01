@@ -1,0 +1,10 @@
+{
+"BUF":{"city":"Buffalo","nick":"Scoopers","div":"Eastern","slug":"Buffalo-Scoopers","c1":"#17365c","c2":"#e0a526","ink":"#ffffff","park":"Civic Stadium","cap":"36,500","owner":"August Dressel","coach":"Emmett Haggerty"},
+"LOU":{"city":"Louisville","nick":"Packets","div":"Eastern","slug":"Louisville-Packets","c1":"#7a1f2b","c2":"#efe3c8","ink":"#ffffff","park":"Parkway Field","owner":"Cordelia Pell","coach":"Dabney Rusk"},
+"PRO":{"city":"Providence","nick":"Anchors","div":"Eastern","slug":"Providence-Anchors","c1":"#0f6a73","c2":"#f4f1e8","ink":"#ffffff","park":"Brown Stadium","cap":"20,000","owner":"Sal Iannotti","coach":"Everett Coyle"},
+"TOL":{"city":"Toledo","nick":"Glaziers","div":"Eastern","slug":"Toledo-Glaziers","c1":"#3f7fb0","c2":"#1d1d1f","ink":"#ffffff","park":"Glass Bowl","cap":"12,800","owner":"Clement Riggs","coach":"Stu Wannamaker"},
+"HOU":{"city":"Houston","nick":"Derrickmen","div":"Western","slug":"Houston-Derrickmen","c1":"#1d1d1f","c2":"#d4601f","ink":"#ffffff","park":"Public School Stadium","cap":"14,500","owner":"R. L. \"Dub\" Satterlee","coach":"Hollis Creel"},
+"KC":{"city":"Kansas City","nick":"Drovers","div":"Western","slug":"Kansas-City-Drovers","c1":"#6b3f1d","c2":"#e9c98f","ink":"#ffffff","park":"Blues Stadium","cap":"17,476","owner":"Boyd Tunnell","coach":"Merle Stoddard"},
+"MIN":{"city":"Minneapolis","nick":"Sawyers","div":"Western","slug":"Minneapolis-Sawyers","c1":"#1f4d36","c2":"#e8dcc0","ink":"#ffffff","park":"Nicollet Park","owner":"Thorvald Aasgaard","coach":"Sig Brandvold"},
+"STL":{"city":"St. Louis","nick":"Rivermen","div":"Western","slug":"St-Louis-Rivermen","c1":"#53306b","c2":"#c9ccd1","ink":"#ffffff","park":"Sportsman's Park","owner":"Otto Vollmer","coach":"Lew Kassabaum"}
+}

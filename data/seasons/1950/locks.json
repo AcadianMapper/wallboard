@@ -1,0 +1,11 @@
+{
+ "1950-09-24-MIN-BUF": {
+  "sha256": "2acfd034adb4e4c2d9129b6848c70e7ae24d40f92a98b44700bc80132b451c0f",
+  "plays": 181,
+  "score": {
+   "BUF": 14,
+   "MIN": 16
+  },
+  "bytes": 13195
+ }
+}

@@ -1,0 +1,33 @@
+{{title|FFL and NFL in 1950}}
+In 1950 the [[Federal-Football-League|Federal Football League]] began play beside the National Football League, which had just absorbed three clubs of the All-America Football Conference. This article compares the two leagues in that year.
+
+== Comparison ==
+{| class="wikitable"
+! !! FFL !! NFL
+|-
+| '''Teams''' || 8 || 13<ref name="nfl50">[https://en.wikipedia.org/wiki/1950_NFL_season "1950 NFL season"]. ''Wikipedia''.</ref>
+|-
+| '''Season''' || First || 31st
+|-
+| '''Regular season''' || September 24 to November 26 || September 16 to December 10<ref name="nfl50" />
+|-
+| '''Games per team''' || 10 || 12
+|-
+| '''Roster limit''' || 32 || 32, then 33 from September 18<ref>[https://profootballarchives.com/nflrosterlimits.html "NFL Roster Limits"]. ''Pro Football Archives''.</ref>
+|-
+| '''Substitution''' || Free || Free (made permanent in 1950)
+|-
+| '''Television''' || None || Rams and Redskins games<ref name="nfl50" />
+|-
+| '''Champion''' || ''Season in progress'' || Cleveland Browns
+|}
+
+== Cities ==
+The FFL put no team in an NFL city in its first year. Dressel's reasoning was that his clubs could not win such a fight and that nobody else would be using the parks.
+
+== Style of play ==
+NFL teams in 1950 averaged 22.9 points, 37.1 runs and 27.6 passes a game, completed 46.6 percent and threw 2.2 interceptions.<ref>[https://www.pro-football-reference.com/years/NFL/index.htm "NFL Season by Season Team Offense"]. ''Pro Football Reference''.</ref> Most used the T formation. In the FFL's opening game Buffalo ran the T, and Minneapolis ran the single wing that the University of Minnesota had won its championships with.
+
+== References ==
+{{reflist}}
+[[Category:Federal Football League]] [[Category:1950 in American football]]

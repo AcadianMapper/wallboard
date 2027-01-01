@@ -1,0 +1,14 @@
+{{title|List of FFL teams}}
+This is a list of teams in the [[Federal-Football-League|Federal Football League]].
+
+== Charter teams (1950) ==
+{{teams}}
+
+== Team marks ==
+{{marks}}
+
+== Head-to-head records ==
+Each square gives the row team's record against the column team.
+
+{{h2h}}
+[[Category:FFL teams]] [[Category:Federal Football League]]

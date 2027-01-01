@@ -1,0 +1,33 @@
+{{title|1950 FFL season}}
+{{infobox
+|title=1950 FFL season
+|art=ffl
+|Dates=September 24 to November 26, 1950
+|Teams=8
+|Games per team=10
+|Title game=December 10, 1950
+|Opening game=[[1950-FFL-opening-game|Minneapolis 16, Buffalo 14]]
+|Next season=1951
+}}
+The '''1950 FFL season''' was the first season of the [[Federal-Football-League|Federal Football League]]. Eight teams in two divisions play ten games each. The division winners meet for the championship on December 10.
+
+{{note|This article covers the season through its opening game. Standings, leaders and records on this page are added up from the gamebooks and change as games are entered.}}
+
+== Preparation ==
+Clubs opened camp in the first week of August. About 600 men tried out for 256 places. They were college seniors the NFL had not drafted, service-team veterans, sandlot players and a good number who had simply read about it. No one under contract to an NFL club was signed.
+
+Pay ran from $4,200, the league minimum, to the $9,500 that Minneapolis gave [[Harlan-Lindqvist|Harlan Lindqvist]].
+
+== Standings ==
+{{standings 1950}}
+
+== Results ==
+{{results 1950}}
+
+== Statistical leaders ==
+{{leaders 1950}}
+
+== See also ==
+* [[1950-FFL-schedule|1950 FFL schedule]]
+* [[FFL-and-NFL-in-1950|FFL and NFL in 1950]]
+[[Category:1950 FFL season]] [[Category:FFL seasons]]

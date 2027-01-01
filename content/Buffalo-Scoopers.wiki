@@ -1,0 +1,50 @@
+{{title|Buffalo Scoopers}}
+{{teambox|BUF|Founded=1950|Fight song="Scoop 'Er In"|Mascot=None; a brewery horse named Duchess pulls the kicking tees out|Depth=32}}
+The '''Buffalo Scoopers''' are a professional American football team in Buffalo, New York. They are a charter member of the [[Federal-Football-League|Federal Football League]] and were its founder's own club. The name comes from the grain scoopers of the Buffalo waterfront, who shoveled out the holds of lake freighters.
+
+== History ==
+=== Founding ===
+[[August-Dressel|August Dressel]] kept the first franchise for himself and was the last of the eight owners to post his bond, having lent part of it to Providence. He offered $25 for a name. The winner was a nine-year-old from the First Ward whose father was a scooper, and she took it in movie passes.
+
+Coach Emmett Haggerty had won 61 games at two Buffalo high schools and had coached a Navy service team. He built the club from men who lived within a streetcar ride. Eleven of the first 32 came from Buffalo or a town that touches it.
+
+=== 1950 ===
+Buffalo opened the league at home to the [[Minneapolis-Sawyers|Minneapolis Sawyers]] on September 24. The Scoopers led 14–0 in the third quarter and lost 16–14 when [[Walt-Drozd|Walt Drozd]]'s 36-yard field goal try went right as time ran out. See [[1950-FFL-opening-game|1950 FFL opening game]].
+
+{{teamschedule|BUF|1950}}
+
+== Uniforms ==
+{{uniform|BUF}}
+Navy jerseys with wheat-gold shoulders, gold pants and a plain gold leather helmet. The dye ran in the first wash and the team wore a greenish gold in practice until October. There is only one set of jerseys, so the visiting club is asked to bring white.
+
+== Stadium ==
+The Scoopers play at [[Civic-Stadium|Civic Stadium]] on Jefferson Avenue.
+
+== Traditions ==
+=== The shovel ===
+A scooper's wooden shovel leans against the bench. After a win the men sign the blade. Equipment manager Ignatz "Iggy" Wozniak bought three shovels in August 1950 in case they filled one up. He returned one.
+
+=== The bell ===
+A retired tug's bell is rung from the east stand for each Buffalo score. In the dark of the first game the bellman could not see the field and rang it for a Minneapolis touchdown.
+
+== Roster ==
+{{roster|BUF}}
+
+== Depth chart ==
+{{depth|BUF}}
+
+== Staff ==
+{| class="wikitable"
+! Position !! Name !! Note
+|-
+| Head coach || Emmett Haggerty || Wears a bow tie on Sundays and nowhere else
+|-
+| Line coach || Steve Kosciuk || Former boilermaker, hard of hearing in the left ear
+|-
+| Trainer || Doc Pfeiffer || A veterinarian until 1947
+|-
+| Equipment manager || Iggy Wozniak || Keeps every broken chin strap in a pickle jar
+|-
+| Radio || Hap Delahunt || Calls games from a stool on the grandstand roof
+|}
+[[Category:Buffalo Scoopers]] [[Category:FFL teams]] [[Category:Sports teams in Buffalo, New York]]
