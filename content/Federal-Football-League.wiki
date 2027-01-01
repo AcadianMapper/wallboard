@@ -8,8 +8,9 @@
 |Founded=February 11, 1950, at the Hotel Lafayette, Buffalo, New York
 |Founder=[[August-Dressel|August Dressel]]
 |First champion=[[Louisville-Packets|Louisville Packets]] (1950)
+|Current champion=[[Buffalo-Scoopers|Buffalo Scoopers]] (1951)
 |First game=[[1950-FFL-opening-game|September 24, 1950]]
-|Teams=8 (1950)
+|Teams=8 (1951)
 |Divisions=Eastern, Western
 |First commissioner=Harold Pease
 |Schedule maker=[[Nell-Garrity|Nell Garrity]] (from 1950)
@@ -61,11 +62,17 @@ All eight clubs completed the schedule and kept their bonds. Six lost money. Pro
 
 All eight clubs came back in 1951, one of them on half a bond. The league held its [[1951-FFL-draft|first draft]], adopted a standard contract after the NFL signed Houston's [[Mack-Tillery|Mack Tillery]], and set pay between $4,000 and $9,500. Twenty men had gone into the service.
 
+''Main article: [[1951-FFL-season|1951 FFL season]]''
+
+Buffalo won the East and Minneapolis the West, after a tie with Houston and the league's first [[1951-FFL-Western-playoff|playoff]]. On December 9 Dressel's own club won the [[1951-FFL-Championship-Game|championship]], 35–14. Crowds grew a little. Five clubs lost money. At the winter meeting the owners voted to look for two more cities.
+
 == Champions ==
 {| class="wikitable"
 ! Season !! Champion !! Score !! Runner-up !! Played at
 |-
 | [[1950-FFL-season|1950]] || [[Louisville-Packets|Louisville Packets]] || [[1950-FFL-Championship-Game|34–28]] || [[Houston-Derrickmen|Houston Derrickmen]] || Houston
+|-
+| [[1951-FFL-season|1951]] || [[Buffalo-Scoopers|Buffalo Scoopers]] || [[1951-FFL-Championship-Game|35–14]] || [[Minneapolis-Sawyers|Minneapolis Sawyers]] || Buffalo
 |}
 
 == Rules ==
@@ -77,7 +84,7 @@ The first rule book was 61 pages and followed the professional rules of the day,
 The NFL later turned to computers. The FFL did not. Schedules are made in a room with no windows, by a small group trained by the group before it, and are shown to the public once a year when a sheet is pulled off the board.
 
 == See also ==
-* [[FFL-and-NFL-in-1950|FFL and NFL in 1950]]
+* [[FFL-and-NFL-in-1950|FFL and NFL in 1950]] and [[FFL-and-NFL-in-1951|in 1951]]
 * [[1950-FFL-schedule|1950 FFL schedule]]
 * [[1951-FFL-draft|1951 FFL draft]]
 * [[List-of-FFL-teams|List of FFL teams]]

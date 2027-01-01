@@ -35,6 +35,7 @@ node tools/crawl.mjs http://localhost:8000   open every page at desktop and phon
 - The September 24 opener was played with the simulator at commit `16ccaea`, before the 1950 rates were retuned. Its saved plays are the record. Do not expect its seed to give the same game now.
 - Later 1950 games were played at commit `163a139`, the title game at the commit after it. Seeds are the date plus the game's place on the board, so nobody picks them.
 - `data/seasons/<year>/cards.txt` holds each game's weather and hand-written asides. `stats.json` beside it is made by the build and fetched only by pages that show statistics.
+- In the locked game of September 23, 1951, at Buffalo, plays 107 and 116 (two missed extra points) have the same sentence. The test knows about that one. Any other long sentence used twice in a game fails.
 - New eras are added to `sim/eras.mjs`. An era is left alone once its season has been played.
 - Each year has its own `data/rosters/<year>-<club>.psv`. `data/moves/<year>.psv` lists every man who left a club before that season and `data/drafts/<year>.psv` the draft. The tests fail if a man disappears without a move. `data/money/<year>.json` holds ticket prices and costs; club accounts are worked out from attendance and the rosters.
 - A player keeps one page for his whole career, made from his name.

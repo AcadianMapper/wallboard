@@ -31,6 +31,13 @@ Check new material against this list. **Real** means it happened and has a sourc
 | Mar 31 to Apr 1, 1951 | Ours | Spring meeting, St. Louis. Standard contract with an option year. Pay from $4,000 to $9,500. A club may post half its bond as a promise, for Providence's sake. Men in the service keep their places |
 | Apr 10, 1951 | Real | Wage board puts a ceiling on baseball salaries ([source](https://api.thecrimson.com/article/1951/4/11/national-sports-pbbaseball-salaries-controlledb-pbaseball)) |
 | Early 1951 | Ours, **made by Jordan** | The 1951 schedule board, hung by hand and signed J. B. Three of six owners' letters granted. Do not rearrange |
+| Sep 23 to Nov 25, 1951 | Ours, locked | All 40 games played on the 1951 board. Buffalo wins the East 7–3. Houston and Minneapolis tie in the West 6–4 |
+| Nov 26, 1951 | Ours | Commissioner Pease tosses a half dollar. The playoff goes to Minneapolis |
+| Dec 2, 1951 | Ours, locked | First playoff. Minneapolis 35, Houston 16 |
+| Dec 9, 1951 | Ours, locked | Title game at Buffalo. Buffalo 35, Minneapolis 14 (the Hatbox Game) |
+| Dec 10, 1951 | Ours | Winter meeting. Buffalo, Houston and St. Louis made money, five lost it. Owners vote to look for two more clubs. A tied division now goes to a playoff on the field of the winner of the last meeting |
+| Dec 23, 1951 | Real | Rams 24, Browns 17, first coast-to-coast NFL title telecast, DuMont ([source](https://en.wikipedia.org/wiki/1951_NFL_Championship_Game)) |
+| Jan 19 and 24, 1952 | Real | Ted Collins gives up the New York Yanks. A Dallas group gets the players and a new NFL franchise, the Texans ([source](https://www.profootballhof.com/football-history/football-history/1940-1959/1952)) |
 | 1950s | Plan | The league nearly dies. Clubs fold and move |
 | 1960s | Plan | It fights the AFL for the same cities |
 | Dec 1993 | Real, then Plan | CBS loses the NFL to Fox ([source](https://en.wikipedia.org/wiki/NFL_on_Fox)) and bets on the FFL |

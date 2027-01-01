@@ -1,0 +1,44 @@
+{{title|FFL and NFL in 1951}}
+In 1951 the [[Federal-Football-League|Federal Football League]] played its second season beside a National Football League that had lost a team and gained a television audience. This article compares the two leagues in that year. For the year before, see [[FFL-and-NFL-in-1950|FFL and NFL in 1950]].
+
+== Comparison ==
+{| class="wikitable"
+! !! FFL !! NFL
+|-
+| '''Teams''' || 8 || 12<ref name="nfl51">[https://en.wikipedia.org/wiki/1951_NFL_season "1951 NFL season"]. ''Wikipedia''.</ref>
+|-
+| '''Season''' || Second || 32nd
+|-
+| '''Regular season''' || September 23 to November 25 || September 28 to December 16<ref name="nfl51" />
+|-
+| '''Games per team''' || 10 || 12
+|-
+| '''Roster limit''' || 32 || 33<ref>[https://profootballarchives.com/nflrosterlimits.html "NFL Roster Limits"]. ''Pro Football Archives''.</ref>
+|-
+| '''Television''' || None || Title game shown coast to coast, for a fee of $75,000<ref name="nfl51" />
+|-
+| '''Champion''' || [[Buffalo-Scoopers|Buffalo Scoopers]] || Los Angeles Rams
+|-
+| '''Title game''' || [[1951-FFL-Championship-Game|Buffalo 35, Minneapolis 14]] || Los Angeles 24, Cleveland 17<ref name="nflt">[https://en.wikipedia.org/wiki/1951_NFL_Championship_Game "1951 NFL Championship Game"]. ''Wikipedia''.</ref>
+|-
+| '''Title game crowd''' || 15,742 || 59,475<ref name="nflt" />
+|-
+| '''Winner's share''' || $250 || $2,108<ref name="nflt" />
+|-
+| '''Points per team per game''' || 23.5 || 21.9<ref name="pfr">[https://www.pro-football-reference.com/years/NFL/index.htm "NFL Season by Season Team Offense"]. ''Pro Football Reference''.</ref>
+|}
+
+== Style of play ==
+The FFL ran a little more than the NFL, threw a little less and scored more. Its teams averaged 39.8 runs and 26.4 passes a game, completed 46.4 percent and threw 2.2 interceptions. NFL teams averaged 37.5 runs and 27.0 passes, completed 46.7 percent and threw 2.0.<ref name="pfr" />
+
+== Players ==
+Two FFL players moved to the NFL before the season, [[Mack-Tillery|Mack Tillery]] and [[Orville-Kubena|Orville Kubena]], both from Houston. None came the other way. The standard contract that the FFL adopted in April was meant to see that it did not happen again.
+
+== Crowds and cities ==
+The FFL's 40 games drew 459,657, about 11,500 each. The gap at the top was wider than it had been the year before. The Rams and Browns played to almost four times as many people as Buffalo and Minneapolis, and the winners were paid eight times as much.
+
+At the other end the leagues were closer. The New York Yanks drew 37,268 to their four home games,<ref>[https://en.wikipedia.org/wiki/New_York_Yanks "New York Yanks"]. ''Wikipedia''.</ref> and Buffalo drew more than twice that to five. In January the Yanks were given up and their players went to a new club in Dallas.<ref>[https://www.profootballhof.com/football-history/football-history/1940-1959/1952 "1952"]. ''Pro Football Hall of Fame''.</ref> Baltimore had been without a team since 1950, and FFL owners had begun to say its name at meetings.
+
+== References ==
+{{reflist}}
+[[Category:Federal Football League]] [[Category:1951 in American football]]
