@@ -24,6 +24,7 @@ Check new material against this list. **Real** means it happened and has a sourc
 | Dec 10, 1950 | Ours, locked | Title game at Houston. Louisville 34, Houston 28. No trophy existed, so Nell Garrity gave the winner its tag |
 | Dec 11, 1950 | Ours | Owners lend Providence $15,000 against its place on the board. Houston and St. Louis made money, the other six lost it |
 | Dec 24, 1950 | Real | Cleveland 30, Los Angeles 28 for the NFL title, 29,751 there ([source](https://en.wikipedia.org/wiki/1950_NFL_Championship_Game)) |
+| Early 1951 | Ours, **made by Jordan** | The 1951 schedule board, hung by hand and signed J. B. Three of six owners' letters granted. Do not rearrange |
 | 1950s | Plan | The league nearly dies. Clubs fold and move |
 | 1960s | Plan | It fights the AFL for the same cities |
 | Dec 1993 | Real, then Plan | CBS loses the NFL to Fox ([source](https://en.wikipedia.org/wiki/NFL_on_Fox)) and bets on the FFL |

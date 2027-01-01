@@ -1,0 +1,53 @@
+{{title|1951 FFL schedule}}
+{{hat|This article is about the games. For the board they hang on, see [[Schedule-board|Schedule board]].}}
+The '''1951 FFL schedule''' was the second schedule of the [[Federal-Football-League|Federal Football League]] and the first that [[Nell-Garrity|Nell Garrity]] did not hang herself. It was made by an assistant who signed the log "J. B." and who is not otherwise identified in it. The same eight teams were given ten games each on ten Sundays, from September 23 to November 25, 1951.
+
+== The board ==
+{{board 1951}}
+
+Tap a tag to find both halves of a game. Dark tags are road games.
+
+== How it was made ==
+Garrity handed over the tags and the list of parks and went to sit in the chair kept for complaining owners. Each club was to meet the other three in its division twice, and the four in the other division once, on the field where they had not met in 1950.
+
+J. B. began with the first two Sundays, when baseball still had the parks in Louisville, Kansas City, Minneapolis and St. Louis, and got into trouble at once. On the first draft Buffalo, Providence and Toledo all had visitors on September 23, and the only clubs left without a game were Louisville and Houston. That game belonged in Louisville, which had baseball in it. The entry for the draft says only, "This is so hard."<ref name="log2">''Schedule Log'', vol. 2, entries for the 1951 board. Wall Room collection.</ref>
+
+Garrity's answer is written under it. "Everybody hangs that one. Move Kansas City."<ref name="log2" /> Kansas City went from Buffalo to Houston, Louisville took its place, and the rest of the board was up before anyone wanted lunch.
+
+The finished board breaks none of the unwritten rules, and there is no line drawn through anything.
+
+== Letters ==
+Six owners wrote to ask for something. Three of them got it.
+
+{| class="wikitable"
+! Owner !! Request !! Answer
+|-
+| [[August-Dressel|August Dressel]], Buffalo || Home on the first Sunday || Yes. Louisville, the champions, came
+|-
+| Sal Iannotti, Providence || Buffalo at Providence before the end of October, for the gate || Yes. October 14
+|-
+| Clement Riggs, Toledo || Buffalo at Toledo on the last Sunday || Yes. November 25
+|-
+| Cordelia Pell, Louisville || Houston on October 7, the first Sunday her park was free || No. It was hung on October 28
+|-
+| Dub Satterlee, Houston || No trip to Buffalo or Minneapolis in November || No. Minneapolis, November 18
+|-
+| Otto Vollmer, St. Louis || A home game on November 18, the Sunday before Thanksgiving || No. At Kansas City
+|}
+
+Satterlee had already been spared Buffalo, where his club was sent on October 21. He wrote back to say that he had asked about two places and been excused from one, and wished to know who J. B. was. The reply, on league paper, gave the date of the Minneapolis game again.
+
+== Notable games ==
+* '''Louisville at Buffalo, September 23.''' The champions opened on the road, as they had in 1950.
+* '''Houston at Louisville, October 28.''' The first meeting since the [[1950-FFL-Championship-Game|championship game]], and the only one on the board.
+* '''Toledo at Buffalo, November 11, and Buffalo at Toledo, November 25.''' The clubs had tied both of their games in 1950. Garrity is said to have asked whether J. B. wanted to hang a third tag in case.
+
+== Games by week ==
+{{weeks 1951}}
+
+== See also ==
+* [[1950-FFL-schedule|1950 FFL schedule]]
+
+== References ==
+{{reflist}}
+[[Category:FFL schedules]]
