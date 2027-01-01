@@ -36,3 +36,5 @@ node tools/crawl.mjs http://localhost:8000   open every page at desktop and phon
 - Later 1950 games were played at commit `163a139`, the title game at the commit after it. Seeds are the date plus the game's place on the board, so nobody picks them.
 - `data/seasons/<year>/cards.txt` holds each game's weather and hand-written asides. `stats.json` beside it is made by the build and fetched only by pages that show statistics.
 - New eras are added to `sim/eras.mjs`. An era is left alone once its season has been played.
+- Each year has its own `data/rosters/<year>-<club>.psv`. `data/moves/<year>.psv` lists every man who left a club before that season and `data/drafts/<year>.psv` the draft. The tests fail if a man disappears without a move. `data/money/<year>.json` holds ticket prices and costs; club accounts are worked out from attendance and the rosters.
+- A player keeps one page for his whole career, made from his name.

@@ -85,4 +85,15 @@ function fromStyle(s, players) {
     targets: Object.entries(s.to).map(([r, [v, ...routes]]) => [k(r), v, routes]), runCalls: s.calls, forms: { normal: s.forms[0], short: s.forms[1] }, defenses: calls(...s.def), kr: s.kr.map((r, i) => [k(r), [5, 4, 2][i]]), pr: s.pr.map((r, i) => [k(r), [5, 3, 2][i]]),
     cover: [DE, T_, k('FB2'), k('RLB'), DB, k('LLB'), E, G, k('RDH'), C2], blockers: [k('LDE'), k('RDE'), k('LDT'), k('RDT'), k('RDH')] };
 }
+// From 1951 on a club keeps last year's habits unless something is changed here. renumber: old jersey to new, for the two clubs set up by number.
+const num = (s, m, extra) => { const f = n => m[n] ?? n, two = l => l.map(([n, ...r]) => [f(n), ...r]); return { ...s, depth: Object.fromEntries(Object.entries(s.depth).map(([k, l]) => [k, l.map(f)])), passers: two(s.passers), runners: two(s.runners), targets: two(s.targets), kr: two(s.kr), pr: two(s.pr), cover: s.cover.map(f), blockers: s.blockers.map(f), ...extra }; };
+SETUP['1951-BUF'] = num(SETUP['1950-BUF'], { 17: 14, 39: 38, 84: 85, 85: 86, 74: 73, 63: 65, 89: 82, 47: 44 }, { passers: [[12, 84], [14, 16]] });
+SETUP['1951-MIN'] = num(SETUP['1950-MIN'], { 33: 34, 36: 30, 30: 39, 20: 24, 15: 18, 18: 16, 83: 89, 65: 63, 42: 41 }, { passers: [[40, 74], [34, 24], [30, 2]] });
+const change = (id, o) => { const s = STYLE[`1950-${id}`]; STYLE[`1951-${id}`] = { ...s, ...o }; };
+change('LOU', { passes: { QB: 82, QB2: 18 } });
+change('PRO', { passes: { LH: 64, LH2: 24, QB2: 9, FB: 3 }, run: { LH: 28, FB: 30, RH: 18, LH2: 12, FB2: 8, RH2: 4 } }); // Baldassari's work is divided
+change('TOL', { passes: { QB: 60, QB2: 40 } }); // Raczko and Overstreet
+change('HOU', { to: { ...STYLE['1950-HOU'].to, LE: [33, 'deep', 'middle'], RE: [23, 'middle', 'short'], RH: [17, 'deep', 'short'] } }); // Tillery gone
+change('KC', { passes: { QB: 74, QB2: 26 } });
+change('STL', { run: { LH: 31, FB: 28, LH2: 15, RH: 9, FB2: 7, RH2: 10 }, to: { ...STYLE['1950-STL'].to, LE: [28, 'short', 'middle'], RH2: [6, 'flat', 'deep'] } }); // room for Thibault
 export const team = (id, year) => { const players = roster(id, year), k = `${year}-${id}`; return { id, players, ...(SETUP[k] || fromStyle(STYLE[k], players)) }; };

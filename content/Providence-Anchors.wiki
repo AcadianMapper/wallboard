@@ -16,6 +16,19 @@ Five home games drew 32,567 people. Iannotti sold his interest in two of his own
 
 {{teamschedule|PRO|1950}}
 
+=== 1951 ===
+''See also: [[1951-FFL-off-season|1951 FFL off-season]]''
+
+Nobody was sure there would be a 1951. The club owed $49,000 and the league changed its bond rule in April so that the Anchors could stay. In June the players voted 27 to 3 to take less money.
+
+[[Gino-Baldassari|Gino Baldassari]]'s knee was finished and he went into the bakery. [[Armand-Thibault|Armand Thibault]] was sold. [[Duke-Carbone|Duke Carbone]] retired and was given a turkey, which was what he had been paid when he started. Coyle kept the box and gave Baldassari's place in it to [[Nick-Santoro|Nick Santoro]], a second-round draft choice from Cranston. Season tickets went on sale with a clam cake attached.
+
+{{newmen|1951|PRO}}
+
+{{moves|1951|PRO}}
+
+{{teamschedule|PRO|1951}}
+
 == Uniforms ==
 {{uniform|PRO}}
 Harbor green-blue and white. The anchors on the sleeves were sewn by Iannotti's aunts. Two are upside down and are worn by the tackles.
@@ -46,6 +59,8 @@ Coyle taught the Notre Dame box he had played against in the 1920s. The quarterb
 | Trainer || Dr. Amedeo Rossi || A dentist
 |-
 | Equipment manager || Concetta Iannotti || One of the aunts
+|-
+| Ticket manager || [[Nate-Perlman|Nate Perlman]] || A guard until 1951; owns a ten-dollar share
 |-
 | Radio || Burt Sayles || Works from a window of the gymnasium
 |}

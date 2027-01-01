@@ -14,6 +14,19 @@ The Rivermen lost both games to Houston, by seven and by eight points. They allo
 
 {{teamschedule|STL|1950}}
 
+=== 1951 ===
+''See also: [[1951-FFL-off-season|1951 FFL off-season]]''
+
+St. Louis made $1,400. Vollmer had the figure checked and then put it in a frame in the brewery.
+
+He spent it, and more, on [[Armand-Thibault|Armand Thibault]], who cost $3,500 and [[Frankie-Gallo|Frankie Gallo]]. Almost everyone who mattered came back, and Kassabaum has most of a team that lost four games, two of them to Houston by eight points or fewer. [[Hubie-Franks|Hubie Franks]] stopped playing and became the passing coach, with a stopwatch of his own.
+
+{{newmen|1951|STL}}
+
+{{moves|1951|STL}}
+
+{{teamschedule|STL|1951}}
+
 == Uniforms ==
 {{uniform|STL}}
 Purple and silver gray. Vollmer fitted the players for shoes himself.
@@ -44,6 +57,8 @@ Kassabaum's offense is a T with a halfback in motion and short throws made on a 
 | Trainer || Doc Hennessy || Worked for a circus
 |-
 | Equipment manager || Alma Vollmer || The owner's sister; rotates the shoes
+|-
+| Passing coach || [[Hubie-Franks|Hubie Franks]] || Quarterback in 1950; given the third stopwatch
 |-
 | Radio || Gil Tremaine || Signs off on the second
 |}

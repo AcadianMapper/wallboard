@@ -1,0 +1,9 @@
+{"park":0.15,"visitor":0.4,"clubs":{
+"BUF":{"ticket":2.85,"other":28000,"costs":52000},
+"LOU":{"ticket":3.2,"other":20000,"costs":46000},
+"PRO":{"ticket":2.75,"other":9000,"costs":36000},
+"TOL":{"ticket":3,"other":16000,"costs":34000},
+"HOU":{"ticket":3.9,"other":42000,"costs":56000},
+"KC":{"ticket":3,"other":18000,"costs":45000},
+"MIN":{"ticket":3.2,"other":14000,"costs":50000},
+"STL":{"ticket":3.6,"other":30000,"costs":44000}}}

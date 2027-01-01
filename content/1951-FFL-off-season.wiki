@@ -1,0 +1,68 @@
+{{title|1951 FFL off-season}}
+The '''1951 FFL off-season''' ran from December 1950 to the opening of camps in August 1951. It was the first the [[Federal-Football-League|Federal Football League]] had been through. Six of the eight clubs had lost money, the Army and the reserves took 20 men, and the league's best player left for the NFL because of a clause nobody in Houston had typed.
+
+All eight clubs came back. Fifty-seven of the 256 men on the 1950 rosters did not return to the same team, and nine of those changed clubs inside the league.
+
+== Background ==
+China entered the war in Korea in the last weeks of the 1950 season. National Guard divisions and individual reservists were called up through the winter. The NFL was losing men the same way.<ref>[https://www.profootballhof.com/news/football-and-america-the-korean-war/ "Football and America: The Korean War"]. ''Pro Football Hall of Fame''.</ref>
+
+On January 18, 1951, Abraham Watner handed the Baltimore Colts and their player contracts back to the NFL for $50,000. The players went into that year's NFL draft.<ref>[https://www.profootballhof.com/football-history/football-history/1940-1959/1951 "1951"]. ''Pro Football Hall of Fame''.</ref> The NFL was down to 12 teams, and a city that had supported one was without it. [[August-Dressel|August Dressel]] asked for the train times to Baltimore. Nothing more was done that year.
+
+== Money ==
+Only Houston and St. Louis had taken in more than they spent in 1950, and St. Louis by $1,400. The eight clubs together lost about $274,000.
+
+{{money 1950}}
+
+''Gate figures are after the park's 15 percent. The visiting club took 40 percent of what was left. The championship game is not included.''
+
+=== Providence ===
+The Anchors lost $78,400. Sal Iannotti had covered it with what remained of the bond subscriptions, the sale of two shares in clam boats, $15,000 from the other owners and a bank note of $34,000 with the club's league bond behind it. The rules required the bond to be whole by April 1.
+
+It was not. At the spring meeting in St. Louis, Clement Riggs moved that any club be allowed to post half its bond in cash and half in a promise. Dub Satterlee asked whether they were speaking of any club in particular. The motion passed six votes to two, with Houston and Kansas City against.<ref name="minutes">Federal Football League. Minutes of the spring meeting, March 31 and April 1, 1951.</ref>
+
+Iannotti then asked his players to give back a little. They voted in the gymnasium on June 3, 27 to 3, and most of them took cuts of $100 or $200. Two men were at sea and could not be asked. [[Armand-Thibault|Armand Thibault]] had been sold in February for $3,500, and the bank had that the same week.
+
+== The contract ==
+League rules did not say what a player's contract had to contain. Seven clubs used a form copied from baseball, which gave the club an option on the man's services for another year. Houston's had been typed in the office of Satterlee's drilling-mud company, from memory.
+
+[[Mack-Tillery|Mack Tillery]], voted the best player in the league, read his in January and found that it stopped on December 31. He signed with the Chicago Cardinals of the NFL on March 9. Three days later [[Orville-Kubena|Orville Kubena]], the all-league tackle, signed with the New York Yanks. Satterlee offered each of them more money by telegram, and then, by a second telegram, an oil lease.
+
+The other owners were sympathetic until they had looked at their own. At the spring meeting they adopted a standard contract with an option year, two pages long, written by Cordelia Pell and read aloud by her twice.<ref name="minutes" /> Coach Hollis Creel's only recorded remark was that he had written Tillery 11 letters to get him and none to keep him.
+
+They were the first men the FFL lost to the NFL.
+
+== Pay ==
+Federal wage controls were put on baseball salaries in April, which held the best-paid stars to what was being paid in 1950.<ref>[https://api.thecrimson.com/article/1951/4/11/national-sports-pbbaseball-salaries-controlledb-pbaseball "Baseball Salaries Controlled"]. ''The Harvard Crimson'', April 11, 1951.</ref> Nobody in the FFL could say whether football was covered. The owners decided that it was. No man was to be paid more than $9,500, which was what [[Harlan-Lindqvist|Harlan Lindqvist]] had made in 1950, or less than $4,000, which was what [[Parker-Gould|Parker Gould]] had.
+
+[[Travis-Kinchloe|Travis Kinchloe]] was raised to the limit and Lindqvist stayed at it. [[Bull-Hostetter|Bull Hostetter]] got $8,900 for leading the league in rushing.
+
+{{toppay 1951}}
+
+{{payrolls 1951}}
+
+== Called up ==
+The 47th Division of the National Guard, from Minnesota and North Dakota, went into federal service in January 1951. It was sent to Camp Rucker, Alabama, and used to train and supply replacements.<ref>[https://mn.gov/mnng/about-us/history/minnesota-national-guard-milestones.jsp "Minnesota National Guard Milestones"]. ''Minnesota National Guard''; [https://en.wikipedia.org/wiki/47th_Infantry_Division_(United_States) "47th Infantry Division"]. ''Wikipedia''.</ref> Three Sawyers went with it: [[Gus-Halvorsen|Gus Halvorsen]], who had run for 508 yards, [[Stan-Urban|Stan Urban]] and [[Rollie-Wendt|Rollie Wendt]]. Coach Sig Brandvold drove them to the armory. Their stools were left on the sideline at Nicollet Park.
+
+Louisville lost [[Sterling-Moody|Sterling Moody]] to the Marines, and every club lost somebody. The owners agreed that a man in the service would stay on his club's list and have his place, at his old pay, when he came home.<ref name="minutes" />
+
+== Draft ==
+''Main article: [[1951-FFL-draft|1951 FFL draft]]''
+
+The league held its first draft in Louisville on January 27. It ran four rounds and took an hour and ten minutes. Twenty-six of the 32 men chosen signed.
+
+== Trades ==
+* Houston sent [[Jess-Overstreet|Jess Overstreet]], who had thrown 25 passes all year, to Toledo for [[Benny-Szabo|Benny Szabo]] and a case of spark plugs. The plugs had been put in by Riggs to close the matter and were the only part of the deal both sides were sure about.
+* Providence sent Thibault to St. Louis for $3,500 and [[Frankie-Gallo|Frankie Gallo]].
+* Louisville and Minneapolis traded [[Junius-Tate|Junius Tate]] and [[Harry-Zeman|Harry Zeman]], and both men wrote to ask who had thought of it.
+* Louisville sold [[Lucian-Faircloth|Lucian Faircloth]] to Providence for $750 in two parts.
+
+== All moves ==
+{{moves 1951}}
+
+== See also ==
+* [[1950-FFL-season|1950 FFL season]]
+* [[1951-FFL-schedule|1951 FFL schedule]]
+
+== References ==
+{{reflist}}
+[[Category:FFL seasons]] [[Category:1951 FFL season]]

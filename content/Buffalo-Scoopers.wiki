@@ -17,6 +17,19 @@ The crowds were the largest in the league and averaged 16,949. Dressel said at t
 
 {{teamschedule|BUF|1950}}
 
+=== 1951 ===
+''See also: [[1951-FFL-off-season|1951 FFL off-season]]''
+
+Buffalo lost $15,100 on the best crowds in the league, and Dressel said he had lost more than that on a wet barge. He paid [[Walt-Drozd|Walt Drozd]] $8,000 and otherwise spent the winter on the line, where [[Otto-Kranz|Otto Kranz]] takes over from [[Ed-Wysocki|Ed Wysocki]] at left tackle.
+
+[[Len-Sobczak|Len Sobczak]] kept his job after 30 interceptions. Haggerty drafted a local boy, [[Teddy-Wolanin|Teddy Wolanin]], and put his locker next to Sobczak's. [[Dutch-Ebersole|Dutch Ebersole]] retired on December 20 and was back at work on the 21st as backfield coach.
+
+{{newmen|1951|BUF}}
+
+{{moves|1951|BUF}}
+
+{{teamschedule|BUF|1951}}
+
 == Uniforms ==
 {{uniform|BUF}}
 Navy jerseys with wheat-gold shoulders, gold pants and a plain gold leather helmet. The dye ran in the first wash and the team wore a greenish gold in practice until October. There is only one set of jerseys, so the visiting club is asked to bring white.
@@ -48,6 +61,8 @@ A retired tug's bell is rung from the east stand for each Buffalo score. In the 
 | Trainer || Doc Pfeiffer || A veterinarian until 1947
 |-
 | Equipment manager || Iggy Wozniak || Keeps every broken chin strap in a pickle jar
+|-
+| Backfield coach || [[Dutch-Ebersole|Dutch Ebersole]] || Since 1951; did not change lockers
 |-
 | Radio || Hap Delahunt || Calls games from a stool on the grandstand roof
 |}

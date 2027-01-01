@@ -24,6 +24,12 @@ Check new material against this list. **Real** means it happened and has a sourc
 | Dec 10, 1950 | Ours, locked | Title game at Houston. Louisville 34, Houston 28. No trophy existed, so Nell Garrity gave the winner its tag |
 | Dec 11, 1950 | Ours | Owners lend Providence $15,000 against its place on the board. Houston and St. Louis made money, the other six lost it |
 | Dec 24, 1950 | Real | Cleveland 30, Los Angeles 28 for the NFL title, 29,751 there ([source](https://en.wikipedia.org/wiki/1950_NFL_Championship_Game)) |
+| Jan 16, 1951 | Ours on a real event | Halvorsen, Urban and Wendt called up with the 47th Division (Minnesota and North Dakota Guard, federalized in January 1951: [source](https://mn.gov/mnng/about-us/history/minnesota-national-guard-milestones.jsp)). The day is from memory, the month is sourced |
+| Jan 18, 1951 | Real | Watner returns the Baltimore Colts to the NFL for $50,000. NFL draft opens in Chicago. Guards, tackles and centers may no longer catch passes ([source](https://www.profootballhof.com/football-history/football-history/1940-1959/1951)) |
+| Jan 27, 1951 | Ours | First FFL draft, Louisville. Four rounds, 26 of 32 signed |
+| Mar 9 and 12, 1951 | Ours | Tillery signs with the Chicago Cardinals, Kubena with the New York Yanks. Real NFL results are not changed by it |
+| Mar 31 to Apr 1, 1951 | Ours | Spring meeting, St. Louis. Standard contract with an option year. Pay from $4,000 to $9,500. A club may post half its bond as a promise, for Providence's sake. Men in the service keep their places |
+| Apr 10, 1951 | Real | Wage board puts a ceiling on baseball salaries ([source](https://api.thecrimson.com/article/1951/4/11/national-sports-pbbaseball-salaries-controlledb-pbaseball)) |
 | Early 1951 | Ours, **made by Jordan** | The 1951 schedule board, hung by hand and signed J. B. Three of six owners' letters granted. Do not rearrange |
 | 1950s | Plan | The league nearly dies. Clubs fold and move |
 | 1960s | Plan | It fights the AFL for the same cities |
@@ -41,5 +47,8 @@ Check new material against this list. **Real** means it happened and has a sourc
 
 ## Standing choices
 
-- All 256 players on the eight 1950 rosters are fictional, and so are the coaches and staff. Names were compared with a list of NFL players since 1974. Older names were not checked against a list. Real players may sign later where it is plausible.
+- All 304 players on the 1950 and 1951 rosters are fictional, and so are the coaches and staff. Names were compared with a list of NFL players since 1974. Older names were not checked against a list. Real players may sign later where it is plausible.
 - No real person is given an invented quote, crime or scandal.
+- Real men named in the 1951 FFL draft (Rote, Gain, Williams, McFadin, Sulima, Bruno) were only chosen. None signs, and nothing is said of them beyond the public record.
+- Men who go to the NFL keep a page here. What they do there is not written until it is needed, and real NFL results stay as they were.
+- Whether the 1951 wage ceiling covered football is not known. The article says the owners did not know either.

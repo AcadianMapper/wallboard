@@ -14,3 +14,5 @@ export const ERAS = {
     runPlayClock: [25, 37], incClock: [5, 8]
   }
 };
+// 1951: the same game. The NFL's new bar on linemen catching passes changes nothing here, since no lineman is ever thrown to.
+ERAS[1951] = ERAS[1950];

@@ -4,7 +4,7 @@
 == What is real ==
 The world around the league is the real one. Events before February 1950 follow the historical record: the end of the All-America Football Conference, Buffalo's failed bid, the 9–4 vote, and the stadiums and cities as they stood. The smoke that darkened Buffalo on September 24, 1950, also happened. Articles give sources for these facts.
 
-Real people appear only for things they did or said on the record. Every FFL owner, coach, player, official and broadcaster is made up, and any likeness to a real person is an accident.
+Real people appear only for things they did or said on the record. Every FFL owner, coach, player, official and broadcaster is made up, and any likeness to a real person is an accident. Two invented players sign with real NFL clubs in 1951, and six real college players are named in the 1951 FFL draft because they were high NFL choices. None of the six plays in this league.
 
 == How the games are made ==
 Each game is played out one play at a time by a simulator tuned to the professional football of its year. Every play is saved. Scores, box scores, player statistics, standings and records are added up from those plays and are never typed in. Once a game is final it is locked and is not played again.
@@ -12,7 +12,7 @@ Each game is played out one play at a time by a simulator tuned to the professio
 The accounts of famous games are written by hand from the play-by-play.
 
 == What is here so far ==
-The founding of the league, the eight charter teams and their 256 players, the first schedule board, and the whole 1950 season: 40 games and the championship game, with every play. The seasons after that have not been played yet.
+The founding of the league, the eight charter teams and their 256 players, the first schedule board, and the whole 1950 season: 40 games and the championship game, with every play. The 1951 rosters, draft and schedule are in. Its games have not been played yet.
 
 Temperatures, rain and snow on the day of each game are taken from the real daily records of the nearest weather station. Attendance, pay and club finances are invented.
 [[Category:Wallboard]]
