@@ -1,0 +1,65 @@
+{
+ "away": "KC",
+ "home": "HOU",
+ "seed": 1950092404,
+ "firstReceiver": "KC",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "It was 88 degrees and the Drovers' brown wool had already gone dark."
+  },
+  {
+   "q": 1,
+   "before": 5,
+   "x": "The ice wagon made the first of five trips to the visitors' bench."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Dub Satterlee had moved from his box to the sideline and then a little onto the field."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "The Kansas City trainer was putting ice in helmets."
+  },
+  {
+   "q": 4,
+   "before": 12,
+   "x": "The shade from the west stand had reached the Houston bench and stopped there."
+  },
+  {
+   "q": 4,
+   "before": 4,
+   "x": "Men in the stands had taken off their shirts and been asked to put them on."
+  }
+ ],
+ "attendance": 13874,
+ "weather": "Clear and hot, 88 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "book": "Kansas-City-at-Houston-1950-09-24",
+ "kickoff": "2:00 p.m. CST"
+}

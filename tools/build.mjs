@@ -11,6 +11,7 @@ for (const [s, e] of Object.entries(index)) if (e.k === 'Player') { const c = `$
 const locks = js('data/seasons/1950/locks.json');
 for (const id of Object.keys(locks)) {
   const g = JSON.parse(zlib.gunzipSync(fs.readFileSync(`${root}data/seasons/1950/games/${id}.json.gz`))), b = Box.tally(g), { seed, light, colour, firstReceiver, ...meta } = js(`data/seasons/1950/setup/${id}.json`);
+  meta.kickoff ??= schedule[id.slice(0, 4)].weeks.flatMap(w => w.games).find(g => g.id === id).kickoff; if (id === '1950-09-24-MIN-BUF') meta.nickname = 'Smoke Game';
   games[id] = { ids: b.ids, n: g.plays.length, meta, T: b.T, P: Object.fromEntries(Object.entries(b.P).map(([k, p]) => [k, p])), drives: b.drives.map(({ last, ...d }) => d), scoring: b.scoring.map(({ p, tm, pts, how, s }) => ({ q: p.q, t: p.e, tm, how, s, o: p.o, y: how === 'KR' || how === 'PR' || how === 'IR' ? p.ry : p.y, kd: p.kd, k: p.p.k, by: p.p.q, who: how === 'SF' ? p.p.q ?? p.p.r : pts === 6 ? Box.scorer(p) : undefined, tk: p.p.t?.[0] })) };
   index[meta.book] = { t: `${teams[meta.away].city} at ${teams[meta.home].city}, ${id.slice(0, 10)}`, k: 'Gamebook', d: `All ${g.plays.length} plays, drive chart and box score` };
 }

@@ -15,6 +15,8 @@ Check new material against this list. **Real** means it happened and has a sourc
 | Sep 18, 1950 | Real | NFL roster limit goes from 32 to 33 ([source](https://profootballarchives.com/nflrosterlimits.html)) |
 | Sep 24, 1950 | Real | Smoke from the Chinchaga fire darkens Buffalo from about 2 to 4 p.m. ([source](https://burchfieldpenney.org/about/news/article:09-24-2014-12-00am-the-day-the-sun-disappeared/)) |
 | Sep 24, 1950 | Ours, locked | First FFL game. Minneapolis 16, Buffalo 14 |
+| Sep 24, 1950 | Real | People in Detroit and Cleveland call police about the dark sky ([source](https://bulletin.cmos.ca/the-great-smoke-pall-of-1950-and-other-dark-days-that-have-blanketed-eastern-north-america/)) |
+| Sep 24, 1950 | Ours, locked | Louisville 29, Toledo 0. St. Louis 42, Providence 0. Houston 35, Kansas City 24 |
 | Nov 26, 1950 | Ours | Last Sunday of the FFL regular season |
 | Dec 10, 1950 | Ours | FFL title game |
 | 1950s | Plan | The league nearly dies. Clubs fold and move |
@@ -27,6 +29,7 @@ Check new material against this list. **Real** means it happened and has a sourc
 
 - That Civic Stadium had lights good enough for football in 1950.
 - That Parkway Field and Sportsman's Park were free on Sundays in October and November 1950. The NFL's Cardinals were in Chicago and the baseball clubs were done by October 1.
+- The sky over Toledo on September 24, 1950. Detroit and Cleveland, on either side, were both dark. The high haze at Providence and the 88 degrees at Houston are guesses from the region and the season.
 - Exact 1950 penalty yardages. The simulator uses 5 yards for offside, motion and defensive holding, and 15 for holding, clipping and roughing.
 
 ## Standing choices

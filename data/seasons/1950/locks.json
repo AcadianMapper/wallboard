@@ -7,5 +7,32 @@
    "MIN": 16
   },
   "bytes": 13195
+ },
+ "1950-09-24-LOU-TOL": {
+  "sha256": "88265329b17e1b4fe34df338a965f68af77e634db42886e8ceb9568b8f022f7f",
+  "plays": 167,
+  "score": {
+   "TOL": 0,
+   "LOU": 29
+  },
+  "bytes": 11694
+ },
+ "1950-09-24-STL-PRO": {
+  "sha256": "5bd232e868e5ff430afc40136a79e697dd76bf1eaa238a9d91a0240f085c4f66",
+  "plays": 179,
+  "score": {
+   "PRO": 0,
+   "STL": 42
+  },
+  "bytes": 12571
+ },
+ "1950-09-24-KC-HOU": {
+  "sha256": "0e9b8e1b30bf0d547f4825b23f18f13c876f7a40d4a7324c7c146fda7a68f838",
+  "plays": 193,
+  "score": {
+   "HOU": 35,
+   "KC": 24
+  },
+  "bytes": 12657
  }
 }

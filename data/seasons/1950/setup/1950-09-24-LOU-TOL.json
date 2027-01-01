@@ -1,0 +1,88 @@
+{
+ "away": "LOU",
+ "home": "TOL",
+ "seed": 1950092402,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.85
+  ],
+  [
+   40,
+   0.68
+  ],
+  [
+   90,
+   0.66
+  ],
+  [
+   125,
+   0.8
+  ]
+ ],
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The sun was a copper disk and anyone could look straight at it."
+  },
+  {
+   "q": 1,
+   "before": 5,
+   "x": "The calliope, which had come up from Louisville by truck, had been told to stop and had not."
+  },
+  {
+   "q": 2,
+   "before": 10,
+   "x": "Streetlights had come on along Bancroft Street at a quarter to three."
+  },
+  {
+   "q": 2,
+   "before": 4,
+   "x": "Ushers were handing matches to people looking for their seats."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Somebody in the east stand had begun a hymn and several sections were helping."
+  },
+  {
+   "q": 4,
+   "before": 11,
+   "x": "Clement Riggs was seen to take off his hat and look up, as if about to send the sky back."
+  },
+  {
+   "q": 4,
+   "before": 5,
+   "x": "It had grown light enough to read a program again."
+  }
+ ],
+ "attendance": 9416,
+ "weather": "High smoke, dim copper light, 61 degrees, no wind",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "book": "Louisville-at-Toledo-1950-09-24",
+ "kickoff": "2:00 p.m. EST"
+}

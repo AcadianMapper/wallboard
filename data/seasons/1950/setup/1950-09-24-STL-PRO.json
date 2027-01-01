@@ -1,0 +1,79 @@
+{
+ "away": "STL",
+ "home": "PRO",
+ "seed": 1950092403,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   1
+  ],
+  [
+   60,
+   0.95
+  ],
+  [
+   130,
+   0.88
+  ]
+ ],
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The kickoff had been four minutes late, and Coach Kassabaum had written that down."
+  },
+  {
+   "q": 1,
+   "before": 4,
+   "x": "The sod was soft where Brown had used it."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "A dog had the use of the south end zone for some time."
+  },
+  {
+   "q": 3,
+   "before": 11,
+   "x": "Otto Vollmer had wiped his seat twice and now wiped the one beside it."
+  },
+  {
+   "q": 3,
+   "before": 4,
+   "x": "The clam-cake line was longer than the one for tickets had been."
+  },
+  {
+   "q": 4,
+   "before": 10,
+   "x": "A yellow haze had come over the sun, very high up, and people were pointing at it."
+  }
+ ],
+ "attendance": 7238,
+ "weather": "Fair, 64 degrees, light breeze; high yellow haze late",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "book": "St-Louis-at-Providence-1950-09-24",
+ "kickoff": "2:00 p.m. EST"
+}

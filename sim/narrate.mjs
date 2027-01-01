@@ -152,7 +152,7 @@ export function narrate(g, teams, opts = {}) {
       else if (p.fd && p.dn > 0 && R() < .4) out.push(say('fd', ['First down.', `First down at ${sp}.`, `${city(o)} had a first down.`]));
     }
     const c = colour.findIndex(c => c.q === p.q && p.e.split(':')[0] * 1 <= c.before && (!c.k || c.k === p.k)); if (c >= 0) { out.push(colour[c].x); colour.splice(c, 1); }
-    return out.join(' ').replace(/\s+/g, ' ').replace(/ ,/g, ',').replace(/\.\./g, '.').replace(/the one yards/g, 'one yard');
+    return out.join(' ').replace(/\s+/g, ' ').replace(/ ,/g, ',').replace(/\.\./g, '.').replace(/the one yards/g, 'one yard').replace(/\ba (?=(8|11|18|8\d)-yard)/g, 'an ').replace(/(before (?:he was caught|anyone touched him)[^.;]*?) before (?:he was run out of bounds|stepping over the sideline|going out of bounds)/g, '$1, and then went out of bounds');
   }
   for (const p of g.plays) p.x = sentence(p);
   return g;
