@@ -1,5 +1,5 @@
 {{title|Louisville Packets}}
-{{teambox|LOU|Founded=1950}}
+{{teambox|LOU|Founded=1950|Depth=32}}
 The '''Louisville Packets''' are a professional American football team in Louisville, Kentucky, and a charter member of the [[Federal-Football-League|Federal Football League]]. They are named for the packet boats that carried mail and passengers on the Ohio River.
 
 == History ==
@@ -16,6 +16,30 @@ The Packets play at Parkway Field, the home of baseball's Louisville Colonels, n
 
 == Traditions ==
 A steam calliope is brought to the gate on a flatbed truck and played for exactly ten minutes before the kickoff. The opposing coach may ask for it to be stopped. Nobody has worked out how.
+
+== Style of play ==
+The Packets run the split T, in which the linemen stand a yard or more apart and the quarterback slides along behind them, keeping the ball or getting rid of it at the last moment. Don Faurot first used it at Missouri in 1941, and it had since spread to Oklahoma and Maryland.<ref>[https://en.wikipedia.org/wiki/Split-T "Split-T"]. ''Wikipedia''.</ref> [[Tolliver-Gentry|Tolliver Gentry]] carried the ball more than any other T quarterback was asked to. [[Rabbit-Loomis|Rabbit Loomis]] was the man he pitched it to.
+
+== Roster ==
+{{roster|LOU}}
+
+== Depth chart ==
+{{depth|LOU}}
+
+== Staff ==
+{| class="wikitable"
+! Position !! Name !! Note
+|-
+| Head coach || Dabney Rusk || Has never been heard from the far side of the field
+|-
+| Line coach || Hoke Messer || Carries a yardstick to check the splits
+|-
+| Trainer || Lavinia Oates || A county nurse; the only woman on a bench in the league
+|-
+| Equipment manager || Uncle Dell Purdy || Packs the calliope's spare whistles
+|-
+| Radio || Winn Talbott || Reads the river stage at halftime
+|}
 
 == References ==
 {{reflist}}

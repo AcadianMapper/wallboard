@@ -31,5 +31,5 @@ Check new material against this list. **Real** means it happened and has a sourc
 
 ## Standing choices
 
-- All 64 players on the first two rosters are fictional. Real players may sign later where it is plausible.
+- All 256 players on the eight 1950 rosters are fictional, and so are the coaches and staff. Names were compared with a list of NFL players since 1974. Older names were not checked against a list. Real players may sign later where it is plausible.
 - No real person is given an invented quote, crime or scandal.

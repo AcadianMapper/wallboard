@@ -29,4 +29,6 @@ node tools/crawl.mjs http://localhost:8000   open every page at desktop and phon
 - A game in `locks.json` is final. `play-game.mjs` refuses to play it again, and the tests fail if its file changes.
 - Scores, box scores, standings and leaders are added up from plays by `js/box.js`. Nothing is typed in.
 - Each scheduled game has a `window` (an id in `data/windows.json`) and a list of `carriers`. In 1950 there is one window, Sunday afternoon. Later seasons add windows that belong to broadcasters.
-- New eras are added to `sim/eras.mjs`. Old ones are left alone.
+- Rosters list the starter first at each position. `sim/teams.mjs` turns them into depth charts and holds each club's playing style.
+- The September 24 opener was played with the simulator at commit `16ccaea`, before the 1950 rates were retuned. Its saved plays are the record. Do not expect its seed to give the same game now.
+- New eras are added to `sim/eras.mjs`. An era is left alone once its season has been played.

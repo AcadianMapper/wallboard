@@ -1,5 +1,5 @@
 {{title|St. Louis Rivermen}}
-{{teambox|STL|Founded=1950}}
+{{teambox|STL|Founded=1950|Depth=32}}
 The '''St. Louis Rivermen''' are a professional American football team in St. Louis, Missouri, and a charter member of the [[Federal-Football-League|Federal Football League]].
 
 == History ==
@@ -18,4 +18,28 @@ The Rivermen play at Sportsman's Park, which they share with two major league ba
 
 == Traditions ==
 A river pilot stands on the dugout roof and gives one blast of a boat whistle for a first down and three for a touchdown.
+
+== Style of play ==
+Kassabaum's offense is a T with a halfback in motion and short throws made on a count. [[Ray-Lindenauer|Ray Lindenauer]] is timed on every one. A receiver who is late gets a card in his locker with the amount.
+
+== Roster ==
+{{roster|STL}}
+
+== Depth chart ==
+{{depth|STL}}
+
+== Staff ==
+{| class="wikitable"
+! Position !! Name !! Note
+|-
+| Head coach || Lew Kassabaum || Two stopwatches
+|-
+| Line coach || Bruno Weckler || Is timed like everybody else
+|-
+| Trainer || Doc Hennessy || Worked for a circus
+|-
+| Equipment manager || Alma Vollmer || The owner's sister; rotates the shoes
+|-
+| Radio || Gil Tremaine || Signs off on the second
+|}
 [[Category:St. Louis Rivermen]] [[Category:FFL teams]] [[Category:Sports teams in St. Louis]]

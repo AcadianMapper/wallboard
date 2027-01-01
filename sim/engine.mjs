@@ -12,6 +12,8 @@ export function simulate({ home, away, era = 1950, seed, light = () => 1, firstR
   const plays = [], out = new Set();
   const S = { q: 1, clk: E.quarter, score: { [home.id]: 0, [away.id]: 0 }, poss: null, yl: 0, dn: 0, ds: 0, hash: 'M', drive: 0, to: {}, running: false, warned: false };
   let p; // play being built
+  // how each club turned up that day: a good or bad afternoon, and a little for playing at home
+  const form = { [home.id]: R.norm(E.home, E.form), [away.id]: R.norm(-E.home, E.form) }, edgeOf = tm => form[tm] - form[other(tm)];
 
   // ---- personnel
   const pl = (tm, no) => T[tm].players[no];
@@ -219,7 +221,7 @@ export function simulate({ home, away, era = 1950, seed, light = () => 1, firstR
       penaltyYards(offn ? -y : y); commit(); return;
     }
     // ---- the call
-    let passP = t.passRate + (S.dn === 2 && S.ds >= 8 ? .12 : 0) + (S.dn === 3 ? (S.ds >= 7 ? .42 : S.ds >= 4 ? .22 : -.16) : 0) + (S.ds <= 2 && S.dn > 1 ? -.12 : 0) + (toGo < 6 ? -.12 : 0) + (S.yl < 12 ? -.17 : 0);
+    let passP = t.passRate * E.passShare + (S.dn === 2 && S.ds >= 8 ? .12 : 0) + (S.dn === 3 ? (S.ds >= 7 ? .42 : S.ds >= 4 ? .22 : -.16) : 0) + (S.ds <= 2 && S.dn > 1 ? -.12 : 0) + (toGo < 6 ? -.12 : 0) + (S.yl < 12 ? -.17 : 0);
     if (S.dn === 4) passP = S.ds <= 2 ? .2 : .85;
     if (desperate) passP = Math.max(passP, d < -8 || secs < 150 ? .82 : .62); if (S.q === 4 && d > 0 && secs < 420) passP *= .35;
     passP -= (1 - lt) * .16;
@@ -243,7 +245,7 @@ export function simulate({ home, away, era = 1950, seed, light = () => 1, firstR
     const wide = /sweep|reverse|pitch|wide/.test(c);
     p.c = c; p.dir = dir; p.p.r = r;
     if (!wide || R.chance(.5)) { const side = dir === 'L' ? [t.line[0], t.line[1]] : dir === 'R' ? [t.line[3], t.line[4]] : [t.line[1], t.line[2], t.line[3]]; p.p.b = up(tm, wide ? R.pick([t.line[1], t.line[3], 'FB']) : R.pick(side)); if (p.p.b === r) delete p.p.b; }
-    const edge = (line(tm) - front(df)) * .035 + (P.skl * .5 + (wide ? P.spd : P.pow) * .5 - 72) * .04 + (def5 ? .55 : -.15) + (S.yl >= 93 ? .25 : 0);
+    const edge = (line(tm) - front(df)) * .06 + edgeOf(tm) * .09 + (P.skl * .5 + (wide ? P.spd : P.pow) * .5 - 72) * .04 + (def5 ? .55 : -.15) + (S.yl >= 85 ? E.nearGoal[0] : 0);
     let y, u = R();
     const stuff = clamp(.185 - edge * .05 + (wide ? .05 : 0), .07, .4);
     if (u < stuff) y = -Math.round(R.exp(wide ? 3 : 1.6)); else if (u < stuff + .09) y = 0;
@@ -280,7 +282,7 @@ export function simulate({ home, away, era = 1950, seed, light = () => 1, firstR
   function pass(tm, df, def5, lt) {
     const t = T[tm], q = R.weighted(healthy(tm, t.passers)), Q = pl(tm, q), need = S.ds; p.k = 'pass'; p.p.q = q; p.c = 'pass';
     const rush = front(df), prot = line(tm), toGo = 100 - S.yl;
-    const sackP = clamp(E.sack + (rush - prot) * .004 + (t.directSnap ? -.006 : 0), .03, .2);
+    const sackP = clamp(E.sack + (rush - prot) * .005 - edgeOf(tm) * .002 + (t.directSnap ? -.006 : 0), .03, .2);
     if (R.chance(sackP)) {
       const y = -Math.min(S.yl, Math.max(1, Math.round(R.norm(8, 3.6)))); p.c = 'sack'; p.y = y; p.dir = 'M'; burn(6);
       const s = R.weighted([['LDE', 4], ['RDE', 4], ['LDT', 2.6], ['RDT', 2.4], ['MG', 2], ['LLB', 1], ['RLB', 1]].map(([x, w]) => [up(df, x), w * (pl(df, up(df, x)).skl / 72) ** 3])); p.p.t = [s]; p.p.r = null; delete p.p.r;
@@ -293,9 +295,9 @@ export function simulate({ home, away, era = 1950, seed, light = () => 1, firstR
     const c = R.weighted(healthy(tm, t.targets.map(([n, w, pref]) => [n, w * (pref && pref.includes(rt) ? 2.2 : 1)]))), C = pl(tm, c);
     p.rt_ = rt; p.dir = R.weighted([['L', 4], ['R', 4], ['M', rt === 'flat' ? .2 : 2.6]]);
     p.p.c = c;
-    const edge = (Q.skl - 72) * .005 + (C.skl - 74) * .005 - (secondary(df) - 74) * .006 + (def5 ? -.03 : .03) - (1 - lt) * .13;
+    const edge = (Q.skl - 73) * .007 + (C.skl - 74) * .006 - (secondary(df) - 74) * .008 + edgeOf(tm) * .007 + (toGo <= 20 ? E.nearGoal[1] : 0) + (def5 ? -.03 : .03) - (1 - lt) * .13;
     const comp = clamp(E_[rt][1] + edge, .08, .85);
-    const intP = clamp(E.int * (rt === 'deep' ? 1.5 : rt === 'middle' ? 1.2 : rt === 'short' ? .95 : .55) - (Q.skl - 72) * .0012 + (1 - lt) * .02 + (S.q === 4 && S.score[tm] < S.score[df] && S.clk < 300 ? .025 : 0), .015, .25);
+    const intP = clamp(E.int * (rt === 'deep' ? 1.5 : rt === 'middle' ? 1.2 : rt === 'short' ? .95 : .55) - (Q.skl - 73) * .0016 - edgeOf(tm) * .0014 + (1 - lt) * .02 + (S.q === 4 && S.score[tm] < S.score[df] && S.clk < 300 ? .025 : 0), .015, .25);
     const air = Math.min({ screen: -2, flat: R.int(0, 5), short: R.int(5, 11), middle: R.int(11, 20), deep: R.int(23, 42) }[rt], toGo + 6), u = R();
     if (u < intP) {
       burn(6); const back = { screen: ['LDE', 'RDE', 'MG', 'LLB'], flat: ['LLB', 'RLB', 'LDH', 'RDH'], short: ['LLB', 'MLB', 'RLB', 'LDH', 'RDH'], middle: ['MLB', 'S', 'LDH', 'RDH'], deep: ['S', 'S', 'LDH', 'RDH'] }[rt];

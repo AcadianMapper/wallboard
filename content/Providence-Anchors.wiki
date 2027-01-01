@@ -1,5 +1,5 @@
 {{title|Providence Anchors}}
-{{teambox|PRO|Founded=1950}}
+{{teambox|PRO|Founded=1950|Depth=32}}
 The '''Providence Anchors''' are a professional American football team in Providence, Rhode Island, and a charter member of the [[Federal-Football-League|Federal Football League]]. They are the league's easternmost club and had its smallest treasury.
 
 == History ==
@@ -18,4 +18,31 @@ The Anchors rent Brown Stadium on the East Side on Sundays. Brown plays there on
 
 == Traditions ==
 Clam cakes are sold by weight at the north gate. The scale is the one the team uses to weigh in its linemen.
+
+== Style of play ==
+Coyle taught the Notre Dame box he had played against in the 1920s. The quarterback blocks, the ball is snapped straight to [[Gino-Baldassari|Gino Baldassari]] at left half, and the backs shift before the snap. Green Bay won the 1944 NFL title with the box and gave it up after the 1946 season.<ref>[https://www.packers.com/news/part-iv-curly-lambeau-s-notre-dame-box-1943-46 "Curly Lambeau's Notre Dame Box, 1943–46"]. ''Green Bay Packers''.</ref> Coyle's reason for keeping it was that nobody had ever charged him for it.
+
+== Roster ==
+{{roster|PRO}}
+
+== Depth chart ==
+{{depth|PRO}}
+
+== Staff ==
+{| class="wikitable"
+! Position !! Name !! Note
+|-
+| Head coach || Everett Coyle || Wears the Steam Roller sweater in all weather
+|-
+| Line coach || Mossy Flynn || Also the bus driver
+|-
+| Trainer || Dr. Amedeo Rossi || A dentist
+|-
+| Equipment manager || Concetta Iannotti || One of the aunts
+|-
+| Radio || Burt Sayles || Works from a window of the gymnasium
+|}
+
+== References ==
+{{reflist}}
 [[Category:Providence Anchors]] [[Category:FFL teams]] [[Category:Sports teams in Rhode Island]]

@@ -1,5 +1,5 @@
 {{title|Kansas City Drovers}}
-{{teambox|KC|Founded=1950}}
+{{teambox|KC|Founded=1950|Depth=32}}
 The '''Kansas City Drovers''' are a professional American football team in Kansas City, Missouri, and a charter member of the [[Federal-Football-League|Federal Football League]].
 
 == History ==
@@ -16,6 +16,30 @@ The Drovers play at Blues Stadium, at 22nd Street and Brooklyn Avenue, which sea
 
 == Traditions ==
 The ball for the opening kickoff is walked in from the gate by a man on horseback. The horse is insured for more than the quarterback.
+
+== Style of play ==
+Stoddard has two plays he trusts, and both are [[Bull-Hostetter|Bull Hostetter]]. The Drovers line up tight, run off tackle and punt. The line, led by [[Gunther-Krebs|Gunther Krebs]], averages 231 pounds.
+
+== Roster ==
+{{roster|KC}}
+
+== Depth chart ==
+{{depth|KC}}
+
+== Staff ==
+{| class="wikitable"
+! Position !! Name !! Note
+|-
+| Head coach || Merle Stoddard || Blows reveille on an actual bugle
+|-
+| Line coach || Gus Trautwein || Meat inspector
+|-
+| Trainer || Sgt. Roy Pickard || Has one treatment, and it is ice
+|-
+| Equipment manager || Shorty Dell || Also saddles the horse
+|-
+| Radio || Len Farraday || Gives cattle prices between quarters
+|}
 
 == References ==
 {{reflist}}

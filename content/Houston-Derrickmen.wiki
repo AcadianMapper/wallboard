@@ -1,5 +1,5 @@
 {{title|Houston Derrickmen}}
-{{teambox|HOU|Founded=1950}}
+{{teambox|HOU|Founded=1950|Depth=32}}
 The '''Houston Derrickmen''' are a professional American football team in Houston, Texas, and a charter member of the [[Federal-Football-League|Federal Football League]]. A derrickman is the member of a drilling crew who works on the platform near the top of the derrick.
 
 == History ==
@@ -18,6 +18,30 @@ The Derrickmen play at Public School Stadium, which seats 14,500 and is shared w
 
 == Traditions ==
 A small derrick stands behind the south goal post. A roughneck climbs it for each Houston touchdown and stays up until the other team scores.
+
+== Style of play ==
+Creel kept his promise. Houston puts two men wide on most downs and throws more often than it runs. [[Travis-Kinchloe|Travis Kinchloe]] was signed for $9,000 and [[Slats-Mabry|Slats Mabry]], who answered the coach's letter with one word, for $7,400. The defense was hired with what was left.
+
+== Roster ==
+{{roster|HOU}}
+
+== Depth chart ==
+{{depth|HOU}}
+
+== Staff ==
+{| class="wikitable"
+! Position !! Name !! Note
+|-
+| Head coach || Hollis Creel || Writes forty letters a week
+|-
+| Line coach || Shag Mullins || Former driller, down to a whisper
+|-
+| Trainer || Dr. Foy Bedichek || Large-animal practice in Katy
+|-
+| Equipment manager || Pinky Roark || Keeper of the water crate
+|-
+| Radio || Colonel Tip Hadley || Not a colonel
+|}
 
 == References ==
 {{reflist}}

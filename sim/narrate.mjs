@@ -9,7 +9,7 @@ export function narrate(g, teams, opts = {}) {
     const c = list.map((x, i) => [x, used.get(bank + i) ?? -999 + R() * 5, i]).sort((a, b) => a[1] - b[1]).slice(0, Math.max(2, Math.ceil(list.length / 3)));
     const x = c[Math.floor(R() * c.length)]; used.set(bank + x[2], ++clock); return x[0];
   };
-  const nm = (tm, no) => { const p = teams[tm].players[no], k = tm + no; if (!seen.has(k)) { seen.add(k); return p.name; } return p.name.split(' ').slice(1).join(' '); };
+  const nm = (tm, no) => { const p = teams[tm].players[no], k = tm + no; if (!seen.has(k)) { seen.add(k); return p.name; } return p.name.split(' ').pop(); };
   const num = n => n < 10 ? W[n] : String(n), yd = n => n === 1 ? 'a yard' : `${num(n)} yards`, Cap = s => s[0].toUpperCase() + s.slice(1);
   const spotOf = (tm, yl) => { const o = tm === ids[0] ? ids[1] : ids[0]; return yl === 50 ? 'midfield' : yl < 50 ? `the ${city(tm)} ${yl}` : `the ${city(o)} ${100 - yl}`; };
   const side = { L: 'left', R: 'right', M: 'middle' };
@@ -36,7 +36,7 @@ export function narrate(g, teams, opts = {}) {
       draw: [`After showing pass, the ball went to ${r} on a delay up the middle~`, `${r} waited, took the ball late and ran the draw`],
       'quick dive': [`${r} hit ${hole} almost before the linemen were up${by}`, `${r} took a quick opener at ${hole}${by}`, `${r} darted into ${hole}${by}`, `The handoff went to ${r}, diving at ${hole}${by}~`],
       'off-tackle slant': [`${r} slanted off ${s === 'middle' ? 'tackle' : s + ' tackle'}${by}`, `${r} bent his run outside tackle${by}`, `${r} went off tackle on the ${s} side${by}`],
-      'off-tackle smash': [`${r} followed the whole wedge off ${s} tackle`, `The Sawyers' bread-and-butter play, ${r} off ${s} tackle${by}~`, `${r} smashed off ${s} tackle${by}`, `${r} took the direct snap and drove off ${s} tackle${by}`, `${r} kept it off ${s} tackle${by}`],
+      'off-tackle smash': [`${r} followed the whole wedge off ${s} tackle`, `The ${nick(tm)}' bread-and-butter play, ${r} off ${s} tackle${by}~`, `${r} smashed off ${s} tackle${by}`, `${r} took the direct snap and drove off ${s} tackle${by}`, `${r} kept it off ${s} tackle${by}`],
       'pitch-out wide': [`The pitch went wide to ${r} on the ${s}~`, `${r} took a pitch-out around the ${s} side${by}`, `${r} caught the toss on the run and turned ${s} end`],
       'end sweep': [`${r} swept ${s} end${by}`, `${r} ran wide to the ${s}${by}`, `Both guards pulled for ${r} around ${s} end~`, `${r} tried to turn the ${s} corner${by}`, `${r} circled ${s} end${by}`],
       'quick wide run': [`${r} ran for the ${s} sideline${by}`, `${r} went wide ${s} without waiting for his guards`],
@@ -46,6 +46,9 @@ export function narrate(g, teams, opts = {}) {
       spinner: [`${r} spun with his back to the line, kept the ball and hit ${hole}${by}`, `${r} faked to two men on the spinner and carried into ${hole}`, `The spinner again, and ${r} had it himself at ${hole}${by}`, `${r} turned a full circle and came out with the ball at ${hole}${by}`],
       'buck up the middle': [`${r} bucked ${hole}${by}`, `${r} took the snap and ran over center${by}`, `${r} hammered at ${hole}${by}`, `${r} drove straight into ${hole}${by}`],
       wedge: [`The line locked together and ${r} pushed in behind it`, `${r} rode the wedge`], 'cutback slant': [`${r} started ${s} and cut back${by}`, `${r} slanted ${s}, saw it closed and cut back${by}`],
+      'quarterback keeper': [`${r} rode along the line, pulled the ball back and kept it at ${hole}${by}`, `${r} faked the handoff and turned up at ${hole}${by}`, `Nobody covered ${r}, who kept the ball on the option and cut in at ${hole}`, `${r} slid down the line, saw the end go wide and kept it${by}`, `${r} showed the ball to his halfback and ran with it himself${by}`],
+      'quarterback sneak': [`${r} sneaked behind his center`, `${r} took the snap and lunged straight ahead`, `${r} burrowed in over the guard`],
+      'option pitch': [`The ball was pitched at the last moment to ${r}, going ${s}~`, `${r} trailed the play, took the late pitch and ran ${s}${by}`, `With the end drawn in, the option pitch went to ${r} on the ${s}~`, `${r} got the pitch a step from the sideline and turned up${by}`],
       scramble: [`${r} looked to throw, found nobody, went ${s}`, `Flushed from his spot, ${r} tucked the ball away`, `${r} had no one open and took off to the ${s}`],
       kneel: [`${r} took the snap and fell on the ball`, `${r} went to one knee behind his line`, `${r} sat down with the ball and let the clock run`]
     };
