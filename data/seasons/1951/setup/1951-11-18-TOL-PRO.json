@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "PRO",
+ "seed": 1951111802,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   0.96
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The aunts had knitted the whole bench mittens, and they did not match."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Ticket holders had been asked to move down together so that the place would look fuller."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The steam from the clam-cake kettle had drifted across the end zone."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Coach Coyle was still in the sweater and had been offered a coat by the visitors."
+  }
+ ],
+ "attendance": 6607,
+ "weather": "Dry and cold, high of 38 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "TOL": [],
+  "PRO": []
+ },
+ "book": "Toledo-at-Providence-1951-11-18"
+}

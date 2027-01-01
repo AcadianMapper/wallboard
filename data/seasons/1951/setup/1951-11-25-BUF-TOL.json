@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "TOL",
+ "seed": 1951112502,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.78
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Sand had been put down between the hash marks and had already gone to one side."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The glass wall of the press box had iced over, and Fritz Amstutz was going by the noise."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Nell Garrity was in the fourth row under a tarpaulin with a blank tag in her hand."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Dressel and Riggs had stopped speaking and were standing very close together."
+  }
+ ],
+ "attendance": 6654,
+ "weather": "Freezing rain and sleet, high of 35 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "BUF": [],
+  "TOL": []
+ },
+ "book": "Buffalo-at-Toledo-1951-11-25"
+}

@@ -1,0 +1,65 @@
+{
+ "away": "KC",
+ "home": "STL",
+ "seed": 1951101404,
+ "firstReceiver": "KC",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Franks had a stopwatch on Lindenauer and Kassabaum had one on Franks."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The brewery wagon had been stopped at the gate by a man who wanted to see its ticket."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Boyd Tunnell was betting hats with a stranger and had lost the one he was wearing."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The pigeons had come down off the roof and were walking along the 20."
+  }
+ ],
+ "attendance": 16018,
+ "weather": "Dry and warm, high of 77 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "KC": [],
+  "STL": []
+ },
+ "book": "Kansas-City-at-St-Louis-1951-10-14"
+}

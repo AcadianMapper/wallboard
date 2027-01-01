@@ -1,0 +1,380 @@
+{
+ "1951-09-23-LOU-BUF": {
+  "sha256": "18ce388f7b119016bafb156bfc169db5b6c3ab0d1f843463ad3ce553bcdb249c",
+  "plays": 180,
+  "score": {
+   "BUF": 33,
+   "LOU": 17
+  },
+  "bytes": 12714
+ },
+ "1951-09-23-MIN-PRO": {
+  "sha256": "23c177919934b95e1f1f131e40d14fa4b3dd5b1f8bcebc07997ac15966851e6a",
+  "plays": 181,
+  "score": {
+   "PRO": 55,
+   "MIN": 7
+  },
+  "bytes": 12644
+ },
+ "1951-09-23-STL-TOL": {
+  "sha256": "1547f560f150aea1b69cc0a07c518ce35405518724c24d0dc5cc06860e6c5f3e",
+  "plays": 200,
+  "score": {
+   "TOL": 21,
+   "STL": 30
+  },
+  "bytes": 13575
+ },
+ "1951-09-23-KC-HOU": {
+  "sha256": "62d483451dd9a7998a4b91d25a57ad777e5f5873de30f9073d9aa50e670dde83",
+  "plays": 184,
+  "score": {
+   "HOU": 34,
+   "KC": 28
+  },
+  "bytes": 12700
+ },
+ "1951-09-30-KC-BUF": {
+  "sha256": "be7ff5e593405bd813d02468f59e7c2fd94ed7a81362ccd1484a68ed97064d65",
+  "plays": 198,
+  "score": {
+   "BUF": 41,
+   "KC": 30
+  },
+  "bytes": 13461
+ },
+ "1951-09-30-LOU-PRO": {
+  "sha256": "55da25ee5533d387302417d7e02d8bd84d27bbe8373dfc7c9b425af55e037764",
+  "plays": 177,
+  "score": {
+   "PRO": 14,
+   "LOU": 35
+  },
+  "bytes": 12190
+ },
+ "1951-09-30-MIN-TOL": {
+  "sha256": "02b222f504bd59ce3332531ed03c0a5039a55d9fd1295980fa5bd275a4b95db1",
+  "plays": 166,
+  "score": {
+   "TOL": 26,
+   "MIN": 10
+  },
+  "bytes": 11779
+ },
+ "1951-09-30-STL-HOU": {
+  "sha256": "00be6d5e7b93039e83acfd7337c631136cb37b221a28972deaee8062fbd56835",
+  "plays": 191,
+  "score": {
+   "HOU": 49,
+   "STL": 0
+  },
+  "bytes": 12808
+ },
+ "1951-10-07-TOL-LOU": {
+  "sha256": "039bb2fd29d66b923d00c3a0c617b0bfa5d51bea82f7fd700dee864c189ab7ab",
+  "plays": 175,
+  "score": {
+   "LOU": 13,
+   "TOL": 6
+  },
+  "bytes": 12462
+ },
+ "1951-10-07-HOU-KC": {
+  "sha256": "79b05febc17548219d9893619b5ae535927e54e86d58d917e57e6efe9e5693dc",
+  "plays": 179,
+  "score": {
+   "KC": 41,
+   "HOU": 7
+  },
+  "bytes": 12350
+ },
+ "1951-10-07-BUF-MIN": {
+  "sha256": "c0a5588741491c1561149e591e82155fc8b2930fd456f8134407afb6ddecdbc5",
+  "plays": 182,
+  "score": {
+   "MIN": 40,
+   "BUF": 17
+  },
+  "bytes": 12711
+ },
+ "1951-10-07-PRO-STL": {
+  "sha256": "8a35a47264aef4719b82334578ea9160d1744b66e8d9f8c9dafa9af71ad51a8e",
+  "plays": 174,
+  "score": {
+   "STL": 17,
+   "PRO": 0
+  },
+  "bytes": 12421
+ },
+ "1951-10-14-BUF-PRO": {
+  "sha256": "44854fc45c2541d0820acc5d092736f9ec92bd539858e777782cd5f700319d33",
+  "plays": 168,
+  "score": {
+   "PRO": 28,
+   "BUF": 21
+  },
+  "bytes": 11993
+ },
+ "1951-10-14-TOL-HOU": {
+  "sha256": "f1367c41c122111ab3a6ec24c73315e8e0982c6f35b902d52ac1ac9c9d9e796a",
+  "plays": 184,
+  "score": {
+   "HOU": 17,
+   "TOL": 10
+  },
+  "bytes": 12473
+ },
+ "1951-10-14-LOU-MIN": {
+  "sha256": "2d9eb82cda4c83868d274557c3e68d5b85275de69bb979eb7e0ecf6ad6c7fcb0",
+  "plays": 181,
+  "score": {
+   "MIN": 27,
+   "LOU": 20
+  },
+  "bytes": 12975
+ },
+ "1951-10-14-KC-STL": {
+  "sha256": "1267aa8604c019029e02856667fd6f5dfba3a96b8fb722dfc93a16f7b03f86a2",
+  "plays": 178,
+  "score": {
+   "STL": 7,
+   "KC": 20
+  },
+  "bytes": 12095
+ },
+ "1951-10-21-HOU-BUF": {
+  "sha256": "8f01fe6e0cbf4170fef377335af6f6307f77d63e53ba943ef63397a17035d174",
+  "plays": 178,
+  "score": {
+   "BUF": 35,
+   "HOU": 20
+  },
+  "bytes": 12242
+ },
+ "1951-10-21-STL-LOU": {
+  "sha256": "9ec0dc13d3f3a000d45e5e7dcb1bcc7877cb2f3d1f9f0c6a285c220a4a28e941",
+  "plays": 182,
+  "score": {
+   "LOU": 7,
+   "STL": 48
+  },
+  "bytes": 12583
+ },
+ "1951-10-21-PRO-TOL": {
+  "sha256": "06ce4a1ca28ce6da3258cacc79c0360cf1ee283d74d5eba0c75e64c08814635c",
+  "plays": 189,
+  "score": {
+   "TOL": 45,
+   "PRO": 14
+  },
+  "bytes": 13466
+ },
+ "1951-10-21-MIN-KC": {
+  "sha256": "01e83063536710318fc5d91aca58407dc3de58f3ef0eed84737c56e20a484001",
+  "plays": 161,
+  "score": {
+   "KC": 7,
+   "MIN": 13
+  },
+  "bytes": 11448
+ },
+ "1951-10-28-PRO-BUF": {
+  "sha256": "f19cbce09bd0d284bc76e7cfbecadb1d52262de85c07b1d4c94ba4c313ad9e98",
+  "plays": 184,
+  "score": {
+   "BUF": 19,
+   "PRO": 24
+  },
+  "bytes": 12765
+ },
+ "1951-10-28-HOU-LOU": {
+  "sha256": "cb620ae25dac00ba7447b07b5c27eed7e7f06e490ebe8ff33bcdc5d88241425b",
+  "plays": 185,
+  "score": {
+   "LOU": 51,
+   "HOU": 21
+  },
+  "bytes": 12882
+ },
+ "1951-10-28-TOL-KC": {
+  "sha256": "42544566e0f2750bb8713ba458e56383ea416d7c79ea8135599997e31ea4dbd4",
+  "plays": 174,
+  "score": {
+   "KC": 19,
+   "TOL": 23
+  },
+  "bytes": 12024
+ },
+ "1951-10-28-STL-MIN": {
+  "sha256": "6a87739c2f509549eeeb6625f5550b755094f753b6bea63a0ff31e75c4ef4324",
+  "plays": 195,
+  "score": {
+   "MIN": 27,
+   "STL": 51
+  },
+  "bytes": 13408
+ },
+ "1951-11-04-KC-PRO": {
+  "sha256": "517cf80842ca6990679bcb654bb3c874e0e614c501998600a858d6796f564c89",
+  "plays": 186,
+  "score": {
+   "PRO": 27,
+   "KC": 21
+  },
+  "bytes": 12936
+ },
+ "1951-11-04-LOU-TOL": {
+  "sha256": "5edc230bb81b2dc4a8f47f7e49ede282cbc97be4e5aef71e584ab0b06f9f47c2",
+  "plays": 168,
+  "score": {
+   "TOL": 34,
+   "LOU": 14
+  },
+  "bytes": 11920
+ },
+ "1951-11-04-MIN-HOU": {
+  "sha256": "62de38ab5573a9601e2ed785b814ab65ee9b277564632255ab36e8d05f47a22b",
+  "plays": 187,
+  "score": {
+   "HOU": 49,
+   "MIN": 0
+  },
+  "bytes": 12793
+ },
+ "1951-11-04-BUF-STL": {
+  "sha256": "e30fb7e456b03b141ba546ab61f0c8ebf6346f403f93b708ae1a365ed21603c8",
+  "plays": 180,
+  "score": {
+   "STL": 31,
+   "BUF": 41
+  },
+  "bytes": 12509
+ },
+ "1951-11-11-TOL-BUF": {
+  "sha256": "2c6ff61808fcf896be8aaf3dd349e8ad3e16a3a8b5a8d4080c7e46d70110e5ef",
+  "plays": 178,
+  "score": {
+   "BUF": 10,
+   "TOL": 7
+  },
+  "bytes": 12533
+ },
+ "1951-11-11-PRO-HOU": {
+  "sha256": "9a3a7a80b4e3df9803caa2822191b8edcce185a0b09e11100520e78045473496",
+  "plays": 192,
+  "score": {
+   "HOU": 36,
+   "PRO": 16
+  },
+  "bytes": 13303
+ },
+ "1951-11-11-LOU-KC": {
+  "sha256": "bb0f2426bcb0c3012540ecd829900c4d1104c5c9fcde4adee8415b28b196e718",
+  "plays": 164,
+  "score": {
+   "KC": 13,
+   "LOU": 19
+  },
+  "bytes": 11759
+ },
+ "1951-11-11-MIN-STL": {
+  "sha256": "9b0ad7d2b603f0107d1d4d0ed4883868ae4395a96217127b13b85b45a33a6079",
+  "plays": 192,
+  "score": {
+   "STL": 24,
+   "MIN": 34
+  },
+  "bytes": 13116
+ },
+ "1951-11-18-BUF-LOU": {
+  "sha256": "849125fbb29bb4ac1a214092091d9fd4e5074a87f55ee3dcf73bfd97b19fbea5",
+  "plays": 157,
+  "score": {
+   "LOU": 6,
+   "BUF": 24
+  },
+  "bytes": 11235
+ },
+ "1951-11-18-TOL-PRO": {
+  "sha256": "d178f92933d57a375f4493b882b25c9e17f5effdefeeab5b2355aec3932e7553",
+  "plays": 188,
+  "score": {
+   "PRO": 33,
+   "TOL": 19
+  },
+  "bytes": 13307
+ },
+ "1951-11-18-STL-KC": {
+  "sha256": "b2ed3d4951a60c561a025c218d76d529d5c7533742606b731d2db24cf3056a23",
+  "plays": 200,
+  "score": {
+   "KC": 28,
+   "STL": 27
+  },
+  "bytes": 13266
+ },
+ "1951-11-18-HOU-MIN": {
+  "sha256": "23794fc616795f0d2fb049797959ad8f62287831418c35f8685907b3872a9aa4",
+  "plays": 182,
+  "score": {
+   "MIN": 26,
+   "HOU": 25
+  },
+  "bytes": 12937
+ },
+ "1951-11-25-PRO-LOU": {
+  "sha256": "405b694cf29f591f3cc9318a9507b18ec198cf4cc9e00b8b7fe0e4bb9e5c2511",
+  "plays": 181,
+  "score": {
+   "LOU": 35,
+   "PRO": 7
+  },
+  "bytes": 12751
+ },
+ "1951-11-25-BUF-TOL": {
+  "sha256": "53a7745d7e32c39a5b5b5f557c56ed26e745fd302ba25bc7074873c097c13ada",
+  "plays": 179,
+  "score": {
+   "TOL": 16,
+   "BUF": 41
+  },
+  "bytes": 12592
+ },
+ "1951-11-25-KC-MIN": {
+  "sha256": "492e18c9f5c267e78a16754297c78ef6dd8e1dd89bbb2a6deb984c1c0fb2020b",
+  "plays": 171,
+  "score": {
+   "MIN": 20,
+   "KC": 3
+  },
+  "bytes": 12035
+ },
+ "1951-11-25-HOU-STL": {
+  "sha256": "ea87dff3bb5f85df1960bfc4638c7d0d05289fdc25c3395bc2dd9a208257d5b9",
+  "plays": 186,
+  "score": {
+   "STL": 19,
+   "HOU": 28
+  },
+  "bytes": 12429
+ },
+ "1951-12-02-HOU-MIN": {
+  "sha256": "72337de4bd559b02c7ed382c8617b182c899babd095e8ceb51da4d7ad5537596",
+  "plays": 191,
+  "score": {
+   "MIN": 35,
+   "HOU": 16
+  },
+  "bytes": 13241
+ },
+ "1951-12-09-MIN-BUF": {
+  "sha256": "93d894b75a7b570cbac862c701f27dc6d8a06e96c19e17d7247845860b6e32dc",
+  "plays": 186,
+  "score": {
+   "BUF": 35,
+   "MIN": 14
+  },
+  "bytes": 13116
+ }
+}

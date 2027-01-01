@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "TOL",
+ "seed": 1951093003,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   0.94
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Pop Ziegler's vinegar had been moved downwind at the request of the visitors."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "The Glass Bowl's drains had been heard to gargle."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Aasgaard was explaining the grades of pine to Clement Riggs, who was explaining plate glass back."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Two boys in the scoreboard had put up a nine upside down and were discussing it."
+  }
+ ],
+ "attendance": 6051,
+ "weather": "A little rain, high of 64 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "MIN": [],
+  "TOL": []
+ },
+ "book": "Minneapolis-at-Toledo-1951-09-30"
+}

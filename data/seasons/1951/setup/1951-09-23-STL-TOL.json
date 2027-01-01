@@ -1,0 +1,65 @@
+{
+ "away": "STL",
+ "home": "TOL",
+ "seed": 1951092303,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Armand Thibault had been introduced with his old club and had waved with his new hat."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Kassabaum and his new passing coach were comparing watches and did not agree."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Coach Wannamaker had both quarterbacks standing beside him, one at each ear."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "The glass on the press box had been washed so well that a pigeon had flown into it."
+  }
+ ],
+ "attendance": 9084,
+ "weather": "Haze, then sun, high of 70 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "STL": [],
+  "TOL": []
+ },
+ "book": "St-Louis-at-Toledo-1951-09-23"
+}

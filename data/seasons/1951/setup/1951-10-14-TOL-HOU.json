@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "HOU",
+ "seed": 1951101402,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Jess Overstreet had been given a hand by the crowd and a box of spark plugs by the Houston bench."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Dr. Bedichek had treated a linebacker and a police horse, in that order."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Benny Szabo had admitted to being too warm."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The fiddle band had broken two strings and gone on with what was left."
+  }
+ ],
+ "attendance": 14500,
+ "weather": "Sun and haze, high of 81 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "TOL": [],
+  "HOU": []
+ },
+ "book": "Toledo-at-Houston-1951-10-14"
+}

@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "STL",
+ "seed": 1951100704,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Armand Thibault and Frankie Gallo had shaken hands at midfield and been photographed in each other's hats."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "The towboat pilot was sounding his whistle a good half second after everyone else had seen it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Alma Vollmer had rotated the visitors' shoes as well, out of habit."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "The two oldest ushers were following Thibault along the rail and offering advice in French."
+  }
+ ],
+ "attendance": 14649,
+ "weather": "Overcast and cool, high of 54 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "PRO": [],
+  "STL": []
+ },
+ "book": "Providence-at-St-Louis-1951-10-07"
+}

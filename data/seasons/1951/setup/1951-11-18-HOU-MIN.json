@@ -1,0 +1,65 @@
+{
+ "away": "HOU",
+ "home": "MIN",
+ "seed": 1951111804,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Satterlee had pointed out to everyone he met that he had written to the league about this."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "The Derrickmen had wrapped their feet in feed sacks."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Toivo Lahti had come out with bare arms, and some of the Houston line were looking at them."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Ink, coffee and one tuba had frozen."
+  }
+ ],
+ "attendance": 7273,
+ "weather": "Bitter cold, high of 27 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "HOU": [],
+  "MIN": []
+ },
+ "book": "Houston-at-Minneapolis-1951-11-18"
+}

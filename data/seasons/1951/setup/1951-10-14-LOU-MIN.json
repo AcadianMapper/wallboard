@@ -1,0 +1,65 @@
+{
+ "away": "LOU",
+ "home": "MIN",
+ "seed": 1951101403,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   0.85
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Junius Tate had been asked which bench was his and had pointed to both."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Lightning had been seen over Lake Street, and the man on the grandstand roof had come down."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "The log was too wet to saw and had been hit with an axe instead."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Mrs. Pell had put her ledger inside her coat and was writing by feel."
+  }
+ ],
+ "attendance": 7652,
+ "weather": "Thunder and rain, high of 62 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "LOU": [],
+  "MIN": []
+ },
+ "book": "Louisville-at-Minneapolis-1951-10-14"
+}

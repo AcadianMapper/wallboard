@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "LOU",
+ "seed": 1951111801,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.88
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The river had skim ice in the slips."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "The calliope's whistles had been wrapped in flannel and sounded as though they had colds."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "A tobacco barn stove had been set up behind each bench, and the substitutes had grown attached to them."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Hoke Messer's yardstick had snapped in the cold, and he was checking the splits with half of it."
+  }
+ ],
+ "attendance": 12748,
+ "weather": "Bitter cold, high of 28 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "BUF": [],
+  "LOU": []
+ },
+ "book": "Buffalo-at-Louisville-1951-11-18"
+}

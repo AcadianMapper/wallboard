@@ -1,0 +1,222 @@
+# Hand-written cards for the 1951 season: weather from the weather bureau's daily records, then a few things seen that afternoon.
+# game | kickoff | conditions (1 is a good day) | weather      then: quarter.minutes-left text
+1951-09-23-LOU-BUF | 2:00 p.m. EST | 1 | Dry and cool, high of 63 degrees
+1.12 The champions had hung their tag from the front of the bench, and a Buffalo usher had asked whether it was for sale.
+2.8 The sky was being checked by a good many people who had been here the year before.
+3.9 Dutch Ebersole was pacing the sideline in a suit and had twice reached for his helmet.
+4.7 Duchess the brewery horse had eaten part of a souvenir program and was being walked.
+1951-09-23-MIN-PRO | 2:00 p.m. EST | .8 | Rain and thunder about, high of 74 degrees
+1.12 Season-ticket holders were being handed the clam cake that came with the seat.
+2.8 Nate Perlman had sold a ticket, torn it himself and shown the man to his place.
+3.10 The thunder had moved off over the bay, and Concetta Iannotti was wringing out the towels.
+4.6 Three empty stools had been brought all the way from Minneapolis and set at the end of the bench.
+1951-09-23-STL-TOL | 2:00 p.m. EST | 1 | Haze, then sun, high of 70 degrees
+1.11 Armand Thibault had been introduced with his old club and had waved with his new hat.
+2.9 Kassabaum and his new passing coach were comparing watches and did not agree.
+3.7 Coach Wannamaker had both quarterbacks standing beside him, one at each ear.
+4.8 The glass on the press box had been washed so well that a pigeon had flown into it.
+1951-09-23-KC-HOU | 2:00 p.m. CST | .95 | A morning shower, then steam, high of 88 degrees
+1.12 The Drovers had been sent south in cotton this time.
+2.7 The roughneck had been given a sun hat and a paper fan.
+3.9 Somebody in the north end had held up a sign asking after Mack Tillery.
+4.6 The visitors' trainer had run through 300 pounds of ice and was bargaining for more.
+1951-09-30-KC-BUF | 2:00 p.m. EST | 1 | Dry and cool, high of 56 degrees
+1.11 Coach Stoddard's bugle had been answered by the church across Jefferson Avenue.
+2.8 August Dressel was back in the overcoat and looked relieved about it.
+3.9 Iggy Wozniak had started a second pickle jar.
+4.7 A section of elevator men had begun to count the plays out loud, for reasons of their own.
+1951-09-30-LOU-PRO | 2:00 p.m. EST | 1 | Clear after a night frost, high of 54 degrees
+1.12 Cordelia Pell had paid for her own ticket and asked Nate Perlman for a receipt.
+2.9 Gino Baldassari was selling rolls behind the south stand, out of his father's truck.
+3.8 The upside-down anchor had been noticed by a boy, who was told it was for luck.
+4.7 A bus had backfired in Elmgrove Avenue and both lines had jumped.
+1951-09-30-MIN-TOL | 2:00 p.m. EST | .94 | A little rain, high of 64 degrees
+1.12 Pop Ziegler's vinegar had been moved downwind at the request of the visitors.
+2.7 The Glass Bowl's drains had been heard to gargle.
+3.9 Aasgaard was explaining the grades of pine to Clement Riggs, who was explaining plate glass back.
+4.8 Two boys in the scoreboard had put up a nine upside down and were discussing it.
+1951-09-30-STL-HOU | 2:00 p.m. CST | 1 | Clear and hot, high of 88 degrees
+1.11 Every seat had been sold by Thursday, and the ropes were up at the north end.
+2.9 Coach Creel was writing fast and had run out of postage in the first quarter.
+3.7 Otto Vollmer had sent a case of beer to the officials' room and had it sent back with thanks.
+4.9 A water bucket had been left in the sun and was no longer any use.
+1951-10-07-TOL-LOU | 2:00 p.m. CST | .86 | Rain and a thunderstorm, high of 70 degrees
+1.12 The championship pennant had been run up the pole over right field and had got soaked.
+2.8 Winn Talbott was giving the river stage and the score in the same breath.
+3.9 Lavinia Oates had sent a man back for dry socks, and he had gone.
+4.7 The calliope was steaming in the rain like a horse.
+1951-10-07-HOU-KC | 2:00 p.m. CST | 1 | Dry and cool, high of 57 degrees
+1.12 The Derrickmen were enjoying the weather and had said so to everybody.
+2.9 A steer had been named for Travis Kinchloe and was not doing well in the judging.
+3.8 The horse that brought the ball had to be shown the way back.
+4.8 Len Farraday was reading hog prices to a hush.
+1951-10-07-BUF-MIN | 1:30 p.m. CST | 1 | Dry and chilly, high of 50 degrees
+1.12 The captains had sawn the log in 41 seconds, which was a record.
+2.8 The framed letter about flour had been turned to the wall by somebody on the Buffalo side.
+3.7 Hank Ostrow's old teammates were calling to him by a name that could not be printed in the program.
+4.9 A mattress had come down off the right-field wall and two boys were sitting on it.
+1951-10-07-PRO-STL | 2:00 p.m. CST | 1 | Overcast and cool, high of 54 degrees
+1.12 Armand Thibault and Frankie Gallo had shaken hands at midfield and been photographed in each other's hats.
+2.7 The towboat pilot was sounding his whistle a good half second after everyone else had seen it.
+3.9 Alma Vollmer had rotated the visitors' shoes as well, out of habit.
+4.8 The two oldest ushers were following Thibault along the rail and offering advice in French.
+1951-10-14-BUF-PRO | 2:00 p.m. EST | 1 | Fog early, then clear, high of 57 degrees
+1.12 The Buffalo crowd had come down by train, a hundred and forty of them, and had eaten the north gate out of clam cakes.
+2.8 Dressel and Iannotti were sitting together and not discussing money.
+3.7 Burt Sayles had leaned out of the gymnasium window to settle a question of who had the ball.
+4.9 The tuba had been stored for the winter with a sandwich in it, and this had now been discovered.
+1951-10-14-TOL-HOU | 2:00 p.m. CST | 1 | Sun and haze, high of 81 degrees
+1.12 Jess Overstreet had been given a hand by the crowd and a box of spark plugs by the Houston bench.
+2.8 Dr. Bedichek had treated a linebacker and a police horse, in that order.
+3.9 Benny Szabo had admitted to being too warm.
+4.7 The fiddle band had broken two strings and gone on with what was left.
+1951-10-14-LOU-MIN | 1:30 p.m. CST | .85 | Thunder and rain, high of 62 degrees
+1.12 Junius Tate had been asked which bench was his and had pointed to both.
+2.9 Lightning had been seen over Lake Street, and the man on the grandstand roof had come down.
+3.8 The log was too wet to saw and had been hit with an axe instead.
+4.7 Mrs. Pell had put her ledger inside her coat and was writing by feel.
+1951-10-14-KC-STL | 2:00 p.m. CST | 1 | Dry and warm, high of 77 degrees
+1.11 Franks had a stopwatch on Lindenauer and Kassabaum had one on Franks.
+2.8 The brewery wagon had been stopped at the gate by a man who wanted to see its ticket.
+3.9 Boyd Tunnell was betting hats with a stranger and had lost the one he was wearing.
+4.7 The pigeons had come down off the roof and were walking along the 20.
+1951-10-21-HOU-BUF | 2:00 p.m. EST | 1 | Dry and mild, high of 72 degrees
+1.12 Satterlee had brought his heavy coat to Buffalo and was carrying it.
+2.8 Somebody had painted the words "428 yards" on a bedsheet and hung it over the rail.
+3.9 The bell ringer had called in his brother to spell him.
+4.7 The Houston bench had asked for water, and Buffalo had sent over a bucket from Lake Erie with its compliments.
+1951-10-21-STL-LOU | 2:00 p.m. CST | 1 | Morning fog, then warm, high of 78 degrees
+1.12 Uncle Dell Purdy had found the pennant's rope frayed and was splicing it on the sideline.
+2.9 The fog had burned off the river, and there were boats stopped to watch.
+3.8 Winston Ashby's saxophone had been left on the bench and a small boy was being kept from it.
+4.6 The calliope man had been asked not to play during the signals and was sulking.
+1951-10-21-PRO-TOL | 2:00 p.m. EST | 1 | Haze, high of 76 degrees
+1.12 The Anchors had come by day coach again, and had brought a checkerboard.
+2.8 Sully Nagle was polishing helmets between the quarters and had got one of Providence's by mistake.
+3.7 Fritz Amstutz had apologized to the Providence mothers in advance.
+4.8 Morley Hitchens had brought his whole high school and was making it sit down.
+1951-10-21-MIN-KC | 2:00 p.m. CST | .82 | Thunderstorm, high of 77 degrees
+1.12 The packinghouse whistle had gone off twice and was being mistaken for the referee's.
+2.9 The rain had come all at once, and the brass had emptied its horns over the rail.
+3.8 The infield was bare and had turned to something like gravy.
+4.7 The horse had declined to come out.
+1951-10-28-PRO-BUF | 2:00 p.m. EST | .93 | Gray and raw, a little rain, high of 46 degrees
+1.12 Chestnuts were being sold in the aisles by a man who was eating the profits.
+2.7 Dr. Rossi, the dentist, had been asked to look at a Buffalo guard and had told him what it would cost.
+3.9 The lake wind was blowing straight through the open end.
+4.8 Steve Kosciuk had turned his good ear to the referee and did not like what was in it.
+1951-10-28-HOU-LOU | 2:00 p.m. CST | 1 | Overcast, high of 59 degrees
+1.12 The tag was hanging from the crossbar of the home goal, where Mrs. Pell had had it nailed.
+2.9 The sheriff from the title game had been sent for, as a joke, and had come.
+3.8 Alvin Broadus had been pointed out to a party of schoolchildren.
+4.7 Satterlee had walked down to the goal post to have a look at the tag and been walked back.
+1951-10-28-TOL-KC | 2:00 p.m. CST | 1 | Haze, high of 67 degrees
+1.11 Sgt. Pickard had put ice on a man before he was hurt, to save time.
+2.8 A 4-H club had been let in free and had brought its calves.
+3.7 Ed Wannamaker was shouting to his brother across ten feet of bench.
+4.9 The wind had dropped, and it could be told that it had.
+1951-10-28-STL-MIN | 1:30 p.m. CST | .97 | Dry and cold, high of 48 degrees
+1.12 Swede Nyberg had read a letter from Camp Rucker over the air, and it had asked for the score.
+2.8 Norm Kubiak had paid his way in and was calling the signals from the fourth row.
+3.9 One of the watches had stopped with the cold.
+4.7 The coffee was being sold by the thermos.
+1951-11-04-KC-PRO | 1:30 p.m. EST | 1 | Clear and cold, high of 53 degrees
+1.12 The clam-cake scale had been tested by the city and found to be generous.
+2.8 Brown had played on the field the day before, and one of its shoes had been turned up at the 40.
+3.9 Duke Carbone was in the stand with a turkey, which he was raffling.
+4.8 Iannotti had gone to the gate again and had come back walking faster.
+1951-11-04-LOU-TOL | 1:30 p.m. EST | .84 | Bitter cold with flurries, high of 30 degrees
+1.12 The field had frozen in the shape it was left in.
+2.8 The Packets' whistle had split, and Uncle Dell was warming another one in his armpit.
+3.7 Boots Mallory had got his boots back from the museum and was wearing them.
+4.9 Somebody had lit a fire in a glazier's pail, and there was a line for it.
+1951-11-04-MIN-HOU | 2:00 p.m. CST | 1 | Dry, high of 65 degrees
+1.12 The Sawyers had taken off their sweaters for the photographer and left them off.
+2.9 The water crate was still full.
+3.7 Colonel Hadley had lost his place on the roster and was calling the linemen by their home towns.
+4.8 The roughneck's small daughter had climbed four rungs of the derrick and been brought down.
+1951-11-04-BUF-STL | 2:00 p.m. CST | .9 | Hard cold, high of 31 degrees
+1.12 The river had smoke coming off it, and the pilot was sounding his whistle mostly for warmth.
+2.8 Vollmer had put the hot bricks out again and charged a nickel this time.
+3.9 The Buffalo men were in short sleeves and wished this to be noticed.
+4.7 The band had put away everything with a valve.
+1951-11-11-TOL-BUF | 1:30 p.m. EST | .97 | Cold and hazy, high of 48 degrees
+1.12 A minute's silence had been kept for Armistice Day, and a boat on the lake had kept it too.
+2.8 Dressel and Riggs had shaken hands on a new bet and had both written it down.
+3.9 The crowd had begun to ask each other whether there was any rule about ties.
+4.7 Gene Hallahan was talking to his men with his hands, as his voice had gone.
+1951-11-11-PRO-HOU | 2:00 p.m. CST | 1 | Dry and warm, high of 76 degrees
+1.12 The Armistice Day parade had ended on the field and was slow to leave it.
+2.9 Mossy Flynn had driven the bus from the station himself and gone to the wrong stadium first.
+3.8 Concetta Iannotti had been given a chair by the Houston bench, and a fan.
+4.7 Somebody had climbed the derrick who was not the roughneck.
+1951-11-11-LOU-KC | 2:00 p.m. CST | .87 | Fog and rain, high of 60 degrees
+1.12 The color guard had gone off, and the last of the veterans were finding seats along the third-base line.
+2.8 The fog was low enough that Spivey's practice kicks had been going up and not being seen to come down.
+3.9 Cordelia Pell had been offered a seat under Tunnell's umbrella and had brought her own.
+4.8 Shorty Dell had saddled the horse and then thought better of it.
+1951-11-11-MIN-STL | 2:00 p.m. CST | 1 | Fog, then sun, high of 63 degrees
+1.12 The teams had stood along both goal lines for the bugle.
+2.7 Alma Vollmer was mending a Sawyer's sleeve, having found him in her kitchen.
+3.9 Doc Hennessy had cured a cramp with something he used to give the camels.
+4.8 Coach Brandvold was watching a T formation with great attention and no pleasure.
+1951-11-18-BUF-LOU | 2:00 p.m. CST | .88 | Bitter cold, high of 28 degrees
+1.12 The river had skim ice in the slips.
+2.9 The calliope's whistles had been wrapped in flannel and sounded as though they had colds.
+3.7 A tobacco barn stove had been set up behind each bench, and the substitutes had grown attached to them.
+4.8 Hoke Messer's yardstick had snapped in the cold, and he was checking the splits with half of it.
+1951-11-18-TOL-PRO | 1:30 p.m. EST | .96 | Dry and cold, high of 38 degrees
+1.12 The aunts had knitted the whole bench mittens, and they did not match.
+2.8 Ticket holders had been asked to move down together so that the place would look fuller.
+3.9 The steam from the clam-cake kettle had drifted across the end zone.
+4.7 Coach Coyle was still in the sweater and had been offered a coat by the visitors.
+1951-11-18-STL-KC | 2:00 p.m. CST | .97 | Haze and cold, high of 39 degrees
+1.12 Stoddard had frozen his lip to the bugle and been helped off it.
+2.8 Two thousand men had walked over from the yards in their work clothes.
+3.7 The stopwatches were being kept in a pan of warm water.
+4.9 Tunnell had bought back his hat at a loss.
+1951-11-18-HOU-MIN | 1:30 p.m. CST | .84 | Bitter cold, high of 27 degrees
+1.12 Satterlee had pointed out to everyone he met that he had written to the league about this.
+2.9 The Derrickmen had wrapped their feet in feed sacks.
+3.8 Toivo Lahti had come out with bare arms, and some of the Houston line were looking at them.
+4.7 Ink, coffee and one tuba had frozen.
+1951-11-25-PRO-LOU | 2:00 p.m. CST | .78 | Rain and sleet, high of 56 degrees and falling
+1.12 The Anchors had arrived with an hour to spare and did not know what to do with it.
+2.8 The rain had begun to rattle, and people were turning up their collars to listen to it.
+3.9 The pennant had frozen to its pole.
+4.7 Moses Culpepper had given his gloves to a boy on the chain crew.
+1951-11-25-BUF-TOL | 1:30 p.m. EST | .78 | Freezing rain and sleet, high of 35 degrees
+1.12 Sand had been put down between the hash marks and had already gone to one side.
+2.8 The glass wall of the press box had iced over, and Fritz Amstutz was going by the noise.
+3.9 Nell Garrity was in the fourth row under a tarpaulin with a blank tag in her hand.
+4.6 Dressel and Riggs had stopped speaking and were standing very close together.
+1951-11-25-KC-MIN | 1:30 p.m. CST | .74 | Two inches of snow, high of 29 degrees
+1.12 The end zone two feet short was being measured again, as no one could now see it.
+2.9 The sawdust from the log had been spread at midfield and was the only dry place on it.
+3.7 The Drovers had got the wool out and were not complaining of it.
+4.8 Snow was sliding off the grandstand roof a yard at a time and falling on the same row.
+1951-11-25-HOU-STL | 2:00 p.m. CST | .84 | Rain and sleet, high of 44 degrees
+1.12 The pilot had asked over the whistle whether anybody could see him.
+2.8 Coach Creel had gone over to pencil.
+3.9 Kinchloe was keeping his hand inside his shirt between plays.
+4.7 The tarpaulin had been taken off one corner and had stuck to the rest.
+# Houston and Minneapolis tied for the West at 6-4. A coin put the playoff at Minneapolis
+1951-12-02-HOU-MIN | 1:30 p.m. CST | .95 | Fog and a thaw, high of 48 degrees
+1.13 The field had thawed on top and not underneath, and the cleats were finding out where.
+1.6 The coin from the league office was being shown to people in the front row.
+2.11 Coach Creel was writing on dry paper, with ink, and looked content.
+2.5 The mattresses had been left out in the snow all week and had doubled in weight.
+3.11 The half log had gone to Lindqvist, who was using it as a footstool.
+3.4 Fog had come over the right-field wall, and the scoreboard man was working from hearsay.
+4.11 The roughneck had come along on the train with nothing to climb.
+4.4 Nobody in the grandstand was sitting.
+# The title game, at the division winner with the better record
+1951-12-09-MIN-BUF | 1:30 p.m. EST | .84 | Rain turning to sleet, high of 39 degrees
+1.13 Cordelia Pell had carried the tag up from Louisville in a hatbox and hung it on a nail behind the south goal.
+1.6 August Dressel had taken a seat in the top row and could be seen against the sky.
+2.11 The elevator men had begun counting the plays again.
+2.5 Thorvald Aasgaard had brought the flour letter with him and was reading it to strangers.
+3.11 Iggy Wozniak had run out of dry towels and was handing out bar rags.
+3.4 The three stools had been set at the end of the Minneapolis bench and nobody had put a coat on them.
+4.11 The bell ringer had wound a scarf around the rope.
+4.4 The rain had gone to sleet and was ticking on the helmets.

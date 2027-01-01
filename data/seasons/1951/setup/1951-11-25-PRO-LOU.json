@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "LOU",
+ "seed": 1951112501,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.78
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Anchors had arrived with an hour to spare and did not know what to do with it."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The rain had begun to rattle, and people were turning up their collars to listen to it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The pennant had frozen to its pole."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Moses Culpepper had given his gloves to a boy on the chain crew."
+  }
+ ],
+ "attendance": 9758,
+ "weather": "Rain and sleet, high of 56 degrees and falling",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "PRO": [],
+  "LOU": []
+ },
+ "book": "Providence-at-Louisville-1951-11-25"
+}

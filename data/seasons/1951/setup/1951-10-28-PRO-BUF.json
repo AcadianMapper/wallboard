@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "BUF",
+ "seed": 1951102801,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   0.93
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Chestnuts were being sold in the aisles by a man who was eating the profits."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "Dr. Rossi, the dentist, had been asked to look at a Buffalo guard and had told him what it would cost."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The lake wind was blowing straight through the open end."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Steve Kosciuk had turned his good ear to the referee and did not like what was in it."
+  }
+ ],
+ "attendance": 16895,
+ "weather": "Gray and raw, a little rain, high of 46 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "PRO": [],
+  "BUF": []
+ },
+ "book": "Providence-at-Buffalo-1951-10-28"
+}

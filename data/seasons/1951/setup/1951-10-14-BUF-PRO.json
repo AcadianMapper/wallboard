@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "PRO",
+ "seed": 1951101401,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Buffalo crowd had come down by train, a hundred and forty of them, and had eaten the north gate out of clam cakes."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Dressel and Iannotti were sitting together and not discussing money."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Burt Sayles had leaned out of the gymnasium window to settle a question of who had the ball."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "The tuba had been stored for the winter with a sandwich in it, and this had now been discovered."
+  }
+ ],
+ "attendance": 6767,
+ "weather": "Fog early, then clear, high of 57 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "BUF": [],
+  "PRO": []
+ },
+ "book": "Buffalo-at-Providence-1951-10-14"
+}

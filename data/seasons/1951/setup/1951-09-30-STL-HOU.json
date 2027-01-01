@@ -1,0 +1,65 @@
+{
+ "away": "STL",
+ "home": "HOU",
+ "seed": 1951093004,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Every seat had been sold by Thursday, and the ropes were up at the north end."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Coach Creel was writing fast and had run out of postage in the first quarter."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Otto Vollmer had sent a case of beer to the officials' room and had it sent back with thanks."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "A water bucket had been left in the sun and was no longer any use."
+  }
+ ],
+ "attendance": 14500,
+ "weather": "Clear and hot, high of 88 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "STL": [],
+  "HOU": []
+ },
+ "book": "St-Louis-at-Houston-1951-09-30"
+}

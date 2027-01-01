@@ -1,0 +1,67 @@
+{
+ "away": "PRO",
+ "home": "TOL",
+ "seed": 1951102103,
+ "firstReceiver": "TOL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Anchors had come by day coach again, and had brought a checkerboard."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Sully Nagle was polishing helmets between the quarters and had got one of Providence's by mistake."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Fritz Amstutz had apologized to the Providence mothers in advance."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Morley Hitchens had brought his whole high school and was making it sit down."
+  }
+ ],
+ "attendance": 8343,
+ "weather": "Haze, high of 76 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "PRO": [],
+  "TOL": [
+   37
+  ]
+ },
+ "book": "Providence-at-Toledo-1951-10-21"
+}

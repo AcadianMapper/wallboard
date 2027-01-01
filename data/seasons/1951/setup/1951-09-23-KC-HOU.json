@@ -1,0 +1,65 @@
+{
+ "away": "KC",
+ "home": "HOU",
+ "seed": 1951092304,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.95
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Drovers had been sent south in cotton this time."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "The roughneck had been given a sun hat and a paper fan."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Somebody in the north end had held up a sign asking after Mack Tillery."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "The visitors' trainer had run through 300 pounds of ice and was bargaining for more."
+  }
+ ],
+ "attendance": 13361,
+ "weather": "A morning shower, then steam, high of 88 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "KC": [],
+  "HOU": []
+ },
+ "book": "Kansas-City-at-Houston-1951-09-23"
+}

@@ -1,0 +1,65 @@
+{
+ "away": "HOU",
+ "home": "BUF",
+ "seed": 1951102101,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Satterlee had brought his heavy coat to Buffalo and was carrying it."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Somebody had painted the words \"428 yards\" on a bedsheet and hung it over the rail."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The bell ringer had called in his brother to spell him."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The Houston bench had asked for water, and Buffalo had sent over a bucket from Lake Erie with its compliments."
+  }
+ ],
+ "attendance": 19253,
+ "weather": "Dry and mild, high of 72 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "HOU": [],
+  "BUF": []
+ },
+ "book": "Houston-at-Buffalo-1951-10-21"
+}

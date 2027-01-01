@@ -1,0 +1,86 @@
+{
+ "away": "MIN",
+ "home": "BUF",
+ "seed": 1951120901,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 13,
+   "x": "Cordelia Pell had carried the tag up from Louisville in a hatbox and hung it on a nail behind the south goal."
+  },
+  {
+   "q": 1,
+   "before": 6,
+   "x": "August Dressel had taken a seat in the top row and could be seen against the sky."
+  },
+  {
+   "q": 2,
+   "before": 11,
+   "x": "The elevator men had begun counting the plays again."
+  },
+  {
+   "q": 2,
+   "before": 5,
+   "x": "Thorvald Aasgaard had brought the flour letter with him and was reading it to strangers."
+  },
+  {
+   "q": 3,
+   "before": 11,
+   "x": "Iggy Wozniak had run out of dry towels and was handing out bar rags."
+  },
+  {
+   "q": 3,
+   "before": 4,
+   "x": "The three stools had been set at the end of the Minneapolis bench and nobody had put a coat on them."
+  },
+  {
+   "q": 4,
+   "before": 11,
+   "x": "The bell ringer had wound a scarf around the rope."
+  },
+  {
+   "q": 4,
+   "before": 4,
+   "x": "The rain had gone to sleet and was ticking on the helmets."
+  }
+ ],
+ "attendance": 15742,
+ "weather": "Rain turning to sleet, high of 39 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "MIN": [],
+  "BUF": []
+ },
+ "post": "Title game",
+ "book": "Minneapolis-at-Buffalo-1951-12-09"
+}

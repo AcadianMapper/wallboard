@@ -1,0 +1,65 @@
+{
+ "away": "STL",
+ "home": "KC",
+ "seed": 1951111803,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.97
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Stoddard had frozen his lip to the bugle and been helped off it."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Two thousand men had walked over from the yards in their work clothes."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "The stopwatches were being kept in a pan of warm water."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "Tunnell had bought back his hat at a loss."
+  }
+ ],
+ "attendance": 10355,
+ "weather": "Haze and cold, high of 39 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "STL": [],
+  "KC": []
+ },
+ "book": "St-Louis-at-Kansas-City-1951-11-18"
+}

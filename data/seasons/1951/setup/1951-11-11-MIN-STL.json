@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "STL",
+ "seed": 1951111104,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The teams had stood along both goal lines for the bugle."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "Alma Vollmer was mending a Sawyer's sleeve, having found him in her kitchen."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Doc Hennessy had cured a cramp with something he used to give the camels."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Coach Brandvold was watching a T formation with great attention and no pleasure."
+  }
+ ],
+ "attendance": 14187,
+ "weather": "Fog, then sun, high of 63 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "MIN": [],
+  "STL": []
+ },
+ "book": "Minneapolis-at-St-Louis-1951-11-11"
+}

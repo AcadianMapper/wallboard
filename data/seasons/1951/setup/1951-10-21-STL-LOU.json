@@ -1,0 +1,65 @@
+{
+ "away": "STL",
+ "home": "LOU",
+ "seed": 1951102102,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Uncle Dell Purdy had found the pennant's rope frayed and was splicing it on the sideline."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "The fog had burned off the river, and there were boats stopped to watch."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Winston Ashby's saxophone had been left on the bench and a small boy was being kept from it."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "The calliope man had been asked not to play during the signals and was sulking."
+  }
+ ],
+ "attendance": 13919,
+ "weather": "Morning fog, then warm, high of 78 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "STL": [],
+  "LOU": []
+ },
+ "book": "St-Louis-at-Louisville-1951-10-21"
+}

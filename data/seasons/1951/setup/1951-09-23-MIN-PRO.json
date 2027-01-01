@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "PRO",
+ "seed": 1951092302,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   0.8
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Season-ticket holders were being handed the clam cake that came with the seat."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Nate Perlman had sold a ticket, torn it himself and shown the man to his place."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "The thunder had moved off over the bay, and Concetta Iannotti was wringing out the towels."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Three empty stools had been brought all the way from Minneapolis and set at the end of the bench."
+  }
+ ],
+ "attendance": 6019,
+ "weather": "Rain and thunder about, high of 74 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "MIN": [],
+  "PRO": []
+ },
+ "book": "Minneapolis-at-Providence-1951-09-23"
+}

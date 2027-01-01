@@ -1,0 +1,67 @@
+{
+ "away": "LOU",
+ "home": "KC",
+ "seed": 1951111103,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.87
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The color guard had gone off, and the last of the veterans were finding seats along the third-base line."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The fog was low enough that Spivey's practice kicks had been going up and not being seen to come down."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Cordelia Pell had been offered a seat under Tunnell's umbrella and had brought her own."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Shorty Dell had saddled the horse and then thought better of it."
+  }
+ ],
+ "attendance": 9806,
+ "weather": "Fog and rain, high of 60 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "LOU": [
+   37
+  ],
+  "KC": []
+ },
+ "book": "Louisville-at-Kansas-City-1951-11-11"
+}

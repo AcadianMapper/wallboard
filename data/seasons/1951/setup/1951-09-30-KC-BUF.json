@@ -1,0 +1,67 @@
+{
+ "away": "KC",
+ "home": "BUF",
+ "seed": 1951093001,
+ "firstReceiver": "KC",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Coach Stoddard's bugle had been answered by the church across Jefferson Avenue."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "August Dressel was back in the overcoat and looked relieved about it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Iggy Wozniak had started a second pickle jar."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "A section of elevator men had begun to count the plays out loud, for reasons of their own."
+  }
+ ],
+ "attendance": 21623,
+ "weather": "Dry and cool, high of 56 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "KC": [
+   85
+  ],
+  "BUF": []
+ },
+ "book": "Kansas-City-at-Buffalo-1951-09-30"
+}

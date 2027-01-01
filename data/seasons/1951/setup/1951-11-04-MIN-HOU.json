@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "HOU",
+ "seed": 1951110403,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Sawyers had taken off their sweaters for the photographer and left them off."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "The water crate was still full."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Colonel Hadley had lost his place on the roster and was calling the linemen by their home towns."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "The roughneck's small daughter had climbed four rungs of the derrick and been brought down."
+  }
+ ],
+ "attendance": 12702,
+ "weather": "Dry, high of 65 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "MIN": [],
+  "HOU": []
+ },
+ "book": "Minneapolis-at-Houston-1951-11-04"
+}

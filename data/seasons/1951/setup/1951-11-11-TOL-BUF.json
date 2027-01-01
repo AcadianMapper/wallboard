@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "BUF",
+ "seed": 1951111101,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.97
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "A minute's silence had been kept for Armistice Day, and a boat on the lake had kept it too."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Dressel and Riggs had shaken hands on a new bet and had both written it down."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The crowd had begun to ask each other whether there was any rule about ties."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Gene Hallahan was talking to his men with his hands, as his voice had gone."
+  }
+ ],
+ "attendance": 17941,
+ "weather": "Cold and hazy, high of 48 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "TOL": [],
+  "BUF": []
+ },
+ "book": "Toledo-at-Buffalo-1951-11-11"
+}

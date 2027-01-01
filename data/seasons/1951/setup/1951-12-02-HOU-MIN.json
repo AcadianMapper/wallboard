@@ -1,0 +1,86 @@
+{
+ "away": "HOU",
+ "home": "MIN",
+ "seed": 1951120201,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.95
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 13,
+   "x": "The field had thawed on top and not underneath, and the cleats were finding out where."
+  },
+  {
+   "q": 1,
+   "before": 6,
+   "x": "The coin from the league office was being shown to people in the front row."
+  },
+  {
+   "q": 2,
+   "before": 11,
+   "x": "Coach Creel was writing on dry paper, with ink, and looked content."
+  },
+  {
+   "q": 2,
+   "before": 5,
+   "x": "The mattresses had been left out in the snow all week and had doubled in weight."
+  },
+  {
+   "q": 3,
+   "before": 11,
+   "x": "The half log had gone to Lindqvist, who was using it as a footstool."
+  },
+  {
+   "q": 3,
+   "before": 4,
+   "x": "Fog had come over the right-field wall, and the scoreboard man was working from hearsay."
+  },
+  {
+   "q": 4,
+   "before": 11,
+   "x": "The roughneck had come along on the train with nothing to climb."
+  },
+  {
+   "q": 4,
+   "before": 4,
+   "x": "Nobody in the grandstand was sitting."
+  }
+ ],
+ "attendance": 8951,
+ "weather": "Fog and a thaw, high of 48 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "HOU": [],
+  "MIN": []
+ },
+ "post": "Western playoff",
+ "book": "Houston-at-Minneapolis-1951-12-02"
+}

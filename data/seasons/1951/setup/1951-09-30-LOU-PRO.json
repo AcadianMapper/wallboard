@@ -1,0 +1,65 @@
+{
+ "away": "LOU",
+ "home": "PRO",
+ "seed": 1951093002,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Cordelia Pell had paid for her own ticket and asked Nate Perlman for a receipt."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Gino Baldassari was selling rolls behind the south stand, out of his father's truck."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "The upside-down anchor had been noticed by a boy, who was told it was for luck."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "A bus had backfired in Elmgrove Avenue and both lines had jumped."
+  }
+ ],
+ "attendance": 8933,
+ "weather": "Clear after a night frost, high of 54 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "LOU": [],
+  "PRO": []
+ },
+ "book": "Louisville-at-Providence-1951-09-30"
+}

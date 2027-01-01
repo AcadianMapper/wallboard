@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "KC",
+ "seed": 1951102803,
+ "firstReceiver": "TOL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Sgt. Pickard had put ice on a man before he was hurt, to save time."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "A 4-H club had been let in free and had brought its calves."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Ed Wannamaker was shouting to his brother across ten feet of bench."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "The wind had dropped, and it could be told that it had."
+  }
+ ],
+ "attendance": 11884,
+ "weather": "Haze, high of 67 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "TOL": [],
+  "KC": []
+ },
+ "book": "Toledo-at-Kansas-City-1951-10-28"
+}
