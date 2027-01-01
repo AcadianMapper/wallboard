@@ -1,0 +1,182 @@
+# Hand-written cards for the 1950 season: weather from the weather bureau's daily records, then a few things seen that afternoon.
+# game | kickoff | conditions (1 is a good day) | weather      then: quarter.minutes-left text
+1950-10-01-STL-BUF | 2:00 p.m. EST | 1 | Dry and warm, high of 82 degrees
+1.12 Nobody had brought a lantern this time, though several people said they had thought about it.
+2.9 Duchess the brewery horse had come out with the kicking tee and would not go back.
+3.7 August Dressel was walking the top row of the grandstand in his overcoat, in 80 degrees.
+4.11 The bell ringer had moved down ten rows to be sure of what he was ringing for.
+1950-10-01-KC-TOL | 2:00 p.m. EST | 1 | Morning fog, then sun, high of 77 degrees
+1.11 A glazier's truck was parked behind the end zone with its ladder up, in case.
+2.6 Coach Stoddard had blown a bugle to call back his kicking team, and the Toledo band had answered it.
+3.10 Two boys had been found living in the scoreboard and were allowed to stay.
+4.8 The Drovers' trainer was giving ice to men who had not asked for it.
+1950-10-01-LOU-PRO | 2:00 p.m. EST | 1 | Dry and hot, high of 86 degrees
+1.12 The man who weighed the clam cakes had taken off his tie and was weighing them without it.
+2.8 Cordelia Pell was keeping her own play-by-play in a tobacco ledger.
+3.6 Three Anchors were sharing one dipper and a difference of opinion about it.
+4.9 Sal Iannotti had gone out to the gate to see whether anyone else was coming.
+1950-10-01-MIN-HOU | 2:00 p.m. CST | 1 | Dry and hot, high of 85 degrees
+1.11 The Sawyers had been told about the heat by letter and had not believed it.
+2.7 Thorvald Aasgaard was sitting under a beach umbrella somebody had sold him.
+3.9 The Houston water crate was down to its last layer.
+4.6 A mockingbird had learned the referee's whistle and used it twice.
+1950-10-08-BUF-LOU | 2:00 p.m. CST | .72 | Rain, heavy at times, high of 61 degrees
+1.12 The calliope had taken on water and was playing everything a little flat.
+2.9 The line down the middle of the field had washed away, and Referee Warren Tull was using his hat.
+3.11 Iggy Wozniak had run out of dry towels and was handing out a curtain.
+4.7 A tobacco canvas had been pulled over the better seats, and the people beneath it were singing.
+1950-10-08-TOL-MIN | 1:30 p.m. CST | 1 | Dry, high of 56 degrees
+1.12 Half of the sawn log was still lying at the 50 and had to be carried off by the captains.
+2.8 The mattresses on the right-field wall had been borrowed from a hotel, which had sent a man to watch them.
+3.6 A streetcar on Nicollet Avenue had stopped so that its passengers could see.
+4.10 Coach Wannamaker and his brother were not speaking, which left Toledo without a staff.
+1950-10-08-PRO-KC | 2:00 p.m. CST | 1 | Dry, high of 63 degrees
+1.12 The horse that brought in the ball had stayed to eat the grass behind the north goal.
+2.7 The Anchors had been on a train since Friday morning and some of them were still swaying.
+3.9 Boyd Tunnell was buying cattle from a man in the next box.
+4.6 Len Farraday had read the hog prices over the loudspeaker by mistake, to applause.
+1950-10-08-HOU-STL | 2:00 p.m. CST | .95 | Sprinkles, high of 57 degrees
+1.12 Otto Vollmer had sent a boy down the front rows with a cloth.
+2.9 The river pilot on the dugout roof had been asked by the umpires' room to face the other way.
+3.6 Dub Satterlee had landed his airplane at the wrong field and come in at half time.
+4.8 The Houston bench was wearing every coat it owned.
+1950-10-15-BUF-HOU | 2:00 p.m. CST | 1 | Dry and hot, high of 86 degrees
+1.11 The Scoopers' wool jerseys were steaming, and Doc Pfeiffer was treating it as he would have in a horse.
+2.7 The roughneck at the foot of the derrick had brought a sandwich up with him last week and dropped it, and now wore a lunch pail.
+3.8 Hap Delahunt was broadcasting from a stepladder, there being no roof.
+4.9 The grass had begun to come up in squares.
+1950-10-15-TOL-PRO | 1:30 p.m. EST | 1 | Dry, high of 58 degrees
+1.12 A man was going along the rows selling shares in the Anchors for a dollar.
+2.8 One of Iannotti's aunts had come down to the bench with a needle and thread.
+3.7 Brown's band had left its bass drum behind on Saturday and someone had found the stick.
+4.6 The gymnasium window had been opened so that Burt Sayles could lean farther out.
+1950-10-15-LOU-STL | 2:00 p.m. CST | 1 | Dry and warm, high of 82 degrees
+1.12 Coach Kassabaum had a stopwatch going on the sun.
+2.9 Alma Vollmer was sending back a pair of shoes with a note pinned to it.
+3.10 An excursion boat on the river had answered the pilot's whistle and the two were now in conversation.
+4.5 Coach Rusk had said something and was waiting to find out whether anyone had heard.
+1950-10-15-KC-MIN | 1:30 p.m. CST | .96 | A shower before noon, high of 74 degrees
+1.12 The Drovers had asked to see the wall before agreeing to run toward it.
+2.7 A mattress had come down and was being put back up by four policemen.
+3.8 Russ Halloran's stool was on the sideline with a sign on it that said RESERVED.
+4.9 Two box elder bugs had got into the press telephone.
+1950-10-22-PRO-BUF | 1:30 p.m. EST | 1 | Dry, high of 54 degrees
+1.12 A banner had been hung from the third tier that said LIGHTS NOT REQUIRED.
+2.8 The fish fry had reached the lower grandstand.
+3.9 The Anchors had walked from the station to save the cab fare and arrived in good order.
+4.6 Somebody was ringing a second bell and was being looked for.
+1950-10-22-HOU-TOL | 1:30 p.m. EST | .98 | Fog at breakfast, high of 61 degrees
+1.11 Houston's linemen had been introduced to sauerkraut the night before.
+2.8 Clement Riggs had put in a new pane behind the press box and was standing in front of it.
+3.7 The band had formed a large T and could not remember how to get out of it.
+4.10 A fan had brought his own window.
+1950-10-22-MIN-LOU | 2:00 p.m. CST | .92 | Showers, high of 69 degrees
+1.12 The Sawyers' coach had asked for the calliope to be stopped and had been given a form.
+2.9 Steam was coming from the gate and no music, and then a great deal of both.
+3.8 Mrs. Pell had lent her umbrella to the head linesman.
+4.7 The outfield fence advertised a cough drop, and the whole east stand seemed to have taken the hint.
+1950-10-22-STL-KC | 2:00 p.m. CST | 1 | Dry, high of 67 degrees
+1.12 The two clubs had come in on the same train and were still arguing about the dining car.
+2.7 A bull had been brought to the game by a breeder and had a better seat than most.
+3.9 Coach Kassabaum was timing Coach Stoddard's bugle.
+4.8 The wind had gone around to the stockyards, and people were mentioning it.
+1950-10-29-BUF-TOL | 1:30 p.m. EST | 1 | Dry and hazy, high of 70 degrees
+1.12 Four carloads of Buffalo people had come down on the morning train with their own sausage.
+2.8 The two owners were sitting together and had bet a boxcar of something.
+3.6 A Halloween pumpkin had been put on top of the goal post and nobody would own up to it.
+4.9 The Buffalo visitors were singing in one end zone stand and the Toledo band was playing something else in the other.
+1950-10-29-KC-LOU | 2:00 p.m. CST | 1 | Dry and warm, high of 78 degrees
+1.12 The calliope had learned a cowboy song for the occasion.
+2.7 The tobacco buyers had a row to themselves and were bidding on the kicks.
+3.8 Uncle Dell Purdy was sewing a shoulder pad with harness thread.
+4.6 Coach Stoddard had lost his voice and was using the bugle for everything.
+1950-10-29-HOU-PRO | 1:30 p.m. EST | 1 | Dry, high of 65 degrees
+1.12 The Derrickmen had been two nights on the train and had won each other's money twice over.
+2.8 Dub Satterlee had bought forty pounds of clam cakes and was having them passed along the row.
+3.7 The college had left a goal line drawn in the wrong place, and the officials were walking around it.
+4.10 The sun was low over the stand and the receivers had begun to shade their eyes.
+1950-10-29-STL-MIN | 1:30 p.m. CST | 1 | Dry and warm, high of 77 degrees
+1.12 It was warm enough for shirtsleeves, and Minneapolis was treating it as a holiday.
+2.9 Otto Vollmer had asked who was responsible for the seats and been shown a broom.
+3.6 The hotel's man had recognized one of his mattresses.
+4.8 A kite had come down on the 30 and was given back.
+1950-11-05-BUF-KC | 2:00 p.m. CST | 1 | Dry, high of 69 degrees
+1.12 The horse had shied at Buffalo's gold pants.
+2.8 Coach Haggerty had been offered a hat by a rancher and was wearing it over his own.
+3.7 The brown jerseys had been let out at the neck since September, all except one.
+4.9 A freight on the belt line was going by, and the signals were being called between cars.
+1950-11-05-TOL-STL | 2:00 p.m. CST | 1 | Dry, high of 62 degrees
+1.12 The home club had been locked out of both clubhouses and had dressed in a ticket office.
+2.7 The pitcher's mound had been shaved down that week and still tripped an umpire.
+3.9 Gil Tremaine had signed off for a commercial and come back eleven seconds early.
+4.6 The seat wiper had reached the bleachers for the first time.
+1950-11-05-LOU-HOU | 2:00 p.m. CST | 1 | Dry, cold in the morning, high of 74 degrees
+1.12 The Louisville club had brought overcoats for the morning and was now sitting on them.
+2.8 Colonel Tip Hadley had told his listeners it was snowing, to see who was awake.
+3.8 The derrick had been given a coat of orange paint and was not quite dry.
+4.7 A polka had broken out behind the Houston bench.
+1950-11-05-PRO-MIN | 1:30 p.m. CST | 1 | Dry, high of 60 degrees
+1.12 The log that week was oak, and the sawing had held up the kickoff.
+2.9 The Anchors had been lent a set of stockings by the home team.
+3.7 The man on the right-field roof had sold six places up there and was looking at a seventh.
+4.8 Leaves from the park had blown across and covered the 20.
+1950-11-12-LOU-BUF | 1:30 p.m. EST | .93 | Cold, high of 36 degrees
+1.12 The Packets had been given straw for their feet and were discussing it.
+2.8 Smoke was rising from three barrels in the bleachers and a policeman was warming his hands at one.
+3.7 Dressel had finally buttoned the overcoat.
+4.9 The ball had begun to sound like wood when it was kicked.
+1950-11-12-PRO-TOL | 1:30 p.m. EST | .92 | Cold, high of 37 degrees
+1.12 The grass had frozen overnight and the cleats were clicking on it.
+2.7 Pop Ziegler was rubbing vinegar into anyone who held still.
+3.9 Frost had formed on the inside of the press box, and Fritz Amstutz was apologizing for the view.
+4.8 The crowd had moved down and together, and there was a good deal of room around it.
+1950-11-12-MIN-KC | 2:00 p.m. CST | 1 | Dry, high of 55 degrees
+1.12 The livestock show was in town and had sent a brass band and a goat.
+2.9 The Sawyers' equipment truck had been parked in a loading chute and could only go forward.
+3.6 Tunnell had counted the house twice and written down the higher one.
+4.10 The goat had got loose.
+1950-11-12-STL-HOU | 2:00 p.m. CST | 1 | Dry, high of 61 degrees
+1.12 There was a line four deep behind the ropes at the north end.
+2.8 Coach Creel was writing a letter on his knee.
+3.7 Kassabaum had a third stopwatch out, borrowed from a track coach.
+4.9 The roughneck had been up and down so often this year that he had asked for a ladder on both sides.
+1950-11-19-BUF-PRO | 1:30 p.m. EST | 1 | Dry, high of 60 degrees
+1.12 The gatekeeper had let in a wedding party, and it had sat down together.
+2.7 August Dressel had gone over to shake hands with Sal Iannotti and had been talking to him for some time.
+3.8 The clam-cake man had been told to extend credit.
+4.9 Somebody had turned the scoreboard clock back to see whether it would help.
+1950-11-19-TOL-LOU | 2:00 p.m. CST | .66 | Rain all day, high of 62 degrees
+1.12 The ball was being dried with a bath mat between plays.
+2.9 The river was up, and Winn Talbott was giving the stage every ten minutes.
+3.7 The infield had gone first and was now mostly a pond with a hash mark in it.
+4.8 The calliope had gone out with a noise like a kettle.
+1950-11-19-HOU-MIN | 1:30 p.m. CST | .88 | Bitter cold, high of 34 degrees after a low of 11
+1.12 The Derrickmen were wearing newspapers under their jerseys and could be heard coming.
+2.8 The two-man saw had frozen in the log and been left there.
+3.6 Coach Creel's ink had frozen.
+4.7 A coffee urn had been set up behind the Houston bench and was being defended.
+1950-11-19-KC-STL | 2:00 p.m. CST | .66 | Rain all day, high of 62 degrees
+1.12 Otto Vollmer had given up on the seats.
+2.9 The pilot had sounded four blasts, which meant that he could not see the other bank.
+3.8 The Drovers' wool had taken on so much water that the trainer was wringing out sleeves.
+4.6 There were more umbrellas than people.
+1950-11-26-TOL-BUF | 1:30 p.m. EST | .84 | Snow flurries, frozen field, high of 30 degrees
+1.12 The sidelines had been marked with coal dust.
+2.8 The bell rope had frozen stiff, and the bellman was hitting the bell with a shoe.
+3.7 Two men with grain shovels were clearing the yard lines during time-outs and getting a hand for it.
+4.10 The Toledo train had taken eleven hours, and its players were warming themselves by running plays.
+1950-11-26-PRO-LOU | 2:00 p.m. CST | .62 | Snow, three and a half inches, high of 30 degrees
+1.12 The Anchors had come into the station at 12:20 and dressed in the taxis.
+2.9 No one could find the 30-yard line, and the captains had agreed on where it ought to be.
+3.8 The calliope had been lit for warmth and a crowd had gathered around it with its back to the game.
+4.7 The snow had stopped and the field had been swept in strips, like a barber's floor.
+1950-11-26-MIN-STL | 2:00 p.m. CST | .95 | Cold and dry, high of 38 degrees
+1.12 The Mississippi had ice along the edges, and the pilot had come in a fur cap.
+2.8 Vollmer had put a hot brick at every seat in the first four rows.
+3.7 Aasgaard said it was the first comfortable day of the season.
+4.8 Kassabaum had changed hands with his stopwatches so that one could be in a pocket.
+1950-11-26-HOU-KC | 2:00 p.m. CST | .97 | Cold and dry, high of 43 degrees
+1.12 The horse was wearing a blanket and had delivered the ball in its teeth, or so it was announced.
+2.9 Satterlee had bought a cattleman's coat that reached the ground and was leaving a trail.
+3.8 The packinghouse whistle had gone off and half the Drovers had looked up.
+4.9 A man had climbed the light standard to see and was now asking how to get down.

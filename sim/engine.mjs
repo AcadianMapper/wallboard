@@ -6,10 +6,10 @@ import { ERAS } from './eras.mjs';
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 const DIRS = ['L', 'M', 'R'];
 
-export function simulate({ home, away, era = 1950, seed, light = () => 1, firstReceiver }) {
+export function simulate({ home, away, era = 1950, seed, light = () => 1, firstReceiver, unavailable = [] }) {
   const R = makeRng(seed), E = ERAS[era];
   const T = { [home.id]: home, [away.id]: away }, other = id => id === home.id ? away.id : home.id;
-  const plays = [], out = new Set();
+  const plays = [], out = new Set(unavailable);
   const S = { q: 1, clk: E.quarter, score: { [home.id]: 0, [away.id]: 0 }, poss: null, yl: 0, dn: 0, ds: 0, hash: 'M', drive: 0, to: {}, running: false, warned: false };
   let p; // play being built
   // how each club turned up that day: a good or bad afternoon, and a little for playing at home
@@ -196,10 +196,11 @@ export function simulate({ home, away, era = 1950, seed, light = () => 1, firstR
     if (S.q === 4 && S.clk <= 12 && d <= 0 && d >= -3 && toGo + 7 <= 44) return fieldGoal();
     if (S.dn === 4) {
       const must = S.q === 4 && d < 0 && secs < 260 && !(d >= -3 && toGo < 32);
+      const hopeless = d <= -17 && S.q >= 3; // a field goal is no use to a side that far behind
       const sneak = S.ds <= 1 && toGo > 1 && toGo < 48 && R.chance(.42);
       const fgLen = toGo + 7;
       if (!must && !sneak) {
-        if (fgLen <= 39 && !(d < -3 && S.q === 4 && secs < 400) && R.chance(toGo <= 2 ? .3 : .75)) return fieldGoal();
+        if (fgLen <= 39 && !hopeless && !(d < -3 && S.q === 4 && secs < 400) && R.chance(toGo <= 2 ? .3 : .75)) return fieldGoal();
         if (toGo > 36 || (toGo > 31 && S.ds > 6)) return punt();
       }
     }

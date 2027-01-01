@@ -3,12 +3,13 @@ App.start = async function () {
   const A = App, D = A.data, main = document.getElementById('main'), $ = s => document.querySelector(s), esc = Wiki.esc;
   document.getElementById('logo').insertAdjacentHTML('afterbegin', Art.logo);
   const fetchText = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u); return r.text(); }, cache = {};
-  A.game = id => cache[id] ??= (async () => { // plays are stored gzipped, one file per game
+  const unpack = async id => { // plays are stored gzipped, one file per game
     if (A.plain) return (await fetch(`data/seasons/${id.slice(0, 4)}/games/${id}.json`)).json();
     const r = await fetch(`data/seasons/${id.slice(0, 4)}/games/${id}.json.gz`); if (!r.ok) throw new Error(id); const b = new Uint8Array(await r.arrayBuffer());
     if (b[0] !== 0x1f) return JSON.parse(new TextDecoder().decode(b)); // some servers unpack it for us
     return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
-  })();
+  };
+  A.full = {}; A.game = id => cache[id] ??= unpack(id).then(g => { A.full[id] = Box.summary(g); return g; });
   A.head = (title, sub = 'From Wallboard, the pro football encyclopedia') => { document.title = title === 'Main Page' ? 'Wallboard' : title + ' - Wallboard'; main.insertAdjacentHTML('beforeend', `<h1>${title}</h1><p class="sub">${sub}</p>`); };
   A.sortable = root => root.querySelectorAll('table.sortable:not([data-s])').forEach(t => { t.dataset.s = 1; t.querySelectorAll('thead th').forEach((th, i) => { th.classList.add('s'); th.tabIndex = 0; const go = () => { const up = th.classList.contains('dn'), v = r => { const x = r.cells[i].textContent.trim().replace(/−/g, '-').replace(/[$,]/g, ''); return x !== '' && !isNaN(x) ? +x : x; }; t.querySelectorAll('th').forEach(x => x.classList.remove('up', 'dn')); th.classList.add(up ? 'up' : 'dn'); [...t.tBodies[0].rows].sort((a, b) => { const x = v(a), y = v(b), c = typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y)); return up ? c : -c; }).forEach(r => t.tBodies[0].append(r)); }; th.onclick = go; th.onkeydown = e => { if (e.key === 'Enter') go(); }; }); });
   const navbox = () => `<div class="navbox"><b class="t">Federal Football League</b><div><span>League</span><span><a href="#Federal-Football-League">History</a><a href="#List-of-FFL-teams">Teams</a><a href="#FFL-and-NFL-in-1950">FFL and NFL</a><a href="#August-Dressel">August Dressel</a></span></div><div><span>Eastern</span><span>${Object.values(D.teams).filter(t => t.div === 'Eastern').map(t => `<a href="#${t.slug}">${t.city}</a>`).join('')}</span></div><div><span>Western</span><span>${Object.values(D.teams).filter(t => t.div === 'Western').map(t => `<a href="#${t.slug}">${t.city}</a>`).join('')}</span></div><div><span>Schedule</span><span><a href="#Schedule-board">The board</a><a href="#Nell-Garrity">Nell Garrity</a><a href="#1950-FFL-schedule">1950 board</a></span></div><div><span>1950</span><span><a href="#1950-FFL-season">Season</a><a href="#1950-FFL-opening-game">Opening game</a><a href="#Minneapolis-at-Buffalo-1950-09-24">Gamebook</a></span></div></div>`;
@@ -29,9 +30,12 @@ App.start = async function () {
     <div><h2>Look things up</h2><ul><li><a href="#Play-search">Search every play</a> by player, down, type or yards</li><li><a href="#League-leaders">League leaders</a></li><li><a href="#1950-FFL-schedule">The 1950 schedule board</a></li><li><a href="#1950-FFL-season">Standings and results</a></li><li><a href="#All-pages">All pages</a></li></ul><p class="muted">Wallboard is fiction. <a href="#About-Wallboard">What is real and what is not</a>.</p></div>
     <div class="full"><h2>The teams</h2>${W.marks()}</div></div>`;
   };
+  // fetches the statistics or gamebooks a page needs before it is drawn
+  A.needStats = async () => A.stats ??= JSON.parse(await fetchText('data/seasons/1950/stats.json'));
+  async function need(src, slug) { if (/\{\{(leaders|player)/.test(src)) await A.needStats(); for (const i of new Set(src.match(/\{\{(?:box|scoring) \S+?(?=[}|])/g)?.map(x => x.split(' ')[1]))) await A.game(i); }
   const special = {
     'Play-search': m => View.search(m),
-    'League-leaders': m => { A.head('League leaders', 'Special page'); m.insertAdjacentHTML('beforeend', `<p>Season leaders for 1950, from the games entered so far.</p>${W.leaders()}<p class="muted">Career leaders are the same as season leaders until a second season has been played.</p>`); },
+    'League-leaders': async m => { await A.needStats(); A.head('League leaders', 'Special page'); m.insertAdjacentHTML('beforeend', `<p>Season leaders for 1950, from the games entered so far.</p>${W.leaders()}<p class="muted">Career leaders are the same as season leaders until a second season has been played.</p>`); },
     'All-pages': m => { A.head('All pages', 'Special page'); const by = {}; for (const [s, e] of Object.entries(A.index)) (by[e.k] ??= []).push([s, e.t]); m.insertAdjacentHTML('beforeend', Object.entries(by).map(([k, v]) => `<h2>${k === 'Article' ? 'Articles' : k + 's'}</h2><ul style="columns:3 190px">${v.sort((a, b) => a[1].localeCompare(b[1])).map(([s, t]) => `<li><a href="#${s}">${esc(t)}</a></li>`).join('')}</ul>`).join('')); }
   };
   let pending = 0, seq = 0; A.open = (slug, play) => { pending = play; if (location.hash === '#' + slug) route(); else location.hash = slug; };
@@ -49,7 +53,7 @@ App.start = async function () {
       else if (mode === 'History') { A.head(esc(e.t) + ': Revision history', 'Newest first'); const h = A.history[slug]; put(h ? `<ul class="hist">${h.map(r => `<li>${r[0]} <b>${esc(r[1])}</b> <span class="${r[2][0] === '-' ? 'ng' : 'pg'}">(${r[2]})</span> <i>${esc(r[3])}</i></li>`).join('')}</ul>` : `<p>This page has had one version since it was made from the 1950 press books.</p>`); }
       else if (mode === 'Talk') { A.head('Talk: ' + esc(e.t), 'Discussion about improving the article'); if (e.talk) { const r = Wiki.parse(await fetchText(`content/talk/${slug}.wiki`), W); if (my !== seq) return; put(Wiki.toc(r.heads) + r.html); } else put('<p>Nobody has started a discussion about this page.</p>'); }
       else {
-        const src = await source(slug); if (my !== seq) return; const gameFor = Object.values(D.summary.games).find(g => g.meta.article === slug); const WW = { ...W, drive: (a, f, c) => W.drive(a, f, { ...c, game: gameFor }) }, r = Wiki.parse(src, WW);
+        const src = await source(slug); await need(src, slug); if (my !== seq) return; const gf = Object.keys(D.summary.games).find(i => D.summary.games[i].meta.article === slug), gameFor = gf && { ...D.summary.games[gf], ...A.full[gf] }; const WW = { ...W, drive: (a, f, c) => W.drive(a, f, { ...c, game: gameFor }) }, r = Wiki.parse(src, WW);
         if (slug !== 'Main-Page') A.head(r.title || esc(e.t)); else document.title = 'Wallboard'; let h = r.html; const i = h.search(/<h2 /); if (i > 0) h = h.slice(0, i) + Wiki.toc(r.heads) + h.slice(i);
         put(h); if (slug !== 'Main-Page') put(navbox() + `<div class="cats">Categories: ${r.cats.map(c => `<a href="#${catSlug(c)}">${esc(c)}</a>`).join('')}</div>`); r.after.forEach(f => f());
         if (slug === 'Main-Page') A.game('1950-09-24-MIN-BUF').then(g => { const m = $('#mpf'); if (m) m.innerHTML = Field.draw(g.plays[171], g, D.teams); });
