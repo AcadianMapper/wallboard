@@ -32,10 +32,20 @@
     { team: 'TOL', from: 'Clement Riggs, Toledo', text: 'Dressel had me on the last Sunday in the snow. This time he can come to my house.', ok: on('BUF', 'TOL', w => w === 9) },
     { team: 'BUF', from: 'August Dressel, Buffalo', text: 'Home on the first Sunday. I started the thing.', ok: b => { const i = at(b, 0, 'BUF'); return i < 0 ? null : GAMES[i][1] === 'BUF'; } }
   ];
+  // the tags that can hang on an empty hook without breaking a rule
+  function options(b, w, t) { const had = broken(b).length; return GAMES.map((_, i) => i).filter(i => { if (b[i] != null || !GAMES[i].includes(t) || GAMES[i].some(x => at(b, w, x) >= 0)) return false; const c = b.slice(); c[i] = w; return broken(c).length <= had; }); }
+  // empty hooks that nothing can hang on
+  const stuck = b => DATES.flatMap((_, w) => TEAMS.filter(t => at(b, w, t) < 0 && !options(b, w, t).length).map(t => [t, w]));
+  // one or two tags whose removal makes the board possible again, trying the newest first
+  function loosen(b, order, ms = 60, limit = 2500) {
+    const end = Date.now() + limit, works = l => { const c = b.slice(); l.forEach(i => { c[i] = null; }); return !stuck(c).length && !!finish(c, { ms }); };
+    for (const i of order) if (works([i])) return [i];
+    for (const [k, i] of order.entries()) for (const j of order.slice(0, k)) { if (Date.now() > end) return null; if (works([j, i])) return [j, i]; }
+    return null;
+  }
   // hangs every tag that is still in the tray without breaking a rule, or returns null if that cannot be done from here
   function finish(b, { rand = Math.random, ms = 1500, letters = false } = {}) {
     const end = Date.now() + ms, left0 = GAMES.map((_, i) => i).filter(i => b[i] == null);
-    if (broken(b).length) return null;
     const pick = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
     while (Date.now() < end) {
       const c = b.slice(); let steps = 0;
@@ -53,11 +63,12 @@
         return false;
       };
       if (go()) return c;
+      if (steps <= 260 && Date.now() <= end) return null; // every way was tried
     }
     return null;
   }
   const code = b => b.map(w => w ?? '-').join(''), read = s => /^[0-9-]{40}$/.test(s) ? [...s].map(c => c === '-' ? null : +c) : null;
   // a code is usable only if no team is asked to play twice on a Sunday
   const sound = b => b && DATES.every((_, w) => { const t = GAMES.flatMap((g, i) => b[i] === w ? g : []); return new Set(t).size === t.length; });
-  root.Board = { EAST, WEST, TEAMS, DATES, BASEBALL, GAMES, LETTERS, sameDiv, at, find, broken, finish, code, read, sound };
+  root.Board = { EAST, WEST, TEAMS, DATES, BASEBALL, GAMES, LETTERS, sameDiv, at, find, broken, options, stuck, loosen, finish, code, read, sound };
 })(typeof window !== 'undefined' ? window : globalThis);
