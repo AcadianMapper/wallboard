@@ -1,0 +1,65 @@
+{
+ "away": "HOU",
+ "home": "STL",
+ "seed": 1950100804,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.95
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Otto Vollmer had sent a boy down the front rows with a cloth."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "The river pilot on the dugout roof had been asked by the umpires' room to face the other way."
+  },
+  {
+   "q": 3,
+   "before": 6,
+   "x": "Dub Satterlee had landed his airplane at the wrong field and come in at half time."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "The Houston bench was wearing every coat it owned."
+  }
+ ],
+ "attendance": 16284,
+ "weather": "Sprinkles, high of 57 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "HOU": [],
+  "STL": []
+ },
+ "book": "Houston-at-St-Louis-1950-10-08"
+}

@@ -1,0 +1,67 @@
+{
+ "away": "TOL",
+ "home": "PRO",
+ "seed": 1950101502,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "A man was going along the rows selling shares in the Anchors for a dollar."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "One of Iannotti's aunts had come down to the bench with a needle and thread."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Brown's band had left its bass drum behind on Saturday and someone had found the stick."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "The gymnasium window had been opened so that Burt Sayles could lean farther out."
+  }
+ ],
+ "attendance": 6781,
+ "weather": "Dry, high of 58 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "TOL": [
+   86
+  ],
+  "PRO": []
+ },
+ "book": "Toledo-at-Providence-1950-10-15"
+}

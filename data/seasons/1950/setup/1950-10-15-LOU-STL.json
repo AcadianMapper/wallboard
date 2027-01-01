@@ -1,0 +1,65 @@
+{
+ "away": "LOU",
+ "home": "STL",
+ "seed": 1950101503,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Coach Kassabaum had a stopwatch going on the sun."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Alma Vollmer was sending back a pair of shoes with a note pinned to it."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "An excursion boat on the river had answered the pilot's whistle and the two were now in conversation."
+  },
+  {
+   "q": 4,
+   "before": 5,
+   "x": "Coach Rusk had said something and was waiting to find out whether anyone had heard."
+  }
+ ],
+ "attendance": 15521,
+ "weather": "Dry and warm, high of 82 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "LOU": [],
+  "STL": []
+ },
+ "book": "Louisville-at-St-Louis-1950-10-15"
+}

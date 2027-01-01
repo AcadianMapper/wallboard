@@ -8,8 +8,8 @@ if (locks[id] && !dry) { console.error(`${id} is locked (${locks[id].sha256.slic
 const teams = JSON.parse(fs.readFileSync(`${root}data/teams.json`, 'utf8'));
 const mk = t => ({ ...team(t, year), city: teams[t].city, nick: teams[t].nick }), A = mk(meta.away), H = mk(meta.home);
 // light: list of [minutes after kickoff, level]. 1 is clear day.
-const L = meta.light || [[0, 1]], start = [0, 38, 92, 130], light = S => { const m = start[S.q - 1] + (900 - S.clk) / 900 * 36; let i = L.findIndex(x => x[0] > m); if (i < 0) return L[L.length - 1][1]; if (!i) return L[0][1]; const [a, b] = [L[i - 1], L[i]]; return a[1] + (b[1] - a[1]) * (m - a[0]) / (b[0] - a[0]); };
-const r = simulate({ home: H, away: A, era: meta.era || year, seed: meta.seed, light, firstReceiver: meta.firstReceiver, unavailable: Object.entries(meta.out || {}).flatMap(([t, l]) => l.map(n => t + n)) });
+const L = meta.light || [[0, 1]], start = [0, 38, 92, 130, 170, 210, 250], light = S => { const m = start[S.q - 1] + (900 - S.clk) / 900 * 36; let i = L.findIndex(x => x[0] > m); if (i < 0) return L[L.length - 1][1]; if (!i) return L[0][1]; const [a, b] = [L[i - 1], L[i]]; return a[1] + (b[1] - a[1]) * (m - a[0]) / (b[0] - a[0]); };
+const r = simulate({ home: H, away: A, era: meta.era || year, seed: meta.seed, light, firstReceiver: meta.firstReceiver, overtime: !!meta.post, unavailable: Object.entries(meta.out || {}).flatMap(([t, l]) => l.map(n => t + n)) });
 const g = { id, away: meta.away, home: meta.home, seed: meta.seed, plays: r.plays }; narrate(g, { [meta.away]: A, [meta.home]: H }, { colour: meta.colour });
 const bad = Box.check(g); if (bad.length) { console.error(bad); process.exit(1); }
 delete g.seed;

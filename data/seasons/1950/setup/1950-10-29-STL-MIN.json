@@ -1,0 +1,65 @@
+{
+ "away": "STL",
+ "home": "MIN",
+ "seed": 1950102904,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "It was warm enough for shirtsleeves, and Minneapolis was treating it as a holiday."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Otto Vollmer had asked who was responsible for the seats and been shown a broom."
+  },
+  {
+   "q": 3,
+   "before": 6,
+   "x": "The hotel's man had recognized one of his mattresses."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "A kite had come down on the 30 and was given back."
+  }
+ ],
+ "attendance": 9985,
+ "weather": "Dry and warm, high of 77 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "STL": [],
+  "MIN": []
+ },
+ "book": "St-Louis-at-Minneapolis-1950-10-29"
+}

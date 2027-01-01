@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "TOL",
+ "seed": 1950102901,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Four carloads of Buffalo people had come down on the morning train with their own sausage."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The two owners were sitting together and had bet a boxcar of something."
+  },
+  {
+   "q": 3,
+   "before": 6,
+   "x": "A Halloween pumpkin had been put on top of the goal post and nobody would own up to it."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "The Buffalo visitors were singing in one end zone stand and the Toledo band was playing something else in the other."
+  }
+ ],
+ "attendance": 8533,
+ "weather": "Dry and hazy, high of 70 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "BUF": [],
+  "TOL": []
+ },
+ "book": "Buffalo-at-Toledo-1950-10-29"
+}

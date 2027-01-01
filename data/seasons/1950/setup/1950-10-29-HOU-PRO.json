@@ -1,0 +1,65 @@
+{
+ "away": "HOU",
+ "home": "PRO",
+ "seed": 1950102903,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Derrickmen had been two nights on the train and had won each other's money twice over."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Dub Satterlee had bought forty pounds of clam cakes and was having them passed along the row."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "The college had left a goal line drawn in the wrong place, and the officials were walking around it."
+  },
+  {
+   "q": 4,
+   "before": 10,
+   "x": "The sun was low over the stand and the receivers had begun to shade their eyes."
+  }
+ ],
+ "attendance": 6512,
+ "weather": "Dry, high of 65 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "HOU": [],
+  "PRO": []
+ },
+ "book": "Houston-at-Providence-1950-10-29"
+}

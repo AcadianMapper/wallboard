@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "KC",
+ "seed": 1950110501,
+ "firstReceiver": "KC",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The horse had shied at Buffalo's gold pants."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Coach Haggerty had been offered a hat by a rancher and was wearing it over his own."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "The brown jerseys had been let out at the neck since September, all except one."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "A freight on the belt line was going by, and the signals were being called between cars."
+  }
+ ],
+ "attendance": 11199,
+ "weather": "Dry, high of 69 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "BUF": [],
+  "KC": []
+ },
+ "book": "Buffalo-at-Kansas-City-1950-11-05"
+}

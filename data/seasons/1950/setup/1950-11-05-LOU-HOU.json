@@ -1,0 +1,67 @@
+{
+ "away": "LOU",
+ "home": "HOU",
+ "seed": 1950110503,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Louisville club had brought overcoats for the morning and was now sitting on them."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Colonel Tip Hadley had told his listeners it was snowing, to see who was awake."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "The derrick had been given a coat of orange paint and was not quite dry."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "A polka had broken out behind the Houston bench."
+  }
+ ],
+ "attendance": 14500,
+ "weather": "Dry, cold in the morning, high of 74 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "LOU": [],
+  "HOU": [
+   80
+  ]
+ },
+ "book": "Louisville-at-Houston-1950-11-05"
+}

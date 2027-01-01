@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "PRO",
+ "seed": 1950111901,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The gatekeeper had let in a wedding party, and it had sat down together."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "August Dressel had gone over to shake hands with Sal Iannotti and had been talking to him for some time."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "The clam-cake man had been told to extend credit."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "Somebody had turned the scoreboard clock back to see whether it would help."
+  }
+ ],
+ "attendance": 5970,
+ "weather": "Dry, high of 60 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "BUF": [],
+  "PRO": []
+ },
+ "book": "Buffalo-at-Providence-1950-11-19"
+}

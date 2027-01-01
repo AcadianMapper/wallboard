@@ -1,0 +1,67 @@
+{
+ "away": "STL",
+ "home": "HOU",
+ "seed": 1950111204,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "There was a line four deep behind the ropes at the north end."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Coach Creel was writing a letter on his knee."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Kassabaum had a third stopwatch out, borrowed from a track coach."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "The roughneck had been up and down so often this year that he had asked for a ladder on both sides."
+  }
+ ],
+ "attendance": 13700,
+ "weather": "Dry, high of 61 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "STL": [],
+  "HOU": [
+   80
+  ]
+ },
+ "book": "St-Louis-at-Houston-1950-11-12"
+}

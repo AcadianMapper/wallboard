@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "KC",
+ "seed": 1950100803,
+ "firstReceiver": "KC",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The horse that brought in the ball had stayed to eat the grass behind the north goal."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "The Anchors had been on a train since Friday morning and some of them were still swaying."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Boyd Tunnell was buying cattle from a man in the next box."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Len Farraday had read the hog prices over the loudspeaker by mistake, to applause."
+  }
+ ],
+ "attendance": 8962,
+ "weather": "Dry, high of 63 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "PRO": [],
+  "KC": []
+ },
+ "book": "Providence-at-Kansas-City-1950-10-08"
+}

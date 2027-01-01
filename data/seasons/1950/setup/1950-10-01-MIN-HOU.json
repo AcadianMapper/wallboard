@@ -1,0 +1,67 @@
+{
+ "away": "MIN",
+ "home": "HOU",
+ "seed": 1950100104,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The Sawyers had been told about the heat by letter and had not believed it."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "Thorvald Aasgaard was sitting under a beach umbrella somebody had sold him."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The Houston water crate was down to its last layer."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "A mockingbird had learned the referee's whistle and used it twice."
+  }
+ ],
+ "attendance": 14500,
+ "weather": "Dry and hot, high of 85 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "MIN": [
+   88
+  ],
+  "HOU": []
+ },
+ "book": "Minneapolis-at-Houston-1950-10-01"
+}

@@ -10,7 +10,7 @@ const base = { BUF: 19500, LOU: 12800, PRO: 7400, TOL: 9300, HOU: 13300, KC: 126
 const crews = ['1950-09-24-MIN-BUF', '1950-09-24-LOU-TOL', '1950-09-24-STL-PRO', '1950-09-24-KC-HOU'].map(i => rd(`${dir}setup/${i}.json`).officials);
 const game = id => JSON.parse(zlib.gunzipSync(fs.readFileSync(`${dir}games/${id}.json.gz`)));
 const hash = s => [...s].reduce((a, c) => Math.imul(a ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
-const weeks = rd(schedFile).weeks;
+const sc = rd(schedFile), weeks = [...sc.weeks, ...(sc.title ? [{ n: 12, date: sc.title.date, games: [sc.title], post: true }] : [])];
 for (const w of weeks) for (const [k, g] of w.games.entries()) {
   const id = `${w.date}-${g.away}-${g.home}`, locks = rd(dir + 'locks.json'); if (locks[id] || w.date > until) continue;
   const c = cards[id]; if (!c) throw new Error('no card for ' + id);
@@ -21,9 +21,9 @@ for (const w of weeks) for (const [k, g] of w.games.entries()) {
   const R = makeRng(hash(id)), pct = rec[g.home][1] ? rec[g.home][0] / rec[g.home][1] : .5, vis = rec[g.away][1] ? rec[g.away][0] / rec[g.away][1] : .5;
   const att = Math.min(cap[g.home], Math.round(base[g.home] * (.72 + .46 * pct + .14 * vis) * (1 - (1 - c.cond) * .9) * (1 - w.n * .012) * (.94 + R() * .12)));
   for (const t in out) out[t] = [...new Set(out[t])];
-  const setup = { away: g.away, home: g.home, seed: +w.date.replace(/-/g, '') * 100 + k + 1, firstReceiver: R.chance(.5) ? g.away : g.home, light: [[0, c.cond]], kickoff: c.kickoff, colour: c.colour, attendance: att, weather: c.weather, officials: crews[(w.n + k) % 4], radio: radio[g.home][0], out, book: `${places[g.away]}-at-${places[g.home]}-${w.date}` };
+  const setup = { away: g.away, home: g.home, seed: +w.date.replace(/-/g, '') * 100 + k + 1, firstReceiver: R.chance(.5) ? g.away : g.home, light: [[0, c.cond]], kickoff: c.kickoff, colour: c.colour, attendance: att, weather: c.weather, officials: crews[(w.n + k) % 4], radio: radio[g.home][0], out, ...(w.post ? { post: 'Title game' } : {}), book: `${places[g.away]}-at-${places[g.home]}-${w.date}` };
   fs.writeFileSync(`${dir}setup/${id}.json`, JSON.stringify(setup, null, 1));
-  let s = fs.readFileSync(schedFile, 'utf8'); const old = `{"away": "${g.away}", "home": "${g.home}", "window": "SUN", "carriers": []}`, at = s.indexOf(old, s.indexOf(w.date)); if (at < 0) throw new Error('schedule ' + id);
-  s = s.slice(0, at) + JSON.stringify({ away: g.away, home: g.home, window: 'SUN', carriers: [radio[g.home][1]], id, kickoff: c.kickoff }) + s.slice(at + old.length); fs.writeFileSync(schedFile, s);
+  let s = fs.readFileSync(schedFile, 'utf8'); const old = `{${w.post ? `"date": "${w.date}", ` : ''}"away": "${g.away}", "home": "${g.home}", "window": "SUN", "carriers": []}`, at = s.indexOf(old, s.indexOf(w.date) - 12); if (at < 0) throw new Error('schedule ' + id);
+  s = s.slice(0, at) + JSON.stringify({ ...(w.post ? { date: w.date } : {}), away: g.away, home: g.home, window: 'SUN', carriers: [radio[g.home][1]], id, kickoff: c.kickoff }) + s.slice(at + old.length); fs.writeFileSync(schedFile, s);
   execFileSync('node', [root + 'sim/play-game.mjs', id], { stdio: ['ignore', 'pipe', 'inherit'] }); console.log(id, JSON.stringify(rd(dir + 'locks.json')[id].score), att, JSON.stringify(out));
 }

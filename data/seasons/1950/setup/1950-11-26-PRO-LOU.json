@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "LOU",
+ "seed": 1950112602,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.62
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Anchors had come into the station at 12:20 and dressed in the taxis."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "No one could find the 30-yard line, and the captains had agreed on where it ought to be."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "The calliope had been lit for warmth and a crowd had gathered around it with its back to the game."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The snow had stopped and the field had been swept in strips, like a barber's floor."
+  }
+ ],
+ "attendance": 7535,
+ "weather": "Snow, three and a half inches, high of 30 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "PRO": [],
+  "LOU": []
+ },
+ "book": "Providence-at-Louisville-1950-11-26"
+}

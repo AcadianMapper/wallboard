@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "LOU",
+ "seed": 1950102203,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.92
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Sawyers' coach had asked for the calliope to be stopped and had been given a form."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Steam was coming from the gate and no music, and then a great deal of both."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Mrs. Pell had lent her umbrella to the head linesman."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The outfield fence advertised a cough drop, and the whole east stand seemed to have taken the hint."
+  }
+ ],
+ "attendance": 12924,
+ "weather": "Showers, high of 69 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "MIN": [],
+  "LOU": []
+ },
+ "book": "Minneapolis-at-Louisville-1950-10-22"
+}

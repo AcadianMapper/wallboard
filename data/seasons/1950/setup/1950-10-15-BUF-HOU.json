@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "HOU",
+ "seed": 1950101501,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The Scoopers' wool jerseys were steaming, and Doc Pfeiffer was treating it as he would have in a horse."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "The roughneck at the foot of the derrick had brought a sandwich up with him last week and dropped it, and now wore a lunch pail."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Hap Delahunt was broadcasting from a stepladder, there being no roof."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "The grass had begun to come up in squares."
+  }
+ ],
+ "attendance": 14369,
+ "weather": "Dry and hot, high of 86 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "BUF": [],
+  "HOU": []
+ },
+ "book": "Buffalo-at-Houston-1950-10-15"
+}

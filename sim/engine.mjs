@@ -6,7 +6,7 @@ import { ERAS } from './eras.mjs';
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 const DIRS = ['L', 'M', 'R'];
 
-export function simulate({ home, away, era = 1950, seed, light = () => 1, firstReceiver, unavailable = [] }) {
+export function simulate({ home, away, era = 1950, seed, light = () => 1, firstReceiver, unavailable = [], overtime = false }) {
   const R = makeRng(seed), E = ERAS[era];
   const T = { [home.id]: home, [away.id]: away }, other = id => id === home.id ? away.id : home.id;
   const plays = [], out = new Set(unavailable);
@@ -127,6 +127,7 @@ export function simulate({ home, away, era = 1950, seed, light = () => 1, firstR
     p.end = [rec, end]; commit(); newDrive(rec, end, R.pick(DIRS)); S.fresh = true;
   }
   function pat(tm) {
+    if (S.q > 4) { S.next = null; return; } // sudden death: the touchdown ended it
     const k = up(tm, 'K'), h = up(tm, 'HOLD'); S.poss = tm; S.dn = 0; S.ds = 0; S.yl = 98; S.hash = 'M';
     begin('pat'); p.f = 'Placement'; p.p.k = k; p.p.h = h; p.df = 'Seven-man rush';
     const v = R(), g = E.patGood + (rate(tm, k, 'skl') - 68) * .002 - (1 - light(S)) * .05;
@@ -375,6 +376,11 @@ export function simulate({ home, away, era = 1950, seed, light = () => 1, firstR
       if (expired()) break;
       scrimmage();
     }
+  }
+  // title and playoff games only: first score wins, after a new toss
+  if (overtime) for (; S.score[home.id] === S.score[away.id]; S.q++) { // S.q is already 5
+    S.clk = E.quarter; S.to = { [home.id]: E.timeouts, [away.id]: E.timeouts }; S.warned = false; S.running = false; S.next = ['ko', R.pick([home.id, away.id])];
+    while (S.score[home.id] === S.score[away.id] && !expired()) { if (S.next) { const [k, tm] = S.next; S.next = null; kickoff(tm, E.kickoffFrom, k === 'free'); } else scrimmage(); }
   }
   return { plays, score: { ...S.score } };
 }

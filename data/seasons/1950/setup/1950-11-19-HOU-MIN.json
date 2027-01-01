@@ -1,0 +1,67 @@
+{
+ "away": "HOU",
+ "home": "MIN",
+ "seed": 1950111903,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.88
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Derrickmen were wearing newspapers under their jerseys and could be heard coming."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The two-man saw had frozen in the log and been left there."
+  },
+  {
+   "q": 3,
+   "before": 6,
+   "x": "Coach Creel's ink had frozen."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "A coffee urn had been set up behind the Houston bench and was being defended."
+  }
+ ],
+ "attendance": 8171,
+ "weather": "Bitter cold, high of 34 degrees after a low of 11",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "HOU": [],
+  "MIN": [
+   45
+  ]
+ },
+ "book": "Houston-at-Minneapolis-1950-11-19"
+}

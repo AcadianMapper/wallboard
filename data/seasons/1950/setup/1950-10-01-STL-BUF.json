@@ -1,0 +1,65 @@
+{
+ "away": "STL",
+ "home": "BUF",
+ "seed": 1950100101,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Nobody had brought a lantern this time, though several people said they had thought about it."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Duchess the brewery horse had come out with the kicking tee and would not go back."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "August Dressel was walking the top row of the grandstand in his overcoat, in 80 degrees."
+  },
+  {
+   "q": 4,
+   "before": 11,
+   "x": "The bell ringer had moved down ten rows to be sure of what he was ringing for."
+  }
+ ],
+ "attendance": 16011,
+ "weather": "Dry and warm, high of 82 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "STL": [],
+  "BUF": []
+ },
+ "book": "St-Louis-at-Buffalo-1950-10-01"
+}

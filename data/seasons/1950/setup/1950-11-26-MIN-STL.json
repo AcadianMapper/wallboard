@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "STL",
+ "seed": 1950112603,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.95
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Mississippi had ice along the edges, and the pilot had come in a fur cap."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Vollmer had put a hot brick at every seat in the first four rows."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Aasgaard said it was the first comfortable day of the season."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Kassabaum had changed hands with his stopwatches so that one could be in a pocket."
+  }
+ ],
+ "attendance": 11838,
+ "weather": "Cold and dry, high of 38 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "MIN": [],
+  "STL": []
+ },
+ "book": "Minneapolis-at-St-Louis-1950-11-26"
+}

@@ -1,0 +1,65 @@
+{
+ "away": "KC",
+ "home": "STL",
+ "seed": 1950111904,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.66
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Otto Vollmer had given up on the seats."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "The pilot had sounded four blasts, which meant that he could not see the other bank."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "The Drovers' wool had taken on so much water that the trainer was wringing out sleeves."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "There were more umbrellas than people."
+  }
+ ],
+ "attendance": 8308,
+ "weather": "Rain all day, high of 62 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "KC": [],
+  "STL": []
+ },
+ "book": "Kansas-City-at-St-Louis-1950-11-19"
+}

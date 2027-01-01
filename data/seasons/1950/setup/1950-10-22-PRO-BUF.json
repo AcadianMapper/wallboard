@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "BUF",
+ "seed": 1950102201,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "A banner had been hung from the third tier that said LIGHTS NOT REQUIRED."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The fish fry had reached the lower grandstand."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The Anchors had walked from the station to save the cab fare and arrived in good order."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Somebody was ringing a second bell and was being looked for."
+  }
+ ],
+ "attendance": 16362,
+ "weather": "Dry, high of 54 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "PRO": [],
+  "BUF": []
+ },
+ "book": "Providence-at-Buffalo-1950-10-22"
+}

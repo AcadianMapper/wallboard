@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "BUF",
+ "seed": 1950112601,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The sidelines had been marked with coal dust."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The bell rope had frozen stiff, and the bellman was hitting the bell with a shoe."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Two men with grain shovels were clearing the yard lines during time-outs and getting a hand for it."
+  },
+  {
+   "q": 4,
+   "before": 10,
+   "x": "The Toledo train had taken eleven hours, and its players were warming themselves by running plays."
+  }
+ ],
+ "attendance": 14831,
+ "weather": "Snow flurries, frozen field, high of 30 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "TOL": [],
+  "BUF": []
+ },
+ "book": "Toledo-at-Buffalo-1950-11-26"
+}

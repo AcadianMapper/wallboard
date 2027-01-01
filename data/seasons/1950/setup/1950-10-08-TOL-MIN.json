@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "MIN",
+ "seed": 1950100802,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Half of the sawn log was still lying at the 50 and had to be carried off by the captains."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The mattresses on the right-field wall had been borrowed from a hotel, which had sent a man to watch them."
+  },
+  {
+   "q": 3,
+   "before": 6,
+   "x": "A streetcar on Nicollet Avenue had stopped so that its passengers could see."
+  },
+  {
+   "q": 4,
+   "before": 10,
+   "x": "Coach Wannamaker and his brother were not speaking, which left Toledo without a staff."
+  }
+ ],
+ "attendance": 9145,
+ "weather": "Dry, high of 56 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "TOL": [],
+  "MIN": []
+ },
+ "book": "Toledo-at-Minneapolis-1950-10-08"
+}

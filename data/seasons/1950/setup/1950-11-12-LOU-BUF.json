@@ -1,0 +1,65 @@
+{
+ "away": "LOU",
+ "home": "BUF",
+ "seed": 1950111201,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.93
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Packets had been given straw for their feet and were discussing it."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Smoke was rising from three barrels in the bleachers and a policeman was warming his hands at one."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Dressel had finally buttoned the overcoat."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "The ball had begun to sound like wood when it was kicked."
+  }
+ ],
+ "attendance": 16237,
+ "weather": "Cold, high of 36 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "LOU": [],
+  "BUF": []
+ },
+ "book": "Louisville-at-Buffalo-1950-11-12"
+}

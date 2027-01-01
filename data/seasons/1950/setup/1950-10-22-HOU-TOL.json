@@ -1,0 +1,65 @@
+{
+ "away": "HOU",
+ "home": "TOL",
+ "seed": 1950102202,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.98
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Houston's linemen had been introduced to sauerkraut the night before."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Clement Riggs had put in a new pane behind the press box and was standing in front of it."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "The band had formed a large T and could not remember how to get out of it."
+  },
+  {
+   "q": 4,
+   "before": 10,
+   "x": "A fan had brought his own window."
+  }
+ ],
+ "attendance": 9251,
+ "weather": "Fog at breakfast, high of 61 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "HOU": [],
+  "TOL": []
+ },
+ "book": "Houston-at-Toledo-1950-10-22"
+}

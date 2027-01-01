@@ -1,0 +1,65 @@
+{
+ "away": "HOU",
+ "home": "KC",
+ "seed": 1950112604,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.97
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The horse was wearing a blanket and had delivered the ball in its teeth, or so it was announced."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Satterlee had bought a cattleman's coat that reached the ground and was leaving a trail."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "The packinghouse whistle had gone off and half the Drovers had looked up."
+  },
+  {
+   "q": 4,
+   "before": 9,
+   "x": "A man had climbed the light standard to see and was now asking how to get down."
+  }
+ ],
+ "attendance": 10145,
+ "weather": "Cold and dry, high of 43 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "HOU": [],
+  "KC": []
+ },
+ "book": "Houston-at-Kansas-City-1950-11-26"
+}

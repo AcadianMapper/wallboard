@@ -1,0 +1,65 @@
+{
+ "away": "KC",
+ "home": "TOL",
+ "seed": 1950100102,
+ "firstReceiver": "TOL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "A glazier's truck was parked behind the end zone with its ladder up, in case."
+  },
+  {
+   "q": 2,
+   "before": 6,
+   "x": "Coach Stoddard had blown a bugle to call back his kicking team, and the Toledo band had answered it."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "Two boys had been found living in the scoreboard and were allowed to stay."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "The Drovers' trainer was giving ice to men who had not asked for it."
+  }
+ ],
+ "attendance": 6703,
+ "weather": "Morning fog, then sun, high of 77 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "KC": [],
+  "TOL": []
+ },
+ "book": "Kansas-City-at-Toledo-1950-10-01"
+}

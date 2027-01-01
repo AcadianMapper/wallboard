@@ -10,10 +10,11 @@
     const pl = (tm, no) => P[tm + '-' + no] ??= { tm, no: +no, ra: 0, ry: 0, rl: null, rtd: 0, pa: 0, pc: 0, py: 0, ptd: 0, pi: 0, pl: null, sk: 0, sky: 0, re: 0, rey: 0, rel: null, retd: 0, tgt: 0, tk: 0, as: 0, ds: 0, int: 0, iry: 0, ff: 0, fr: 0, pd: 0, fum: 0, fl: 0, kr: 0, kry: 0, krl: null, pr: 0, pry: 0, prl: null, pu: 0, puy: 0, pul: null, xpa: 0, xpm: 0, fga: 0, fgm: 0, td: 0, pts: 0, bk: 0 };
     const mx = (o, k, v) => { if (o[k] == null || v > o[k]) o[k] = v; };
     const scoring = [], run = Object.fromEntries(ids.map(i => [i, 0]));
+    if (g.plays.some(p => p.q > 4)) for (const id of ids) T[id].q.push(0); // overtime
     for (const p of g.plays) {
       const o = p.o, d = ids[0] === o ? ids[1] : ids[0], t = T[o], np = p.pen && p.pen.some(x => x.np && x.acc), x = p.p;
       for (const f of p.pen || []) if (f.acc) { T[f.tm].pen++; T[f.tm].peny += f.y; }
-      if (p.sc) { const [tm, pts, how] = p.sc; T[tm].pts += pts; T[tm].q[p.q - 1] += pts; run[tm] += pts; scoring.push({ p, tm, pts, how, s: [run[ids[0]], run[ids[1]]] }); if (pts === 6) { const who = scorer(p); if (who) { const s = pl(tm, who); s.td++; s.pts += 6; } } }
+      if (p.sc) { const [tm, pts, how] = p.sc; T[tm].pts += pts; T[tm].q[Math.min(p.q, 5) - 1] += pts; run[tm] += pts; scoring.push({ p, tm, pts, how, s: [run[ids[0]], run[ids[1]]] }); if (pts === 6) { const who = scorer(p); if (who) { const s = pl(tm, who); s.td++; s.pts += 6; } } }
       if (p.fum) { const a = pl(p.fum.tm, p.fum.by); a.fum++; T[p.fum.tm].fum++; if (p.fum.rt !== p.fum.tm) { a.fl++; T[p.fum.tm].fl++; } pl(p.fum.rt, p.fum.rec).fr++; if (p.fum.ff != null) pl(p.fum.tm === o ? d : o, p.fum.ff).ff++; }
       if (p.k === 'run' || p.k === 'pass') {
         if (!np) {
