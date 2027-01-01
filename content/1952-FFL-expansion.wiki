@@ -1,8 +1,8 @@
 {{title|1952 FFL expansion}}
-The '''1952 FFL expansion''' added the [[Baltimore-Oystermen|Baltimore Oystermen]] and the [[Milwaukee-Coopers|Milwaukee Coopers]] to the [[Federal-Football-League|Federal Football League]]. They were the first new clubs since the league was founded, and they brought it to ten teams. The season was lengthened from ten games to 12.
+The '''1952 FFL expansion''' added the [[Baltimore-Oystermen|Baltimore Oystermen]] and the [[Milwaukee-Coopers|Milwaukee Coopers]] to the [[Federal-Football-League|Federal Football League]]. They were the first new clubs since the league was founded, and they brought it to ten teams. The season was lengthened from ten games to 14, two more than the NFL played.
 
 == Background ==
-Five of the eight clubs lost money in [[1951-FFL-season|1951]]. To some of the owners this was a reason not to add anyone. [[August-Dressel|August Dressel]] held that it was the only reason to. A club that plays ten games pays its men for the same fall as one that plays 12, and two more Sundays meant a sixth home gate for everybody.
+Five of the eight clubs lost money in [[1951-FFL-season|1951]]. To some of the owners this was a reason not to add anyone. [[August-Dressel|August Dressel]] held that it was the only reason to. A club that plays ten games pays its men for the same fall as one that plays 14, and four more Sundays meant two more home gates for everybody.
 
 Baltimore had been on his mind since January 1951, when Abraham Watner gave the Colts back to the NFL for $50,000.<ref>[https://www.profootballhof.com/football-history/football-history/1940-1959/1951 "1951"]. ''Pro Football Hall of Fame''.</ref> A year later the New York Yanks were given up too. Their players went to a new NFL club in Dallas on January 24, 1952,<ref>[https://www.profootballhof.com/football-history/football-history/1940-1959/1952 "1952"]. ''Pro Football Hall of Fame''.</ref> and Baltimore was still without a team.
 
@@ -19,9 +19,25 @@ It was the first time the league had gone into a city where an NFL club played h
 Each of the eight clubs agreed to make four men available, and the new clubs are to choose 16 each, by turns. They also have the first two places in every round of the 1952 draft. Coach Kassabaum asked whether he could make four coaches available instead.
 
 == The longer season ==
-Each division now has five clubs. Every club plays the other four in its own division twice and four of the five in the other division once, for a total of 12 games. The season runs from September 21 to December 7.
+Each division now has five clubs. Every club plays the other four in its own division twice and the five in the other division once. The fourteenth game is a second one with a rival across the line, chosen by the owners at the same meeting. The season runs from September 21 to December 21.
 
-[[Nell-Garrity|Nell Garrity]] sawed the end off a second door crate and joined it to the first. The new board has 120 hooks. She pointed out two things to the owners before she would let them vote on it:
+{| class="wikitable"
+! Rivals !! Reason given in the minutes
+|-
+| Buffalo and Minneapolis || Flour
+|-
+| Louisville and Houston || The 1950 title game
+|-
+| Providence and Kansas City || Tunnell had voted against letting Providence post half a bond. Iannotti asked for him by name
+|-
+| Toledo and Milwaukee || The shortest boat ride, which neither club intended to take
+|-
+| Baltimore and St. Louis || Oysters and beer
+|}
+
+The NFL played 12 games. Dub Satterlee called 14 a bargain for the customer. Thorvald Aasgaard, who would be selling his in Minneapolis, asked who the customer would be on December 21.
+
+[[Nell-Garrity|Nell Garrity]] sawed the end off a second door crate and joined it to the first. The new board has 140 hooks. She pointed out two things to the owners before she would let them vote on it:
 
 * With five clubs to a division, one of them is always left over. One game every Sunday has to cross, the last Sunday included.
 * The Packers would have the Milwaukee park on October 5, October 12 and November 2, and nobody had asked them.

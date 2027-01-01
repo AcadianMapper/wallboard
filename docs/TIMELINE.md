@@ -38,9 +38,10 @@ Check new material against this list. **Real** means it happened and has a sourc
 | Dec 10, 1951 | Ours | Winter meeting. Buffalo, Houston and St. Louis made money, five lost it. Owners vote to look for two more clubs. A tied division now goes to a playoff on the field of the winner of the last meeting |
 | Dec 23, 1951 | Real | Rams 24, Browns 17, first coast-to-coast NFL title telecast, DuMont ([source](https://en.wikipedia.org/wiki/1951_NFL_Championship_Game)) |
 | Jan 19 and 24, 1952 | Real | Ted Collins gives up the New York Yanks. A Dallas group gets the players and a new NFL franchise, the Texans ([source](https://www.profootballhof.com/football-history/football-history/1940-1959/1952)) |
-| Feb 2, 1952 | Ours | Baltimore Oystermen (Ambrose Tilghman) and Milwaukee Coopers (Emil Fassbender) admitted at Buffalo. Entry fee $15,000. Ten clubs, 12 games, September 21 to December 7. Each old club will make four men available |
+| Feb 2, 1952 | Ours | Baltimore Oystermen (Ambrose Tilghman) and Milwaukee Coopers (Emil Fassbender) admitted at Buffalo. Entry fee $15,000. Ten clubs, 14 games (two more than the NFL, **Jordan's choice**), September 21 to December 21. Each old club will make four men available |
 | Oct 5, Oct 12 and Nov 2, 1952 | Real | Green Bay plays at Marquette Stadium, Milwaukee, so the Coopers cannot ([Oct 5](https://www.pro-football-reference.com/boxscores/195210050gnb.htm), [Oct 12](https://www.pro-football-reference.com/boxscores/195210120gnb.htm), [Nov 2](https://www.pro-football-reference.com/boxscores/195211020gnb.htm)) |
 | Sep 1952 | Real | Baltimore's International League club finishes sixth and misses the playoffs, so Memorial Stadium is free ([source](https://www.baseball-reference.com/bullpen/1952_International_League_season)) |
+| Dec 21 and 28, 1952 | Real | The NFL's Lions-Rams playoff falls on our last Sunday ([source](https://www.pro-football-reference.com/boxscores/195212210det.htm)), and its title game on the next one ([source](https://en.wikipedia.org/wiki/1952_NFL_Championship_Game)). Our title game has to be placed around them |
 | 1953 | Real, trouble ahead | The NFL puts a new Colts team in Baltimore, against our club. Milwaukee County Stadium opens and the Packers move there |
 | 1950s | Plan | The league nearly dies. Clubs fold and move |
 | 1960s | Plan | It fights the AFL for the same cities |

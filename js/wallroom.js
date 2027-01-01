@@ -11,7 +11,7 @@
     ['park', 'Ask the ballpark first', 'Baseball has Louisville, Kansas City, Minneapolis and St. Louis through September 28, so they start with two road games. The Packers are using Milwaukee\'s park on October 5, October 12 and November 2.', x => `${T[x.teams[0]].city} on ${day(x.week)}`],
     ['three', 'Nobody sits at home, or away from it, three weeks running', '', x => `${T[x.teams[0]].city} ${x.side === 'H' ? 'home' : 'away'}, to ${day(x.week)}`],
     ['twice', 'Nobody plays the same club two Sundays in a row', '', x => `${x.teams.map(t => T[t].city).join(' and ')}, ${day(x.week)}`],
-    ['last', 'The last Sunday belongs to neighbors', 'Each division has five clubs, so on December 7 one game has to cross. The other four stay inside a division.', x => `${x.teams.map(t => T[t].city).join(' at ')}`]
+    ['last', 'The last Sunday belongs to neighbors', 'Each division has five clubs, so on December 21 one game has to cross. The other four stay inside a division.', x => `${x.teams.map(t => T[t].city).join(' at ')}`]
   ];
   function text() {
     const bad = B.broken(b), yes = B.LETTERS.filter(l => l.ok(b) === true).map(l => T[l.team].city), no = B.LETTERS.filter(l => l.ok(b) === false).map(l => T[l.team].city);

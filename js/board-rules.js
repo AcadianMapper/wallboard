@@ -1,13 +1,14 @@
 /* The 1952 board: which games must be hung, the unwritten rules, the owners' letters, and a helper that finishes a board.
-   Used by wallroom.html and by tools/test-board.mjs. A board is a list: hung[game] = Sunday 0 to 11, or null.
+   Used by wallroom.html and by tools/test-board.mjs. A board is a list: hung[game] = Sunday 0 to 13, or null.
    What changes from year to year is this first block and LETTERS. The 1951 board maker is in the history at commit 8b18ff8. */
 (function (root) {
   const YEAR = 1952, EAST = ['BUF', 'LOU', 'PRO', 'TOL', 'BAL'], WEST = ['HOU', 'KC', 'MIN', 'STL', 'MIL'], TEAMS = [...EAST, ...WEST];
-  const DATES = ['1952-09-21', '1952-09-28', '1952-10-05', '1952-10-12', '1952-10-19', '1952-10-26', '1952-11-02', '1952-11-09', '1952-11-16', '1952-11-23', '1952-11-30', '1952-12-07'], LAST = DATES.length - 1;
+  const DATES = ['1952-09-21', '1952-09-28', '1952-10-05', '1952-10-12', '1952-10-19', '1952-10-26', '1952-11-02', '1952-11-09', '1952-11-16', '1952-11-23', '1952-11-30', '1952-12-07', '1952-12-14', '1952-12-21'], LAST = DATES.length - 1;
   // Sundays on which a club cannot use its park: baseball through September 28, and the Packers' three games at Marquette Stadium
   const TAKEN = { LOU: [0, 1], KC: [0, 1], MIN: [0, 1], STL: [0, 1], MIL: [2, 3, 6] }, taken = (t, w) => !!TAKEN[t]?.includes(w);
-  // division clubs meet twice, home and home; four of the other five once, where the old clubs did not play in 1951
-  const HOSTS = { BUF: ['MIN', 'MIL'], LOU: ['MIN', 'MIL'], PRO: ['HOU', 'STL'], TOL: ['HOU', 'KC'], BAL: ['KC', 'STL'], HOU: ['BUF', 'LOU'], KC: ['BUF', 'PRO'], MIN: ['PRO', 'BAL'], STL: ['LOU', 'TOL'], MIL: ['TOL', 'BAL'] };
+  // division clubs meet twice, home and home; the other five once, where the old clubs did not play in 1951;
+  // and a cross-division rival a second time: BUF-MIN, LOU-HOU, PRO-KC, TOL-MIL, BAL-STL
+  const HOSTS = { BUF: ['MIN', 'STL', 'MIL'], LOU: ['HOU', 'KC', 'MIN'], PRO: ['HOU', 'KC', 'STL'], TOL: ['HOU', 'KC', 'MIL'], BAL: ['MIN', 'STL', 'MIL'], HOU: ['BUF', 'LOU', 'BAL'], KC: ['BUF', 'PRO', 'BAL'], MIN: ['BUF', 'PRO', 'TOL'], STL: ['LOU', 'TOL', 'BAL'], MIL: ['LOU', 'PRO', 'TOL'] };
   const GAMES = []; // [away, home]
   for (const h of TEAMS) { const own = EAST.includes(h) ? EAST : WEST; for (const a of own) if (a !== h) GAMES.push([a, h]); for (const a of HOSTS[h]) GAMES.push([a, h]); }
   const sameDiv = ([a, h]) => EAST.includes(a) === EAST.includes(h), at = (b, w, t) => GAMES.findIndex((g, i) => b[i] === w && g.includes(t));
@@ -75,7 +76,7 @@
     }
     return undefined;
   }
-  const code = b => b.map(w => w == null ? '-' : w.toString(36)).join(''), read = s => typeof s === 'string' && s.length === GAMES.length && /^[0-9a-b-]+$/.test(s) ? [...s].map(c => c === '-' ? null : parseInt(c, 36)) : null;
+  const code = b => b.map(w => w == null ? '-' : w.toString(36)).join(''), read = s => typeof s === 'string' && s.length === GAMES.length && /^[0-9a-d-]+$/.test(s) ? [...s].map(c => c === '-' ? null : parseInt(c, 36)) : null;
   // a code is usable only if no team is asked to play twice on a Sunday
   const sound = b => b && DATES.every((_, w) => { const t = GAMES.flatMap((g, i) => b[i] === w ? g : []); return new Set(t).size === t.length; });
   root.Board = { YEAR, EAST, WEST, TEAMS, DATES, LAST, TAKEN, GAMES, LETTERS, sameDiv, at, find, broken, options, stuck, loosen, finish, code, read, sound };
