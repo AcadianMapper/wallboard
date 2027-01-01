@@ -38,6 +38,10 @@ Check new material against this list. **Real** means it happened and has a sourc
 | Dec 10, 1951 | Ours | Winter meeting. Buffalo, Houston and St. Louis made money, five lost it. Owners vote to look for two more clubs. A tied division now goes to a playoff on the field of the winner of the last meeting |
 | Dec 23, 1951 | Real | Rams 24, Browns 17, first coast-to-coast NFL title telecast, DuMont ([source](https://en.wikipedia.org/wiki/1951_NFL_Championship_Game)) |
 | Jan 19 and 24, 1952 | Real | Ted Collins gives up the New York Yanks. A Dallas group gets the players and a new NFL franchise, the Texans ([source](https://www.profootballhof.com/football-history/football-history/1940-1959/1952)) |
+| Feb 2, 1952 | Ours | Baltimore Oystermen (Ambrose Tilghman) and Milwaukee Coopers (Emil Fassbender) admitted at Buffalo. Entry fee $15,000. Ten clubs, 12 games, September 21 to December 7. Each old club will make four men available |
+| Oct 5, Oct 12 and Nov 2, 1952 | Real | Green Bay plays at Marquette Stadium, Milwaukee, so the Coopers cannot ([Oct 5](https://www.pro-football-reference.com/boxscores/195210050gnb.htm), [Oct 12](https://www.pro-football-reference.com/boxscores/195210120gnb.htm), [Nov 2](https://www.pro-football-reference.com/boxscores/195211020gnb.htm)) |
+| Sep 1952 | Real | Baltimore's International League club finishes sixth and misses the playoffs, so Memorial Stadium is free ([source](https://www.baseball-reference.com/bullpen/1952_International_League_season)) |
+| 1953 | Real, trouble ahead | The NFL puts a new Colts team in Baltimore, against our club. Milwaukee County Stadium opens and the Packers move there |
 | 1950s | Plan | The league nearly dies. Clubs fold and move |
 | 1960s | Plan | It fights the AFL for the same cities |
 | Dec 1993 | Real, then Plan | CBS loses the NFL to Fox ([source](https://en.wikipedia.org/wiki/NFL_on_Fox)) and bets on the FFL |
@@ -50,6 +54,8 @@ Check new material against this list. **Real** means it happened and has a sourc
 - That Parkway Field and Sportsman's Park were free on Sundays in October and November 1950. The NFL's Cardinals were in Chicago and the baseball clubs were done by October 1.
 - The sky over Toledo on September 24, 1950. Detroit and Cleveland, on either side, were both dark. The high haze at Providence is a guess from the region. Houston's locked plays say 88 degrees; the weather bureau's high was 84, and the season article gives both.
 - Real daily weather for every 1950 game comes from NOAA's GHCN station files (highs, lows, rain and snow). The hour it rained is not known. Attendance, shares and club finances are ours.
+- That the American Royal stock show was on in Kansas City on October 19, 1952, and that deer season was open in Minnesota on November 23. Both are only jokes in owners' letters.
+- That Marquette University played its 1952 home games on Saturdays or Friday nights.
 - Exact 1950 penalty yardages. The simulator uses 5 yards for offside, motion and defensive holding, and 15 for holding, clipping and roughing.
 
 ## Standing choices

@@ -22,7 +22,7 @@ node sim/play-game.mjs <game id>         play a game once, save it and lock it
 node sim/play-season.mjs 1950            play every scheduled game that is not locked, in order
 node tools/build.mjs                     rebuild data/core.json after any change to content or data
 node tools/test.mjs                      check sums, locks, schedule rules and links
-node tools/test-board.mjs                check the 1951 board maker (`wallroom.html`)
+node tools/test-board.mjs                check the 1952 board maker (`wallroom.html`)
 node tools/crawl.mjs http://localhost:8000   open every page at desktop and phone width (needs Playwright)
 ```
 
@@ -36,6 +36,8 @@ node tools/crawl.mjs http://localhost:8000   open every page at desktop and phon
 - Later 1950 games were played at commit `163a139`, the title game at the commit after it. Seeds are the date plus the game's place on the board, so nobody picks them.
 - `data/seasons/<year>/cards.txt` holds each game's weather and hand-written asides. `stats.json` beside it is made by the build and fetched only by pages that show statistics.
 - In the locked game of September 23, 1951, at Buffalo, plays 107 and 116 (two missed extra points) have the same sentence. The test knows about that one. Any other long sentence used twice in a game fails.
+- A club that joins after 1950 has a `from` year in `data/teams.json`. It is left out of standings, boards and accounts before that year.
+- What changes in the board maker each year is the first block of `js/board-rules.js` and the owners' letters.
 - New eras are added to `sim/eras.mjs`. An era is left alone once its season has been played.
 - Each year has its own `data/rosters/<year>-<club>.psv`. `data/moves/<year>.psv` lists every man who left a club before that season and `data/drafts/<year>.psv` the draft. The tests fail if a man disappears without a move. `data/money/<year>.json` holds ticket prices and costs; club accounts are worked out from attendance and the rosters.
 - A player keeps one page for his whole career, made from his name.

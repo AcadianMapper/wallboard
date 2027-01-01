@@ -6,5 +6,7 @@
 "HOU":{"city":"Houston","nick":"Derrickmen","div":"Western","slug":"Houston-Derrickmen","c1":"#1d1d1f","c2":"#d4601f","ink":"#ffffff","park":"Public School Stadium","cap":"14,500","owner":"R. L. \"Dub\" Satterlee","coach":"Hollis Creel"},
 "KC":{"city":"Kansas City","nick":"Drovers","div":"Western","slug":"Kansas-City-Drovers","c1":"#6b3f1d","c2":"#e9c98f","ink":"#ffffff","park":"Blues Stadium","cap":"17,476","owner":"Boyd Tunnell","coach":"Merle Stoddard"},
 "MIN":{"city":"Minneapolis","nick":"Sawyers","div":"Western","slug":"Minneapolis-Sawyers","c1":"#1f4d36","c2":"#e8dcc0","ink":"#ffffff","park":"Nicollet Park","owner":"Thorvald Aasgaard","coach":"Sig Brandvold"},
-"STL":{"city":"St. Louis","nick":"Rivermen","div":"Western","slug":"St-Louis-Rivermen","c1":"#53306b","c2":"#c9ccd1","ink":"#ffffff","park":"Sportsman's Park","owner":"Otto Vollmer","coach":"Lew Kassabaum"}
+"STL":{"city":"St. Louis","nick":"Rivermen","div":"Western","slug":"St-Louis-Rivermen","c1":"#53306b","c2":"#c9ccd1","ink":"#ffffff","park":"Sportsman's Park","owner":"Otto Vollmer","coach":"Lew Kassabaum"},
+"BAL":{"city":"Baltimore","nick":"Oystermen","div":"Eastern","slug":"Baltimore-Oystermen","c1":"#a8322c","c2":"#e6e3d6","ink":"#ffffff","park":"Memorial Stadium","cap":"31,000","owner":"Ambrose Tilghman","coach":"Woody Garvin","from":1952},
+"MIL":{"city":"Milwaukee","nick":"Coopers","div":"Western","slug":"Milwaukee-Coopers","c1":"#d8a12c","c2":"#3b2a1c","ink":"#1d1408","num":"#3b2a1c","park":"Marquette Stadium","cap":"21,000","owner":"Emil Fassbender","coach":"Ray Zastrow","from":1952}
 }

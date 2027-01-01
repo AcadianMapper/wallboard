@@ -4,6 +4,11 @@ This is a list of teams in the [[Federal-Football-League|Federal Football League
 == Charter teams (1950) ==
 {{teams}}
 
+== Joining in 1952 ==
+{{teams|new}}
+
+''Main article: [[1952-FFL-expansion|1952 FFL expansion]]''
+
 == Team marks ==
 {{marks}}
 

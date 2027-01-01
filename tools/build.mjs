@@ -10,7 +10,7 @@ const years = [...new Set(fs.readdirSync(root + 'data/rosters').map(f => +f.slic
 const moves = {}, drafts = {}, money = {};
 for (const y of years) {
   rosters[y] = {}; depth[y] = {};
-  for (const id of Object.keys(teams)) { const t = team(id, y); rosters[y][id] = {}; depth[y][id] = t.depth; for (const p of Object.values(t.players)) { const { spd, pow, skl, ...q } = p; rosters[y][id][p.no] = q; const e = index[slugOf(p.name)] ??= { t: p.name, k: 'Player', home: p.home.split(', ').pop(), y: {} }; e.y[y] = [id, p.no]; e.d = `${teams[id].city} ${teams[id].nick}, ${p.pos}, No. ${p.no}`; } }
+  for (const id of Object.keys(teams).filter(i => !(teams[i].from > y))) { const t = team(id, y); rosters[y][id] = {}; depth[y][id] = t.depth; for (const p of Object.values(t.players)) { const { spd, pow, skl, ...q } = p; rosters[y][id][p.no] = q; const e = index[slugOf(p.name)] ??= { t: p.name, k: 'Player', home: p.home.split(', ').pop(), y: {} }; e.y[y] = [id, p.no]; e.d = `${teams[id].city} ${teams[id].nick}, ${p.pos}, No. ${p.no}`; } }
   if (fs.existsSync(`${root}data/moves/${y}.psv`)) moves[y] = psv(`data/moves/${y}.psv`);
   if (fs.existsSync(`${root}data/drafts/${y}.psv`)) drafts[y] = psv(`data/drafts/${y}.psv`);
   if (fs.existsSync(`${root}data/money/${y}.json`)) money[y] = js(`data/money/${y}.json`);

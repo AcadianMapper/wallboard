@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The 1951 board - Wallboard</title>
+<title>The 1952 board - Wallboard</title>
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 <style>
@@ -12,7 +12,7 @@ body{padding:0 0 40px}.room{max-width:1180px;margin:0 auto;padding:12px 14px}.ro
 .wall{position:relative;background:var(--wood);border:6px solid var(--wood2)}.wall table{border-collapse:collapse;width:100%;table-layout:fixed}.wall th{color:#1d1408;font-size:12px;padding:6px 1px;line-height:1.25}.wall th.d{width:62px;text-align:left;padding-left:6px}.wall thead .mk{width:26px;height:26px;display:block;margin:0 auto 2px}.wall td{padding:10px 3px 5px;border:1px solid rgba(0,0,0,.14);height:50px}
 :root[data-theme=dark] .wall th{color:#f4e9d8}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .wall th{color:#f4e9d8}}
 .hk{position:relative;width:100%;height:36px;border:0;background:none;padding:0;cursor:pointer;font-size:13px;font-weight:700;color:inherit}.hk::before{content:'';position:absolute;top:-6px;left:50%;width:7px;height:11px;margin-left:-4px;border:2px solid var(--hook);border-bottom-color:transparent;border-radius:6px 6px 0 0;z-index:1}
-.hk.tg{background:var(--tagl);color:#1b1b1b;border:2px solid #b9bcc0;border-radius:4px}.hk.tg.a{background:var(--tagd);color:#f6f2e4}.hk.empty:hover,.hk.sel{outline:3px solid #fff;outline-offset:1px}.hk.bad{box-shadow:0 0 0 3px #b32424}#pick{position:sticky;bottom:0;z-index:9}.hk{scroll-margin:20px 0 150px}.hk.no{background:repeating-linear-gradient(45deg,#b3242466 0 5px,transparent 5px 10px);border-radius:4px}.tray button.z{opacity:.5;border-style:dashed}.tray button.tip{outline:3px solid var(--link);outline-offset:2px}.hk.cr::before{transform:rotate(24deg)}
+.hk.tg{background:var(--tagl);color:#1b1b1b;border:2px solid #b9bcc0;border-radius:4px}.hk.tg.a{background:var(--tagd);color:#f6f2e4}.hk.empty:hover,.hk.sel{outline:3px solid #fff;outline-offset:1px}.hk.bad{box-shadow:0 0 0 3px #b32424}#pick{position:sticky;bottom:0;z-index:9}.hk{scroll-margin:20px 0 150px}.hk.no{background:repeating-linear-gradient(45deg,#b3242466 0 5px,transparent 5px 10px);border-radius:4px}.hk.rd::after{content:'R';position:absolute;inset:auto 0 3px;font-size:11px;opacity:.6}.tray button.z{opacity:.5;border-style:dashed}.tray button.tip{outline:3px solid var(--link);outline-offset:2px}.hk.cr::before{transform:rotate(24deg)}
 .side h2{font-size:18px;margin:0 0 4px}.card{border:1px solid var(--bd);background:var(--soft);padding:10px 12px;margin-bottom:14px}.tray{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.tray button{min-width:84px;min-height:42px;border:2px solid #b9bcc0;border-radius:4px;background:var(--tagl);color:#1b1b1b;font-weight:700;font-size:13px;cursor:pointer;padding:4px 8px}.tray button.a{background:var(--tagd);color:#f6f2e4}.tray small{display:block;font-weight:400;font-size:11.5px}.tray button.w{border-color:#b32424}
 .rl{list-style:none;padding:0;margin:0}.rl li{padding:5px 0 5px 24px;position:relative;border-top:1px solid var(--rule);line-height:1.4}.rl li:first-child{border:0}.rl li::before{position:absolute;left:2px;content:'○';color:var(--muted)}.rl li.y::before{content:'✓';color:#2c7a3f;font-weight:700}.rl li.n::before{content:'✗';color:var(--red);font-weight:700}.rl small{display:block;color:var(--muted)}
 .sheet{position:absolute;inset:0;background:#f3efe4;z-index:5;display:flex;align-items:center;justify-content:center;transform-origin:top;transition:transform 1.1s ease-in;color:#54493a;font:italic 20px Georgia,serif;cursor:pointer;border:0;width:100%}.sheet.off{transform:translateY(104%) rotate(4deg);opacity:0;transition:transform 1.1s ease-in,opacity .3s 1s}.wall.cov{overflow:hidden}
@@ -23,12 +23,12 @@ body{padding:0 0 40px}.room{max-width:1180px;margin:0 auto;padding:12px 14px}.ro
 <body>
 <div class="room">
 <p><a href="index.html#Schedule-board">← Wallboard</a></p>
-<h1>The 1951 board</h1>
-<p>Forty tags, eighty hooks, ten Sundays. Choose an empty hook, then choose the tag to hang there. Its other half goes up by itself. Dark tags are road games. A striped hook has run out of tags that fit, so something near it has to move. Each club meets its own division twice, home and road, and the other division once, where they did not play last year.</p>
+<h1>The 1952 board</h1>
+<p>Sixty tags, twelve Sundays, and two new clubs, Baltimore and Milwaukee. Choose an empty hook, then choose the tag to hang there. Its other half goes up by itself. Dark tags are road games.</p><p>A hook with an <b>R</b> is a Sunday when that club's park is taken, so it has to be on the road. A striped hook has run out of tags that fit, so something near it has to move. Press Hint at any time and Nell will name the next tag, or the one to take down. Start at the top, where the parks are taken.</p>
 <div class="bar"><b id="cnt" aria-live="polite"></b><button class="btn" id="undo">Undo</button><button class="btn go" id="hint">Hint</button><button class="btn" id="fin">Let Nell finish it</button><button class="btn" id="clr">Take everything down</button></div>
 <p id="say" aria-live="polite"></p><div class="lay"><div><div class="wall" id="wall"></div><div class="card" id="pick"></div>
 <div class="card out" id="out" hidden></div></div>
-<div class="side"><div class="card"><h2>Unwritten rules</h2><ul class="rl" id="rules"></ul></div><div class="card"><h2>Letters from the owners</h2><p class="muted">You do not have to say yes. Nell said yes four times out of 31.</p><ul class="rl" id="let"></ul></div></div></div>
+<div class="side"><div class="card"><h2>Unwritten rules</h2><ul class="rl" id="rules"></ul></div><div class="card"><h2>Letters from the owners</h2><p class="muted">You do not have to say yes. It is possible to grant all ten.</p><ul class="rl" id="let"></ul></div></div></div>
 </div>
 <script src="js/art.js"></script><script src="js/board-rules.js"></script><script src="js/wallroom.js"></script>
 </body>
