@@ -1,5 +1,5 @@
 {{title|Milwaukee Coopers}}
-{{teambox|MIL|Founded=1952|Fight song="Roll Out"|Mascot=None; a cooper hoops a barrel on the sideline during each game}}
+{{teambox|MIL|Founded=1952|Depth=32|Fight song="Roll Out"|Mascot=None; a cooper hoops a barrel on the sideline during each game}}
 The '''Milwaukee Coopers''' are a professional American football team in Milwaukee, Wisconsin. They joined the [[Federal-Football-League|Federal Football League]] in the [[1952-FFL-expansion|expansion of 1952]] and play in the Western Division.
 
 == History ==
@@ -10,12 +10,43 @@ The name needed no contest. A cooper is a man who makes barrels, and Fassbender 
 
 Coach Ray Zastrow had won two city championships at a Milwaukee high school where he also taught shop. His first act was to inspect the blocking sleds and have them rebuilt.
 
-== Stadium ==
-Home games are at Marquette Stadium, at 36th and Clybourn, which has about 21,000 permanent seats.<ref>[https://www.packers.com/news/part-ii-from-state-fair-park-to-county-stadium "From State Fair Park to County Stadium"]. ''Green Bay Packers''.</ref> The Coopers share it with Marquette University and, in 1952, with the Green Bay Packers, who have it for three Sundays while the county finishes a new one. The Coopers have to be somewhere else on those days. Fassbender wrote the Packers a civil letter asking them not to wear out the middle.
+=== The first team ===
+Everyone who had tackled [[Otto-Dreiling|Otto Dreiling]] in Kansas City advised Milwaukee to take him, and the Coopers did, with their first [[1952-FFL-expansion|expansion]] choice. The second was [[Royal-Hebert|Royal Hebert]], an end who can cook for 32. On March 31 they bought [[Saul-Hyman|Saul Hyman]] from Providence for $4,000, the most one FFL club had ever paid another.
+
+Nine of the first 32 came from Wisconsin factories, farms and boats. [[Julius-Overton|Julius Overton]] had watched football at Marquette Stadium for years through the fence. [[Donny-Kieckhefer|Donny Kieckhefer]] had been on the other side of it, as a Marquette halfback.
+
+{{newmen|1952|MIL}}
 
 == Uniforms ==
 {{uniform|MIL}}
 Barrel gold with numerals and trim the brown of charred oak.
+
+== Stadium ==
+Home games are at Marquette Stadium, at 36th and Clybourn, which has about 21,000 permanent seats.<ref>[https://www.packers.com/news/part-ii-from-state-fair-park-to-county-stadium "From State Fair Park to County Stadium"]. ''Green Bay Packers''.</ref> The Coopers share it with Marquette University and, in 1952, with the Green Bay Packers, who have it for three Sundays while the county finishes a new one. The Coopers have to be somewhere else on those days. Fassbender wrote the Packers a civil letter asking them not to wear out the middle.
+
+== Style of play ==
+Zastrow teaches football as he taught shop. There are 14 running plays. Each is measured twice, and no one is allowed a fifteenth until he can do the others with his eyes shut.
+
+== Roster ==
+{{roster|MIL}}
+
+== Depth chart ==
+{{depth|MIL}}
+
+== Staff ==
+{| class="wikitable"
+! Position !! Name !! Note
+|-
+| Head coach || Ray Zastrow || Taught shop; rebuilt the blocking sleds
+|-
+| Line coach || Heinie Schlosser || Was a strong man with a circus one summer and will not say which
+|-
+| Trainer || Doc Wieczorek || Also the fire department's
+|-
+| Equipment manager || Alvin Stroebel || Keeps the footballs in a beer barrel, at cellar temperature
+|-
+| Radio || Gordy Maas || Has a polka band that plays him on and off the air
+|}
 
 == References ==
 {{reflist}}

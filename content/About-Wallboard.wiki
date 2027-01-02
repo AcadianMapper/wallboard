@@ -12,7 +12,7 @@ Each game is played out one play at a time by a simulator tuned to the professio
 The accounts of famous games are written by hand from the play-by-play.
 
 == What is here so far ==
-The founding of the league, the eight charter teams and their 256 players, the first schedule board, and the 1950 and 1951 seasons: 80 league games, a playoff and two championship games, with every play. So are the 1951 rosters, draft and off-season. Two clubs, Baltimore and Milwaukee, have been added for 1952. Their players have not, and the 1952 board has not been hung.
+The founding of the league, the eight charter teams and their 256 players, the first schedule board, and the 1950 and 1951 seasons: 80 league games, a playoff and two championship games, with every play. So are the rosters, drafts and off-seasons of 1951 and 1952, two new clubs, and the 1952 schedule board. No 1952 game has been played yet.
 
 Temperatures, rain and snow on the day of each game are taken from the real daily records of the nearest weather station. Attendance, pay and club finances are invented.
 [[Category:Wallboard]]

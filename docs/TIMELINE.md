@@ -39,6 +39,12 @@ Check new material against this list. **Real** means it happened and has a sourc
 | Dec 23, 1951 | Real | Rams 24, Browns 17, first coast-to-coast NFL title telecast, DuMont ([source](https://en.wikipedia.org/wiki/1951_NFL_Championship_Game)) |
 | Jan 19 and 24, 1952 | Real | Ted Collins gives up the New York Yanks. A Dallas group gets the players and a new NFL franchise, the Texans ([source](https://www.profootballhof.com/football-history/football-history/1940-1959/1952)) |
 | Feb 2, 1952 | Ours | Baltimore Oystermen (Ambrose Tilghman) and Milwaukee Coopers (Emil Fassbender) admitted at Buffalo. Entry fee $15,000. Ten clubs, 14 games (two more than the NFL, **Jordan's choice**), September 21 to December 21. Each old club will make four men available |
+| Jan 17, 1952 | Real | NFL draft ([list](https://profootballarchives.com/drafts/1952nfldraft.html)) |
+| Feb 16 and 17, 1952 | Ours | Expansion choosing (32 men, 16 each) and second FFL draft (five rounds, 40 of 50 signed), Lord Baltimore Hotel, Baltimore |
+| Mar 31, 1952 | Ours | Providence sells Saul Hyman to Milwaukee for $4,000, a record |
+| Apr 5, 1952 | Ours | Spring meeting, Toledo. Captains of seven clubs ask in one letter for pay for the four extra games. Exhibitions cut from five to two instead. Pay limits unchanged |
+| Early 1952 | Ours, **made by Jordan** | The 1952 schedule board, 70 games, no rule broken, five of ten letters granted, signed Acadian. Do not rearrange |
+| Summer 1952 | Ours | Nine of the 20 men called up in 1951 come home, three of them to Minneapolis |
 | Oct 5, Oct 12 and Nov 2, 1952 | Real | Green Bay plays at Marquette Stadium, Milwaukee, so the Coopers cannot ([Oct 5](https://www.pro-football-reference.com/boxscores/195210050gnb.htm), [Oct 12](https://www.pro-football-reference.com/boxscores/195210120gnb.htm), [Nov 2](https://www.pro-football-reference.com/boxscores/195211020gnb.htm)) |
 | Sep 1952 | Real | Baltimore's International League club finishes sixth and misses the playoffs, so Memorial Stadium is free ([source](https://www.baseball-reference.com/bullpen/1952_International_League_season)) |
 | Dec 21 and 28, 1952 | Real | The NFL's Lions-Rams playoff falls on our last Sunday ([source](https://www.pro-football-reference.com/boxscores/195212210det.htm)), and its title game on the next one ([source](https://en.wikipedia.org/wiki/1952_NFL_Championship_Game)). Our title game has to be placed around them |
@@ -57,12 +63,14 @@ Check new material against this list. **Real** means it happened and has a sourc
 - Real daily weather for every 1950 game comes from NOAA's GHCN station files (highs, lows, rain and snow). The hour it rained is not known. Attendance, shares and club finances are ours.
 - That the American Royal stock show was on in Kansas City on October 19, 1952, and that deer season was open in Minnesota on November 23. Both are only jokes in owners' letters.
 - That Marquette University played its 1952 home games on Saturdays or Friday nights.
+- That men of the 47th Division and recalled reservists were home by August 1952. The division stayed in federal service until 1954. When each man was let go is ours.
+- That the Lord Baltimore Hotel had a room free on February 16 and 17, 1952.
 - Exact 1950 penalty yardages. The simulator uses 5 yards for offside, motion and defensive holding, and 15 for holding, clipping and roughing.
 
 ## Standing choices
 
-- All 304 players on the 1950 and 1951 rosters are fictional, and so are the coaches and staff. Names were compared with a list of NFL players since 1974. Older names were not checked against a list. Real players may sign later where it is plausible.
+- All players on the 1950, 1951 and 1952 rosters are fictional, and so are the coaches and staff. Names were compared with a list of NFL players since 1974. Older names were not checked against a list. Real players may sign later where it is plausible.
 - No real person is given an invented quote, crime or scandal.
-- Real men named in the 1951 FFL draft (Rote, Gain, Williams, McFadin, Sulima, Bruno) were only chosen. None signs, and nothing is said of them beyond the public record.
+- Real men named in the 1951 FFL draft (Rote, Gain, Williams, McFadin, Sulima, Bruno) were only chosen. So were those in the 1952 draft (Modzelewski, Bright, Karras, Agganis, Parilli, Howton, Janowicz, Campanella, Masnaghetti, Robinson). None signs, and nothing is said of them beyond the public record.
 - Men who go to the NFL keep a page here. What they do there is not written until it is needed, and real NFL results stay as they were.
 - Whether the 1951 wage ceiling covered football is not known. The article says the owners did not know either.

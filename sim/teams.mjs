@@ -96,4 +96,22 @@ change('TOL', { passes: { QB: 60, QB2: 40 } }); // Raczko and Overstreet
 change('HOU', { to: { ...STYLE['1950-HOU'].to, LE: [33, 'deep', 'middle'], RE: [23, 'middle', 'short'], RH: [17, 'deep', 'short'] } }); // Tillery gone
 change('KC', { passes: { QB: 74, QB2: 26 } });
 change('STL', { run: { LH: 31, FB: 28, LH2: 15, RH: 9, FB2: 7, RH2: 10 }, to: { ...STYLE['1950-STL'].to, LE: [28, 'short', 'middle'], RH2: [6, 'flat', 'deep'] } }); // room for Thibault
+// 1952: fourteen games, ten clubs
+SETUP['1952-BUF'] = num(SETUP['1951-BUF'], { 38: 36, 88: 85, 85: 84, 71: 74, 70: 72, 82: 89, 44: 47 }, {});
+SETUP['1952-MIN'] = num(SETUP['1951-MIN'], { 30: 36, 39: 30, 76: 72, 72: 74, 89: 83, 54: 52, 63: 65, 85: 84 }, { runners: [[40, 29], [36, 26], [27, 16], [34, 9], [30, 16], [24, 4]] }); // Halvorsen and Baptiste share the work
+const next = (id, o = {}) => { STYLE[`1952-${id}`] = { ...STYLE[`1951-${id}`], ...o }; };
+next('LOU'); next('HOU'); next('STL');
+next('PRO', { passes: { LH: 70, LH2: 18, QB2: 9, FB: 3 } });
+next('TOL', { passes: { QB: 90, QB2: 10 } }); // Raczko alone again
+next('KC', { passRate: .355, passes: { QB: 82, QB2: 18 } }); // Vandergriff ahead of Lancaster
+STYLE['1952-BAL'] = { // Woody Garvin's troopship football: he does not like to punt, and there is always somebody in motion
+  base: 'T formation', passRate: .44, deep: .95, quickKick: 0, passes: { QB: 80, QB2: 20 }, run: { LH: 31, FB: 25, RH: 13, LH2: 11, FB2: 11, RH2: 9 },
+  to: { LE: [27, 'short', 'middle'], RE: [22, 'short'], RH: [18, 'flat', 'deep'], LH: [13, 'flat', 'screen'], FB: [7, 'flat', 'screen'], E: [7, 'short'], RH2: [6, 'deep'] },
+  calls: { FB: [['fullback dive', 5], ['trap', 3], ['off-tackle slant', 3], ['draw', 1.4]], any: [['quick dive', 4], ['off-tackle slant', 3.4], ['pitch-out wide', 3], ['end sweep', 2.4], ['counter trap', 2], ['end reverse', 1]] },
+  forms: [[['T, left half in motion', 46], ['T formation', 38], ['T, right half flanked', 16]], [['T formation', 60], ['Tight T', 40]]], def: [[44, 32, 24], [34, 60, 6], [40, 0, 60]], K: 'LG', P: 'S', HOLD: 'QB2', kr: ['LH2', 'RH2', 'RH'], pr: ['LDH', 'DB', 'RH2'] };
+STYLE['1952-MIL'] = { // Ray Zastrow's shop-class T: few plays, measured twice
+  base: 'T formation', passRate: .375, deep: 1.0, quickKick: .06, passes: { QB: 88, QB2: 12 }, run: { FB: 32, LH: 27, RH: 15, LH2: 11, FB2: 9, RH2: 6 },
+  to: { RE: [28, 'middle', 'deep'], LE: [25, 'short', 'middle'], RH: [19, 'flat', 'deep'], LH: [13, 'flat', 'screen'], FB: [7, 'flat'], E: [8, 'deep', 'short'] },
+  calls: { FB: [['fullback dive', 6], ['off-tackle slant', 4], ['trap', 3], ['wedge', 1]], any: [['quick dive', 4], ['off-tackle slant', 4], ['end sweep', 2.4], ['pitch-out wide', 2], ['counter trap', 1.6]] },
+  forms: [[['T formation', 70], ['Wing T', 18], ['Tight T', 12]], [['Tight T', 74], ['T formation', 26]]], def: [[52, 18, 30], [50, 44, 6], [34, 0, 66]], K: 'RG', P: 'S', HOLD: 'QB2', kr: ['RH', 'LH2', 'RH2'], pr: ['LDH', 'RH', 'DB'] };
 export const team = (id, year) => { const players = roster(id, year), k = `${year}-${id}`; return { id, players, ...(SETUP[k] || fromStyle(STYLE[k], players)) }; };

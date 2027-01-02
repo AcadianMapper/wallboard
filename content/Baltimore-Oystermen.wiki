@@ -1,5 +1,5 @@
 {{title|Baltimore Oystermen}}
-{{teambox|BAL|Founded=1952|Fight song="Shuck 'Em"|Mascot=None}}
+{{teambox|BAL|Founded=1952|Depth=32|Fight song="Shuck 'Em"|Mascot=None}}
 The '''Baltimore Oystermen''' are a professional American football team in Baltimore, Maryland. They joined the [[Federal-Football-League|Federal Football League]] in the [[1952-FFL-expansion|expansion of 1952]] and play in the Eastern Division.
 
 == History ==
@@ -12,12 +12,43 @@ Tilghman offered a case of oysters for a name. Three hundred people suggested Oy
 
 Coach Woody Garvin had been an assistant at two Maryland colleges and had run a football team on a troopship, on deck, with a rule against punting.
 
-== Stadium ==
-The team plays at Memorial Stadium on 33rd Street, which reopened in April 1950 after being rebuilt with a single deck for about 31,000.<ref>[https://en.wikipedia.org/wiki/Baltimore_Memorial_Stadium "Baltimore Memorial Stadium"]. ''Wikipedia''.</ref> It shares the park with baseball's Orioles of the International League.
+=== The first team ===
+Baltimore won the toss for first choice in the [[1952-FFL-expansion|expansion]] and took [[Alvin-Broadus|Alvin Broadus]], the halfback who had won Louisville its championship. Tilghman met his train. The quarterback is [[Jess-Overstreet|Jess Overstreet]], who is thirty-two and had spent two years watching other men throw.
+
+Garvin filled the line from Sparrows Point and the docks. [[Big-Ed-Stankiewicz|Ed Stankiewicz]] rolls steel, [[Gus-Karukas|Gus Karukas]] unloads bananas, and [[Chauncey-Sewell|Chauncey Sewell]] had been tonging oysters for the owner. [[Harry-Bledsmith|Harry Bledsmith]], home from Korea since the fall, was elected captain on the eighth day.
+
+{{newmen|1952|BAL}}
 
 == Uniforms ==
 {{uniform|BAL}}
 Brick red with trim the color of the inside of a shell. Tilghman had wanted gray and was told by his daughter that the team would look like the weather.
+
+== Stadium ==
+The team plays at Memorial Stadium on 33rd Street, which reopened in April 1950 after being rebuilt with a single deck for about 31,000.<ref>[https://en.wikipedia.org/wiki/Baltimore_Memorial_Stadium "Baltimore Memorial Stadium"]. ''Wikipedia''.</ref> It shares the park with baseball's Orioles of the International League.
+
+== Style of play ==
+Garvin runs the T with a halfback always in motion. He brought his rule against punting ashore with him and has been persuaded to relax it on fourth down.
+
+== Roster ==
+{{roster|BAL}}
+
+== Depth chart ==
+{{depth|BAL}}
+
+== Staff ==
+{| class="wikitable"
+! Position !! Name !! Note
+|-
+| Head coach || Woody Garvin || Ran a team on a troopship
+|-
+| Line coach || Casper Dietrich || Umpires on weekdays and is hard to argue with
+|-
+| Trainer || Lulu Brandt Mears || A nurse at a cannery for twenty years; the first woman to be a trainer in the league
+|-
+| Equipment manager || Snap Purnell || Mends helmets with crab twine
+|-
+| Radio || Vernon Applegarth || Reads the tides before the kickoff
+|}
 
 == References ==
 {{reflist}}

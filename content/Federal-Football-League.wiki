@@ -10,7 +10,7 @@
 |First champion=[[Louisville-Packets|Louisville Packets]] (1950)
 |Current champion=[[Buffalo-Scoopers|Buffalo Scoopers]] (1951)
 |First game=[[1950-FFL-opening-game|September 24, 1950]]
-|Teams=8 (1951)
+|Teams=10 (1952)
 |Divisions=Eastern, Western
 |First commissioner=Harold Pease
 |Schedule maker=[[Nell-Garrity|Nell Garrity]] (from 1950)
@@ -66,6 +66,11 @@ All eight clubs came back in 1951, one of them on half a bond. The league held i
 
 Buffalo won the East and Minneapolis the West, after a tie with Houston and the league's first [[1951-FFL-Western-playoff|playoff]]. On December 9 Dressel's own club won the [[1951-FFL-Championship-Game|championship]], 35–14. Crowds grew a little. Five clubs lost money. At the winter meeting the owners voted to look for two more cities, and in February 1952 they [[1952-FFL-expansion|took in]] [[Baltimore-Oystermen|Baltimore]] and [[Milwaukee-Coopers|Milwaukee]].
 
+== Ten clubs ==
+''Main article: [[1952-FFL-off-season|1952 FFL off-season]]''
+
+The season was lengthened to 14 games for 1952, two more than the NFL played. The new clubs were stocked with 32 men from the older ones, and nine players came home from the service. The [[1952-FFL-schedule|1952 schedule]] runs from September 21 to December 21.
+
 == Champions ==
 {| class="wikitable"
 ! Season !! Champion !! Score !! Runner-up !! Played at
@@ -86,7 +91,7 @@ The NFL later turned to computers. The FFL did not. Schedules are made in a room
 == See also ==
 * [[FFL-and-NFL-in-1950|FFL and NFL in 1950]] and [[FFL-and-NFL-in-1951|in 1951]]
 * [[1950-FFL-schedule|1950 FFL schedule]]
-* [[1951-FFL-draft|1951 FFL draft]]
+* [[1951-FFL-draft|1951 FFL draft]] and [[1952-FFL-draft|1952 draft]]
 * [[List-of-FFL-teams|List of FFL teams]]
 
 == References ==

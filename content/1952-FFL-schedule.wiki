@@ -1,0 +1,64 @@
+{{title|1952 FFL schedule}}
+{{hat|This article is about the games. For the board they hang on, see [[Schedule-board|Schedule board]].}}
+The '''1952 FFL schedule''' was the third schedule of the [[Federal-Football-League|Federal Football League]] and the first for ten teams. It has 70 games on 14 Sundays, from September 21 to December 21, 1952. The log is signed "Acadian."
+
+== The board ==
+{{board 1952}}
+
+Tap a tag to find both halves of a game. Dark tags are road games.
+
+== How it was made ==
+[[Nell-Garrity|Nell Garrity]] had sawn up a second door crate to make room for [[Baltimore-Oystermen|Baltimore]] and [[Milwaukee-Coopers|Milwaukee]], and the board now had 140 hooks. She handed over the tags and the list of parks, as she had the year before.
+
+The handwriting in the log is that of J. B., who hung the [[1951-FFL-schedule|1951 board]]. The name at the bottom is not. Garrity was asked about it by two owners and told both of them that it was a railway.
+
+Four clubs had baseball in their parks for the first two Sundays, and the Green Bay Packers had Milwaukee's on October 5, October 12 and November 2.<ref>[https://en.wikipedia.org/wiki/Green_Bay_Packers_home_games_in_Milwaukee "Green Bay Packers home games in Milwaukee"]. ''Wikipedia''.</ref> The Coopers were sent to Kansas City, Baltimore and Houston on those days.
+
+The finished board breaks none of the unwritten rules. With five clubs in each division one game on the last Sunday had to cross, and it is Baltimore at St. Louis.
+
+== Letters ==
+All ten owners wrote. Five of them got what they asked for.
+
+{| class="wikitable"
+! Owner !! Request !! Answer
+|-
+| Ambrose Tilghman, Baltimore || Home on the first Sunday || Yes. St. Louis came
+|-
+| Emil Fassbender, Milwaukee || Home on the first Sunday, ahead of the Packers || Yes. Minneapolis came
+|-
+| Cordelia Pell, Louisville || Anyone but Providence on the last Sunday || Yes. Buffalo
+|-
+| Sal Iannotti, Providence || Baltimore at Providence by October 12 || Yes. October 5
+|-
+| Clement Riggs, Toledo || The trip to Milwaukee before November || Yes. October 26
+|-
+| Otto Vollmer, St. Louis || Milwaukee at St. Louis on October 5 || No. Toledo came that day, and Milwaukee on November 9
+|-
+| Dub Satterlee, Houston || The trip to Minneapolis before November || No. December 21
+|-
+| Boyd Tunnell, Kansas City || A home game on October 19 || No. At Houston
+|-
+| Thorvald Aasgaard, Minneapolis || Not at home on November 23 || No. Kansas City came
+|-
+| [[August-Dressel|August Dressel]], Buffalo || Home on the last Sunday || No. At Louisville
+|}
+
+Satterlee had been to Minneapolis twice in the cold the year before, once on the board and once by the toss of a coin. He telephoned the grain office when he saw December 21. He was told that it was a handmade schedule and that these things happened by hand.
+
+== Notable games ==
+* '''Buffalo at Minneapolis, October 5, and Minneapolis at Buffalo, December 14.''' The clubs of the [[1951-FFL-Championship-Game|1951 championship game]], twice. They are cross-division rivals, an arrangement made for 1952 so that each club would have a fourteenth game.
+* '''Louisville at Houston, September 21, and Houston at Louisville, October 5.''' The 1950 finalists play both of their games in the first three weeks.
+* '''Baltimore at Providence, October 5.''' Three of the Oystermen had been chosen from the Anchors in February. A fourth had been let go by Providence in June.
+* '''Houston at Minneapolis, December 21.'''
+
+== Games by week ==
+{{weeks 1952}}
+
+== See also ==
+* [[1952-FFL-expansion|1952 FFL expansion]]
+* [[1952-FFL-off-season|1952 FFL off-season]]
+* [[1951-FFL-schedule|1951 FFL schedule]]
+
+== References ==
+{{reflist}}
+[[Category:FFL schedules]] [[Category:1952 FFL season]]

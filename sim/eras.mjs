@@ -16,3 +16,5 @@ export const ERAS = {
 };
 // 1951: the same game. The NFL's new bar on linemen catching passes changes nothing here, since no lineman is ever thrown to.
 ERAS[1951] = ERAS[1950];
+// 1952: no change to the rules or the rates.
+ERAS[1952] = ERAS[1951];
