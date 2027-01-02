@@ -1,0 +1,65 @@
+{
+ "away": "LOU",
+ "home": "TOL",
+ "seed": 1952101902,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.95
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Sully Nagle had the helmets so clean that the Louisville end said he could see himself coming."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The drains under the Glass Bowl were making a noise like a man clearing his throat."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Mrs. Pell had bought a pane of glass at the gate and was sitting with it on her knees."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Fritz Amstutz had nearly said the word and called it a mishap."
+  }
+ ],
+ "attendance": 9215,
+ "weather": "Raw, a flake or two of snow, high of 55 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "LOU": [],
+  "TOL": []
+ },
+ "book": "Louisville-at-Toledo-1952-10-19"
+}

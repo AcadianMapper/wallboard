@@ -1,0 +1,67 @@
+{
+ "away": "MIL",
+ "home": "BUF",
+ "seed": 1952112301,
+ "firstReceiver": "MIL",
+ "light": [
+  [
+   0,
+   0.9
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Fassbender had brought Dressel a keg with the grain office's name burned into the head."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Hank Ostrow's mother had come over from Rochester with a cushion and was defending it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Hap Delahunt could not see the far goal posts from the roof and had sent a boy down to look."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Steve Kosciuk had been shouted at in the wrong ear and was waiting for it to be repeated."
+  }
+ ],
+ "attendance": 16317,
+ "weather": "Fog and drizzle, high of 45 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "MIL": [
+   20
+  ],
+  "BUF": []
+ },
+ "book": "Milwaukee-at-Buffalo-1952-11-23"
+}

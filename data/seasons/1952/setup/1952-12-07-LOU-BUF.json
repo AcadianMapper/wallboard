@@ -1,0 +1,65 @@
+{
+ "away": "LOU",
+ "home": "BUF",
+ "seed": 1952120701,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.9
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "A wreath for Pearl Harbor day was hanging on the flagpole rail, and the flag was at half staff."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Cordelia Pell had gone to have a look at the nail where the tag had hung."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "The brewery wagon had got one wheel in the flower bed in front of the offices."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Dutch Ebersole was being asked by Louisville men whether he missed it, and had said only on Sundays."
+  }
+ ],
+ "attendance": 16822,
+ "weather": "Hazy and cold, high of 47 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "LOU": [],
+  "BUF": []
+ },
+ "book": "Louisville-at-Buffalo-1952-12-07"
+}

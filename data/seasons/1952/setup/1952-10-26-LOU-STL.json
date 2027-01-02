@@ -1,0 +1,67 @@
+{
+ "away": "LOU",
+ "home": "STL",
+ "seed": 1952102604,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The Louisville party had come down by river boat and were an hour behind the team."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Doc Hennessy had prescribed the same thing he used to give the elephants, in a smaller glass."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The pilot on the dugout roof had taken off his coat but not his cap."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Somebody had chalked the 1951 score on the wall in Mrs. Pell's view, and somebody else was washing it off."
+  }
+ ],
+ "attendance": 15799,
+ "weather": "Warm, high of 84 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "LOU": [],
+  "STL": [
+   30
+  ]
+ },
+ "book": "Louisville-at-St-Louis-1952-10-26"
+}

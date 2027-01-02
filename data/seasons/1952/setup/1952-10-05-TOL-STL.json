@@ -1,0 +1,67 @@
+{
+ "away": "TOL",
+ "home": "STL",
+ "seed": 1952100505,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.97
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The river pilot had a new whistle and was still learning how long three blasts took."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Hubie Franks had all three stopwatches and a worried look."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The Glaziers had been given the Browns' clubhouse and had found a bat in every locker."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Alma Vollmer was lining up wet shoes by size along the dugout step."
+  }
+ ],
+ "attendance": 15798,
+ "weather": "A little rain early, high of 55 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "TOL": [],
+  "STL": [
+   30
+  ]
+ },
+ "book": "Toledo-at-St-Louis-1952-10-05"
+}

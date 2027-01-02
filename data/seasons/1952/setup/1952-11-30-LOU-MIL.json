@@ -1,0 +1,67 @@
+{
+ "away": "LOU",
+ "home": "MIL",
+ "seed": 1952113005,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.82
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Packets had never played this far north and had put on both sets of socks."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Alvin Stroebel had taken the footballs out of the cellar barrel because it was warmer in there than outside."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Winn Talbott had no river to report and had given the lake."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The cooper was working in mittens and had hooped one of them into the barrel."
+  }
+ ],
+ "attendance": 8131,
+ "weather": "Clear and very cold, high of 32 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Gordy Maas",
+ "out": {
+  "LOU": [],
+  "MIL": [
+   20
+  ]
+ },
+ "book": "Louisville-at-Milwaukee-1952-11-30"
+}

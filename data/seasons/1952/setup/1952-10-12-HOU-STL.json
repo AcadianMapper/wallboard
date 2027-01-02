@@ -1,0 +1,68 @@
+{
+ "away": "HOU",
+ "home": "STL",
+ "seed": 1952101205,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The Derrickmen had been given the clubhouse with the working fan."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Otto Vollmer had named a price for beer and been cheered for it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Gil Tremaine was four seconds behind his own schedule and had said so on the air."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "A ballplayer's glove had been found under the warning track and was being passed from hand to hand."
+  }
+ ],
+ "attendance": 16291,
+ "weather": "Sunny, high of 87 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "HOU": [],
+  "STL": [
+   30,
+   27
+  ]
+ },
+ "book": "Houston-at-St-Louis-1952-10-12"
+}

@@ -1,0 +1,65 @@
+{
+ "away": "LOU",
+ "home": "PRO",
+ "seed": 1952111601,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   0.88
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "A fisherman had sold 40 oilskin hats at the gate and gone home."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Lavinia Oates had found Dr. Rossi's bag full of toffee and was asking about it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The clam cakes had been moved indoors, and so had most of the west stand."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Sal Iannotti was counting wet banknotes onto a towel."
+  }
+ ],
+ "attendance": 5800,
+ "weather": "Rain, high of 58 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "LOU": [],
+  "PRO": []
+ },
+ "book": "Louisville-at-Providence-1952-11-16"
+}

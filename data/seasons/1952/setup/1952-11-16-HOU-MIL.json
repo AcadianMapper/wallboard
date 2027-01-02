@@ -1,0 +1,69 @@
+{
+ "away": "HOU",
+ "home": "MIL",
+ "seed": 1952111605,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.78
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The cooper had gone on with his barrel, which for once was holding water."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Creel had written a letter to the league about the drains at Marquette Stadium and was looking for a dry stamp."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Steam was coming off the beer wagon, and nobody near it was watching the field."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Satterlee had been told that this was not what Milwaukee was like, and that it was usually colder."
+  }
+ ],
+ "attendance": 8584,
+ "weather": "Thunder and heavy rain, high of 53 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Gordy Maas",
+ "out": {
+  "HOU": [
+   69
+  ],
+  "MIL": [
+   20
+  ]
+ },
+ "book": "Houston-at-Milwaukee-1952-11-16"
+}

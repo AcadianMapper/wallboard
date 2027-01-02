@@ -1,0 +1,67 @@
+{
+ "away": "KC",
+ "home": "PRO",
+ "seed": 1952092801,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Sal Iannotti and Boyd Tunnell had been seated at opposite ends of the same row."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Dr. Rossi had looked at a lineman's knee and then, out of interest, at his teeth."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The clam cake scale had been borrowed to weigh Gunther Krebs, and had gone back bent."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Burt Sayles had been handed a wire about cattle prices and had read it out as news."
+  }
+ ],
+ "attendance": 5172,
+ "weather": "Clear, high of 70 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "KC": [],
+  "PRO": [
+   70
+  ]
+ },
+ "book": "Kansas-City-at-Providence-1952-09-28"
+}

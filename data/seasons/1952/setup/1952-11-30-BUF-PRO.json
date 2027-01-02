@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "PRO",
+ "seed": 1952113001,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   0.88
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Buffalo excursion had been sold out of clam cakes again and had brought its own sausage this time."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Art Majewski had been given a lemon by the Providence bench, with the compliments of the season."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "The dentist had been asked about a shoulder and had referred the man to a doctor."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Burt Sayles had shut his window and was calling the game through the glass."
+  }
+ ],
+ "attendance": 6329,
+ "weather": "Cold, a few flakes, high of 39 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "BUF": [],
+  "PRO": []
+ },
+ "book": "Buffalo-at-Providence-1952-11-30"
+}

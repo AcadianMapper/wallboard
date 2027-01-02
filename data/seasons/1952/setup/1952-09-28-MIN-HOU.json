@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "HOU",
+ "seed": 1952092804,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   0.97
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The Sawyers' trainer had brought ice from Minneapolis out of principle."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "The roughneck on the derrick had been given a fresh fan with a dance hall's name on it."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Aasgaard had taken off his jacket, and people who knew him were remarking on it."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Colonel Hadley had described the heat for so long that he had to be told about a first down."
+  }
+ ],
+ "attendance": 14500,
+ "weather": "Haze and heat, high of 86 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "MIN": [],
+  "HOU": []
+ },
+ "book": "Minneapolis-at-Houston-1952-09-28"
+}

@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "BUF",
+ "seed": 1952121401,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   0.6
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The shovel had come off the bench and was in use on the yard lines."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The bell ringer could be heard and not seen."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Aasgaard was sitting bareheaded in the snow and asking people whether it had started yet."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The elevator men had stopped counting plays and were counting each other."
+  }
+ ],
+ "attendance": 11755,
+ "weather": "Blowing snow, nine inches by night, high of 30 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "MIN": [],
+  "BUF": []
+ },
+ "book": "Minneapolis-at-Buffalo-1952-12-14"
+}

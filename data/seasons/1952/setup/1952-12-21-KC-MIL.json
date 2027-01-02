@@ -1,0 +1,67 @@
+{
+ "away": "KC",
+ "home": "MIL",
+ "seed": 1952122105,
+ "firstReceiver": "MIL",
+ "light": [
+  [
+   0,
+   0.9
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The last of the seven barrels of the year stood finished on the sideline with a bow around it."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "A man from the county had come to say that the new stadium was nearly ready, and had said it to several people."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Gordy Maas had promised the engineer that there would be no more polkas this year, and had been overheard by the band."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Ray Zastrow had collected the chisels, as he did before a holiday."
+  }
+ ],
+ "attendance": 7951,
+ "weather": "Fog off the lake, high of 35 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Gordy Maas",
+ "out": {
+  "KC": [],
+  "MIL": [
+   20
+  ]
+ },
+ "book": "Kansas-City-at-Milwaukee-1952-12-21"
+}

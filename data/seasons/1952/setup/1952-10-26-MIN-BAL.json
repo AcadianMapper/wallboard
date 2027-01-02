@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "BAL",
+ "seed": 1952102602,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The Minneapolis ends had been introduced to the oyster and two of them had declined."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Lulu Mears had told a tackle to sit down, and a good many people had sat down."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The Orioles' groundskeeper was watching third base with his hat in his hands."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Somebody had started a song about the Colts, and somebody else had asked him not to."
+  }
+ ],
+ "attendance": 15511,
+ "weather": "Sunny after frost, high of 58 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Vernon Applegarth",
+ "out": {
+  "MIN": [],
+  "BAL": []
+ },
+ "book": "Minneapolis-at-Baltimore-1952-10-26"
+}

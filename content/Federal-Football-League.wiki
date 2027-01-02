@@ -8,7 +8,7 @@
 |Founded=February 11, 1950, at the Hotel Lafayette, Buffalo, New York
 |Founder=[[August-Dressel|August Dressel]]
 |First champion=[[Louisville-Packets|Louisville Packets]] (1950)
-|Current champion=[[Buffalo-Scoopers|Buffalo Scoopers]] (1951)
+|Current champion=[[Houston-Derrickmen|Houston Derrickmen]] (1952)
 |First game=[[1950-FFL-opening-game|September 24, 1950]]
 |Teams=10 (1952)
 |Divisions=Eastern, Western
@@ -69,7 +69,11 @@ Buffalo won the East and Minneapolis the West, after a tie with Houston and the 
 == Ten clubs ==
 ''Main article: [[1952-FFL-off-season|1952 FFL off-season]]''
 
-The season was lengthened to 14 games for 1952, two more than the NFL played. The new clubs were stocked with 32 men from the older ones, and nine players came home from the service. The [[1952-FFL-schedule|1952 schedule]] runs from September 21 to December 21.
+The season was lengthened to 14 games for 1952, two more than the NFL played. The new clubs were stocked with 32 men from the older ones, and nine players came home from the service. The [[1952-FFL-schedule|1952 schedule]] ran from September 21 to December 21.
+
+''Main article: [[1952-FFL-season|1952 FFL season]]''
+
+Houston and Buffalo won the divisions with the same record, 9–4–1. Houston had won when they met, and so had the title game at home. It won the [[1952-FFL-Championship-Game|championship]] 34–7 on December 27. The season drew 799,444 people, but the games after Thanksgiving were played to small crowds in the cold, and seven of the ten clubs lost money. Providence was deeper in debt than ever. In January 1953 the NFL gave a franchise to Baltimore, where the FFL had been for one year. See [[FFL-and-NFL-in-1952|FFL and NFL in 1952]].
 
 == Champions ==
 {| class="wikitable"
@@ -78,6 +82,8 @@ The season was lengthened to 14 games for 1952, two more than the NFL played. Th
 | [[1950-FFL-season|1950]] || [[Louisville-Packets|Louisville Packets]] || [[1950-FFL-Championship-Game|34–28]] || [[Houston-Derrickmen|Houston Derrickmen]] || Houston
 |-
 | [[1951-FFL-season|1951]] || [[Buffalo-Scoopers|Buffalo Scoopers]] || [[1951-FFL-Championship-Game|35–14]] || [[Minneapolis-Sawyers|Minneapolis Sawyers]] || Buffalo
+|-
+| [[1952-FFL-season|1952]] || [[Houston-Derrickmen|Houston Derrickmen]] || [[1952-FFL-Championship-Game|34–7]] || [[Buffalo-Scoopers|Buffalo Scoopers]] || Houston
 |}
 
 == Rules ==
@@ -89,7 +95,7 @@ The first rule book was 61 pages and followed the professional rules of the day,
 The NFL later turned to computers. The FFL did not. Schedules are made in a room with no windows, by a small group trained by the group before it, and are shown to the public once a year when a sheet is pulled off the board.
 
 == See also ==
-* [[FFL-and-NFL-in-1950|FFL and NFL in 1950]] and [[FFL-and-NFL-in-1951|in 1951]]
+* [[FFL-and-NFL-in-1950|FFL and NFL in 1950]], [[FFL-and-NFL-in-1951|in 1951]] and [[FFL-and-NFL-in-1952|in 1952]]
 * [[1950-FFL-schedule|1950 FFL schedule]]
 * [[1951-FFL-draft|1951 FFL draft]] and [[1952-FFL-draft|1952 draft]]
 * [[List-of-FFL-teams|List of FFL teams]]

@@ -1,0 +1,65 @@
+{
+ "away": "BAL",
+ "home": "LOU",
+ "seed": 1952110901,
+ "firstReceiver": "BAL",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Alvin Broadus had been given his old hook in the wrong dressing room and a key to the city, in that order."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The minute's silence for Armistice Day had been kept by everyone but the calliope, which was letting off steam."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Lulu Mears had put the whole Baltimore bench under one tarpaulin."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Mrs. Pell was adding up the gate on the back of a hymn sheet."
+  }
+ ],
+ "attendance": 11451,
+ "weather": "Cold rain, high of 57 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "BAL": [],
+  "LOU": []
+ },
+ "book": "Baltimore-at-Louisville-1952-11-09"
+}

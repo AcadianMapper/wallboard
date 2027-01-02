@@ -1,0 +1,67 @@
+{
+ "away": "BUF",
+ "home": "HOU",
+ "seed": 1952110903,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.68
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The crate that the roughneck stands on had floated off and been tied to the derrick."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The water was over the chalk, and the linesman was pacing it off from memory."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Iggy Wozniak had taken the shovel away from the bench and was digging a ditch with it."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Colonel Hadley had asked on the air for anybody with a boat."
+  }
+ ],
+ "attendance": 10260,
+ "weather": "Nearly two inches of rain, high of 82 degrees and falling",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "BUF": [],
+  "HOU": [
+   69
+  ]
+ },
+ "book": "Buffalo-at-Houston-1952-11-09"
+}

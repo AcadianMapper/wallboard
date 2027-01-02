@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "MIN",
+ "seed": 1952111604,
+ "firstReceiver": "TOL",
+ "light": [
+  [
+   0,
+   0.93
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "It was so mild that nobody had bought a blanket, and the man who sold them was watching the game."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Chuck Raczko's old principal had come as far as Minneapolis to see him and was marking papers."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The halves of the log had been set out to keep the phone off the wet grass."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The mattresses on the wall had soaked through and each weighed as much as a guard."
+  }
+ ],
+ "attendance": 8015,
+ "weather": "Mild, with showers and fog, high of 55 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "TOL": [],
+  "MIN": []
+ },
+ "book": "Toledo-at-Minneapolis-1952-11-16"
+}

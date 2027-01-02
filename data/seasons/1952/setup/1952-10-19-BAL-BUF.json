@@ -1,0 +1,65 @@
+{
+ "away": "BAL",
+ "home": "BUF",
+ "seed": 1952101901,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.85
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Clarence Boothe's family had taken a whole row and were having trouble deciding when to clap."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Snow was melting on the drum, and the drummer had turned it over."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Woody Garvin had been on a ship colder than this and was telling the linesman about it."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "The pretzel man had sold his gloves."
+  }
+ ],
+ "attendance": 18899,
+ "weather": "Cold, with wet snow in the air, high of 48 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "BAL": [],
+  "BUF": []
+ },
+ "book": "Baltimore-at-Buffalo-1952-10-19"
+}

@@ -1,0 +1,65 @@
+{
+ "away": "KC",
+ "home": "TOL",
+ "seed": 1952092102,
+ "firstReceiver": "TOL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Clement Riggs had reglazed the press box himself and put a warning on it for pigeons."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "Merle Stoddard had blown his bugle in the tunnel, where it was very much louder."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Ed Wannamaker had been sent up to the roof with a telephone and nobody could find the other end of it."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "A cattle buyer from Kansas City was asking the price of a window."
+  }
+ ],
+ "attendance": 10124,
+ "weather": "Dry and cool, high of 65 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "KC": [],
+  "TOL": []
+ },
+ "book": "Kansas-City-at-Toledo-1952-09-21"
+}

@@ -1,0 +1,91 @@
+{
+ "away": "BUF",
+ "home": "HOU",
+ "seed": 1952122701,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.92
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "August Dressel had carried the plywood with the two tags on it from Buffalo by train and set it on a chair beside his own."
+  },
+  {
+   "q": 1,
+   "before": 5,
+   "x": "The fog had closed over the top of the derrick, and the roughneck's boots were all that could be seen of him."
+  },
+  {
+   "q": 2,
+   "before": 10,
+   "x": "Dub Satterlee had not sat down since Thursday."
+  },
+  {
+   "q": 2,
+   "before": 4,
+   "x": "Iggy Wozniak had leaned the shovel on the bench with nine sets of names on the blade and room for one more."
+  },
+  {
+   "q": 3,
+   "before": 11,
+   "x": "Coach Creel was writing a letter and would not say to whom."
+  },
+  {
+   "q": 3,
+   "before": 5,
+   "x": "Nell Garrity had the HOUSTON tag in one pocket and the BUFFALO tag in the other."
+  },
+  {
+   "q": 4,
+   "before": 10,
+   "x": "The steer named for Kinchloe had been let in at the north gate and was standing very still."
+  },
+  {
+   "q": 4,
+   "before": 3,
+   "x": "The fiddle band and the men who had come with the bell were playing at the same time and neither would stop."
+  }
+ ],
+ "attendance": 12288,
+ "weather": "Fog and drizzle, high of 50 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "BUF": [],
+  "HOU": [
+   69,
+   36
+  ]
+ },
+ "post": "Title game",
+ "book": "Buffalo-at-Houston-1952-12-27",
+ "article": "1952-FFL-Championship-Game",
+ "nickname": "Boots Game"
+}

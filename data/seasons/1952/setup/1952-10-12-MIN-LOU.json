@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "LOU",
+ "seed": 1952101202,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The opposing coach had asked for the calliope to be stopped, and been shown how it did not."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Uncle Dell Purdy had found the spare whistle he had been missing since 1951."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Hoke Messer was out with his yardstick during a timeout and had been waved off."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Swede Nyberg had asked Winn Talbott how deep the river was and got an answer that lasted two plays."
+  }
+ ],
+ "attendance": 15621,
+ "weather": "Hazy sun, high of 72 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "MIN": [],
+  "LOU": []
+ },
+ "book": "Minneapolis-at-Louisville-1952-10-12"
+}

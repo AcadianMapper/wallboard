@@ -1,0 +1,68 @@
+{
+ "away": "KC",
+ "home": "HOU",
+ "seed": 1952101903,
+ "firstReceiver": "KC",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "This year's steer had also been named for Travis Kinchloe, in spite of everything."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Pinky Roark had lent the visitors his second-best water crate."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "A paper plane made from a program had landed on the 40 and been kicked off by the umpire."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Satterlee was walking up and down behind the bench telling people about December 21."
+  }
+ ],
+ "attendance": 14500,
+ "weather": "Clear, high of 79 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "KC": [],
+  "HOU": [
+   69,
+   21
+  ]
+ },
+ "book": "Kansas-City-at-Houston-1952-10-19"
+}

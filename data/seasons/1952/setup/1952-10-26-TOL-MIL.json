@@ -1,0 +1,69 @@
+{
+ "away": "TOL",
+ "home": "MIL",
+ "seed": 1952102605,
+ "firstReceiver": "TOL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Clement Riggs had got his trip in before November and was telling people it was foresight."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "One man had come from Toledo by boat, and been introduced."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "Gordy Maas's accordion player was sitting on the bench by mistake."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "A window had been broken in Clybourn Street and Riggs had already measured it."
+  }
+ ],
+ "attendance": 9969,
+ "weather": "Warm for late October, high of 76 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Gordy Maas",
+ "out": {
+  "TOL": [
+   36
+  ],
+  "MIL": [
+   20
+  ]
+ },
+ "book": "Toledo-at-Milwaukee-1952-10-26"
+}

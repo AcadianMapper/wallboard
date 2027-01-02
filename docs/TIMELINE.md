@@ -47,8 +47,14 @@ Check new material against this list. **Real** means it happened and has a sourc
 | Summer 1952 | Ours | Nine of the 20 men called up in 1951 come home, three of them to Minneapolis |
 | Oct 5, Oct 12 and Nov 2, 1952 | Real | Green Bay plays at Marquette Stadium, Milwaukee, so the Coopers cannot ([Oct 5](https://www.pro-football-reference.com/boxscores/195210050gnb.htm), [Oct 12](https://www.pro-football-reference.com/boxscores/195210120gnb.htm), [Nov 2](https://www.pro-football-reference.com/boxscores/195211020gnb.htm)) |
 | Sep 1952 | Real | Baltimore's International League club finishes sixth and misses the playoffs, so Memorial Stadium is free ([source](https://www.baseball-reference.com/bullpen/1952_International_League_season)) |
-| Dec 21 and 28, 1952 | Real | The NFL's Lions-Rams playoff falls on our last Sunday ([source](https://www.pro-football-reference.com/boxscores/195212210det.htm)), and its title game on the next one ([source](https://en.wikipedia.org/wiki/1952_NFL_Championship_Game)). Our title game has to be placed around them |
-| 1953 | Real, trouble ahead | The NFL puts a new Colts team in Baltimore, against our club. Milwaukee County Stadium opens and the Packers move there |
+| Sep 21 to Dec 21, 1952 | Ours, locked | All 70 games played on the 1952 board. Buffalo wins the East and Houston the West, both 9–4–1. Both clinch on Dec 14 and both lose on Dec 21 |
+| Nov 9, 1952 | Ours, locked | Houston 28, Buffalo 17 in nearly two inches of rain. It decides where the title game is played |
+| Nov 14, 1952 | Real | The Dallas Texans are given back to the NFL with five games left ([source](https://en.wikipedia.org/wiki/Dallas_Texans_(NFL))) |
+| Dec 27, 1952 | Ours, locked | Title game at Houston, on a Saturday to stay clear of the NFL's. Houston 34, Buffalo 7 (the Boots Game). Mabry is voted best player |
+| Jan 1953 | Ours | Winter meeting. Buffalo, Houston and St. Louis made money, seven lost it. Providence lost $49,700. The 20 games after Thanksgiving drew 9,733 each, against 12,096 before |
+| Jan 23, 1953 | Real | The NFL gives a Baltimore franchise to Carroll Rosenbloom's group, with the Dallas players ([source](https://www.profootballhof.com/football-history/football-history/1940-1959/1953)). Our Oystermen are already there |
+| Dec 21 and 28, 1952 | Real | The NFL's Lions-Rams playoff falls on our last Sunday ([source](https://www.pro-football-reference.com/boxscores/195212210det.htm)), and its title game on the next one ([source](https://en.wikipedia.org/wiki/1952_NFL_Championship_Game)). |
+| 1953 | Real, trouble ahead | The new Colts play in Baltimore, against our club. Milwaukee County Stadium opens and the Packers move there |
 | 1950s | Plan | The league nearly dies. Clubs fold and move |
 | 1960s | Plan | It fights the AFL for the same cities |
 | Dec 1993 | Real, then Plan | CBS loses the NFL to Fox ([source](https://en.wikipedia.org/wiki/NFL_on_Fox)) and bets on the FFL |

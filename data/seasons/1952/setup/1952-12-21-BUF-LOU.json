@@ -1,0 +1,67 @@
+{
+ "away": "BUF",
+ "home": "LOU",
+ "seed": 1952122101,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.9
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Dressel had wanted to be home for this one, and Mrs. Pell had sent a cushion to his seat."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The calliope had been given a set of carols and was making heavy work of them."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Santa Claus had been asked for his ticket at the gate and had one."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Hoke Messer had wrapped his yardstick in holly."
+  }
+ ],
+ "attendance": 12372,
+ "weather": "Fog and drizzle, high of 39 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "BUF": [],
+  "LOU": [
+   86
+  ]
+ },
+ "book": "Buffalo-at-Louisville-1952-12-21"
+}

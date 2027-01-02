@@ -1,0 +1,65 @@
+{
+ "away": "STL",
+ "home": "BAL",
+ "seed": 1952092103,
+ "firstReceiver": "BAL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Ambrose Tilghman had stood at the gate since eleven o'clock and shaken hands with everybody who came through it."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Vernon Applegarth had given high tide at Fort McHenry and then the down and distance."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "Snap Purnell was mending a chin strap with crab twine and his teeth."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "A man in the lower deck had brought his 1950 season ticket and was telling the usher what he had sat through with it."
+  }
+ ],
+ "attendance": 15887,
+ "weather": "Fair and mild, high of 75 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Vernon Applegarth",
+ "out": {
+  "STL": [],
+  "BAL": []
+ },
+ "book": "St-Louis-at-Baltimore-1952-09-21"
+}

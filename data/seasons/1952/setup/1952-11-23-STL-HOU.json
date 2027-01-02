@@ -1,0 +1,71 @@
+{
+ "away": "STL",
+ "home": "HOU",
+ "seed": 1952112304,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.9
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The steer named for Kinchloe had taken a second, and a ribbon was pinned to the bench."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Gil Tremaine had been lent a raincoat with somebody's lunch in it."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "The fiddle band had gone under the stand, where it sounded better."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Hubie Franks had stopped the wrong watch and was hoping it would not come up."
+  }
+ ],
+ "attendance": 13589,
+ "weather": "Light rain, high of 65 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "STL": [
+   30,
+   87
+  ],
+  "HOU": [
+   69,
+   36
+  ]
+ },
+ "book": "St-Louis-at-Houston-1952-11-23"
+}

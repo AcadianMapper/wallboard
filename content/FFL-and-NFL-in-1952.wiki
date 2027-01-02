@@ -1,0 +1,49 @@
+{{title|FFL and NFL in 1952}}
+In 1952 the [[Federal-Football-League|Federal Football League]] grew to ten teams and played a longer season than the National Football League. The NFL had 12 teams when the season began and lost one of them to debt before it ended. This article compares the two leagues in that year. For the year before, see [[FFL-and-NFL-in-1951|FFL and NFL in 1951]].
+
+== Comparison ==
+{| class="wikitable"
+! !! FFL !! NFL
+|-
+| '''Teams''' || 10 || 12<ref name="nfl52">[https://en.wikipedia.org/wiki/1952_NFL_season "1952 NFL season"]. ''Wikipedia''.</ref>
+|-
+| '''Season''' || Third || 33rd
+|-
+| '''Regular season''' || September 21 to December 21 || September 28 to December 14<ref name="nfl52" />
+|-
+| '''Games per team''' || 14 || 12
+|-
+| '''Roster limit''' || 32 || 33<ref>[https://profootballarchives.com/nflrosterlimits.html "NFL Roster Limits"]. ''Pro Football Archives''.</ref>
+|-
+| '''Television''' || None || Title game on DuMont<ref name="nflt">[https://en.wikipedia.org/wiki/1952_NFL_Championship_Game "1952 NFL Championship Game"]. ''Wikipedia''.</ref>
+|-
+| '''Champion''' || [[Houston-Derrickmen|Houston Derrickmen]] || Detroit Lions
+|-
+| '''Title game''' || [[1952-FFL-Championship-Game|Houston 34, Buffalo 7]] || Detroit 17, Cleveland 7<ref name="nflt" />
+|-
+| '''Title game crowd''' || 12,288 || 50,934<ref name="nflt" />
+|-
+| '''Winner's share''' || $254 || $2,274<ref name="nflt" />
+|-
+| '''Points per team per game''' || 20.8 || 22.3<ref name="pfr">[https://www.pro-football-reference.com/years/NFL/index.htm "NFL Season by Season Team Offense"]. ''Pro Football Reference''.</ref>
+|}
+
+== Style of play ==
+The two games were nearly the same one. FFL teams ran 38.3 times and threw 27.4 passes a game, and NFL teams ran 35.2 times and threw 27.9. The FFL completed 47.0 percent and the NFL about 46. FFL teams threw 2.2 interceptions a game and NFL teams 2.1. For the first time the older league scored more.<ref name="pfr" />
+
+== Texas ==
+Each league had a team in Texas in 1952. The NFL's was the Dallas Texans, who had been the New York Yanks until January. They drew 54,065 to four games at the Cotton Bowl. On November 14 their owners gave the team back to the league with five games to play. It was run from Hershey, Pennsylvania, for the rest of the season and finished 1–11.<ref name="dal">[https://en.wikipedia.org/wiki/Dallas_Texans_(NFL) "Dallas Texans (NFL)"]. ''Wikipedia''.</ref><ref name="nfl52" />
+
+Houston drew 92,336 to seven games and won a championship. It was remarked on in Houston. Dub Satterlee sent Dallas a wreath and then, on reflection, an offer of season tickets.
+
+== Baltimore ==
+The Dallas players had to go somewhere. On January 23, 1953, the NFL awarded a franchise to a Baltimore group headed by Carroll Rosenbloom, which took over what was left of the Texans and named its team the Colts.<ref name="hof53">[https://www.profootballhof.com/football-history/football-history/1940-1959/1953 "1953"]. ''Pro Football Hall of Fame''.</ref>
+
+The [[Baltimore-Oystermen|Oystermen]] had been there for one season and had drawn 13,931 a game, the second-best average in the FFL. It was the first time the NFL had put a team into a city where the FFL already had one. Ambrose Tilghman had been a Colts season-ticket holder himself and knew how the other customers felt.
+
+== Crowds ==
+The FFL's 70 games drew 799,444, or 11,421 each. The four Dallas games, which were the smallest home crowds in the NFL,<ref name="dal" /> averaged 13,516. Only Buffalo, Baltimore and St. Louis did better than that in the FFL.
+
+== References ==
+{{reflist}}
+[[Category:Federal Football League]] [[Category:1952 in American football]]

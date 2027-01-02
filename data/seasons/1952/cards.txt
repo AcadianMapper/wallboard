@@ -1,0 +1,362 @@
+# Hand-written cards for the 1952 season: weather from the weather bureau's daily records, then a few things seen that afternoon.
+# game | kickoff | conditions (1 is a good day) | weather      then: quarter.minutes-left text
+1952-09-21-PRO-BUF | 2:00 p.m. EST | .9 | A shower in the morning, then cloud, high of 62 degrees
+1.11 August Dressel had screwed the champions' tag to the grain office wall and brought a photograph of it to show people.
+2.8 Iggy Wozniak's shovel for the year was leaning on the bench with no names on it.
+3.9 Concetta Iannotti had packed 40 sandwiches and was counting the men who came back for a second.
+4.6 The elevator men had started a count and lost it, and were blaming each other.
+1952-09-21-KC-TOL | 2:00 p.m. EST | 1 | Dry and cool, high of 65 degrees
+1.12 Clement Riggs had reglazed the press box himself and put a warning on it for pigeons.
+2.7 Merle Stoddard had blown his bugle in the tunnel, where it was very much louder.
+3.9 Ed Wannamaker had been sent up to the roof with a telephone and nobody could find the other end of it.
+4.8 A cattle buyer from Kansas City was asking the price of a window.
+1952-09-21-STL-BAL | 2:00 p.m. EST | 1 | Fair and mild, high of 75 degrees
+1.12 Ambrose Tilghman had stood at the gate since eleven o'clock and shaken hands with everybody who came through it.
+2.8 Vernon Applegarth had given high tide at Fort McHenry and then the down and distance.
+3.10 Snap Purnell was mending a chin strap with crab twine and his teeth.
+4.7 A man in the lower deck had brought his 1950 season ticket and was telling the usher what he had sat through with it.
+1952-09-21-LOU-HOU | 2:00 p.m. CST | .84 | Thunder and showers, high of 89 degrees
+1.11 The roughneck had been told to come down off the derrick while there was lightning, and had done so slowly.
+2.9 Cordelia Pell had been offered an umbrella by Dub Satterlee and had looked it over before she took it.
+3.7 Dr. Bedichek had driven in from Katy with a calf still in the truck.
+4.8 The calliope had been left in Louisville, and a boy with a mouth organ was filling in for it.
+1952-09-21-MIN-MIL | 1:30 p.m. CST | 1 | Clear and cool, high of 66 degrees
+1.12 A cooper named Wenzel had begun a barrel at the kickoff and meant to have it hooped by the finish.
+2.8 Gordy Maas had been played on the air by his own band and could not get them to stop.
+3.9 Thorvald Aasgaard was sitting with Emil Fassbender and looking at the grain of the bench.
+4.7 Alvin Stroebel had brought up a cold football from the barrel and the officials were passing it around.
+1952-09-28-KC-PRO | 2:00 p.m. EST | 1 | Clear, high of 70 degrees
+1.12 Sal Iannotti and Boyd Tunnell had been seated at opposite ends of the same row.
+2.8 Dr. Rossi had looked at a lineman's knee and then, out of interest, at his teeth.
+3.9 The clam cake scale had been borrowed to weigh Gunther Krebs, and had gone back bent.
+4.6 Burt Sayles had been handed a wire about cattle prices and had read it out as news.
+1952-09-28-BUF-TOL | 2:00 p.m. EST | 1 | Sunny, high of 82 degrees
+1.11 Haggerty had loosened his bow tie, which on a Sunday was unheard of.
+2.8 Two boys were selling squares of brown glass to look at the sun through.
+3.9 Pop Ziegler's vinegar was being put on sunburn.
+4.7 Hap Delahunt had gone up on the roof with his stool and found it too hot to sit on.
+1952-09-28-LOU-BAL | 2:00 p.m. EST | 1 | Bright, high of 80 degrees
+1.12 Alvin Broadus had gone across before the kickoff to shake hands with Mrs. Pell, who asked whether he was eating.
+2.7 Lulu Mears and Lavinia Oates had met at midfield and compared bags.
+3.10 Tilghman was having oysters passed along the front row on the half shell.
+4.8 A small boy had caught an extra point, and two ushers were negotiating with him.
+1952-09-28-MIN-HOU | 2:00 p.m. CST | .97 | Haze and heat, high of 86 degrees
+1.11 The Sawyers' trainer had brought ice from Minneapolis out of principle.
+2.9 The roughneck on the derrick had been given a fresh fan with a dance hall's name on it.
+3.8 Aasgaard had taken off his jacket, and people who knew him were remarking on it.
+4.7 Colonel Hadley had described the heat for so long that he had to be told about a first down.
+1952-09-28-STL-MIL | 1:30 p.m. CST | 1 | Hot for the time of year, high of 88 degrees
+1.12 Otto Vollmer had come to see about some barrels and had been given a seat behind a post.
+2.8 Doc Wieczorek had the fire department's hose out and was asking who wanted it.
+3.9 Kassabaum had timed the cooper at his barrel and told him where he was losing seconds.
+4.6 Brewery workers at the south end had taken off their shirts and were being asked to put them on again.
+1952-10-05-HOU-LOU | 2:00 p.m. CST | .78 | Thunder and steady rain, high of 56 degrees
+1.12 The ladder from 1950 had been stood in the corner of the end zone again and somebody had tied a ribbon on it.
+2.8 The calliope had taken in water and was playing everything a third lower.
+3.9 Winn Talbott said the river was up two feet and so was the baseline.
+4.7 Coach Creel's forty letters had got wet in his coat and he was drying them on a radiator.
+1952-10-05-BAL-PRO | 2:00 p.m. EST | 1 | Fair, high of 72 degrees
+1.11 Chick Delaney had walked into the home dressing room from habit and been offered a chair.
+2.9 Iannotti had wanted this one by October 12 and was looking over the house with satisfaction.
+3.8 Tilghman had weighed his oysters against the clam cakes and bought a pound of each.
+4.6 Nate Perlman was selling the last of the rush seats from a cigar box.
+1952-10-05-MIL-KC | 2:00 p.m. CST | .97 | Showers about, high of 55 degrees
+1.12 Otto Dreiling had been met at the train by two of the men who used to tackle him in practice, and they had carried his bag.
+2.8 The horse that brought the ball in had been brushed for the occasion.
+3.10 Clarence Hruska had sent a tray of rolls from the bakery, marked for both benches.
+4.7 Len Farraday had quoted white oak at the request of the visiting owner.
+1952-10-05-BUF-MIN | 1:30 p.m. CST | .84 | Gray with a few flakes of snow, high of 37 degrees
+1.12 The captains had been given a log so knotted that it took them nearly three minutes.
+2.8 Somebody had hung the flour letter from the grandstand on a clothesline.
+3.9 The Buffalo substitutes were eyeing the three stools, which had been brought out and roped off.
+4.7 A coffee urn on the third-base side had run dry, and there was some feeling about it.
+1952-10-05-TOL-STL | 2:00 p.m. CST | .97 | A little rain early, high of 55 degrees
+1.11 The river pilot had a new whistle and was still learning how long three blasts took.
+2.8 Hubie Franks had all three stopwatches and a worried look.
+3.9 The Glaziers had been given the Browns' clubhouse and had found a bat in every locker.
+4.6 Alma Vollmer was lining up wet shoes by size along the dugout step.
+1952-10-12-TOL-BUF | 2:00 p.m. EST | .98 | Hazy, high of 63 degrees
+1.12 Riggs and Dressel had settled last year's bet and made another before the coin was tossed.
+2.7 The bell ringer's brother had been allowed one ring, for practice.
+3.9 Duchess the brewery horse was giving rides at a nickel and had stopped for a rest.
+4.8 A band of schoolteachers from Toledo was heckling in complete sentences.
+1952-10-12-MIN-LOU | 2:00 p.m. CST | 1 | Hazy sun, high of 72 degrees
+1.11 The opposing coach had asked for the calliope to be stopped, and been shown how it did not.
+2.9 Uncle Dell Purdy had found the spare whistle he had been missing since 1951.
+3.8 Hoke Messer was out with his yardstick during a timeout and had been waved off.
+4.7 Swede Nyberg had asked Winn Talbott how deep the river was and got an answer that lasted two plays.
+1952-10-12-MIL-BAL | 2:00 p.m. EST | 1 | Hazy, high of 64 degrees
+1.12 The two new clubs' owners had exchanged a barrel of oysters for a barrel.
+2.8 Heinie Schlosser had bent an iron stake for some children and been asked by the groundskeeper to bend it back.
+3.9 Casper Dietrich had begun to call the balls and strikes of a pass and caught himself.
+4.6 A cannery whistle had gone off across town and half the upper rows had looked at their watches.
+1952-10-12-PRO-KC | 2:00 p.m. CST | 1 | Warm and dry, high of 80 degrees
+1.12 Boyd Tunnell had offered to let Providence post half a bet.
+2.8 Mossy Flynn had driven the bus from the station himself and was asleep behind the bench.
+3.10 Shorty Dell was leading the horse past the band, in stages.
+4.7 Everett Coyle had his Steam Roller sweater on in the sun and would not discuss it.
+1952-10-12-HOU-STL | 2:00 p.m. CST | 1 | Sunny, high of 87 degrees
+1.11 The Derrickmen had been given the clubhouse with the working fan.
+2.8 Otto Vollmer had named a price for beer and been cheered for it.
+3.9 Gil Tremaine was four seconds behind his own schedule and had said so on the air.
+4.7 A ballplayer's glove had been found under the warning track and was being passed from hand to hand.
+1952-10-19-BAL-BUF | 2:00 p.m. EST | .85 | Cold, with wet snow in the air, high of 48 degrees
+1.12 Clarence Boothe's family had taken a whole row and were having trouble deciding when to clap.
+2.9 Snow was melting on the drum, and the drummer had turned it over.
+3.8 Woody Garvin had been on a ship colder than this and was telling the linesman about it.
+4.6 The pretzel man had sold his gloves.
+1952-10-19-LOU-TOL | 2:00 p.m. EST | .95 | Raw, a flake or two of snow, high of 55 degrees
+1.11 Sully Nagle had the helmets so clean that the Louisville end said he could see himself coming.
+2.8 The drains under the Glass Bowl were making a noise like a man clearing his throat.
+3.9 Mrs. Pell had bought a pane of glass at the gate and was sitting with it on her knees.
+4.7 Fritz Amstutz had nearly said the word and called it a mishap.
+1952-10-19-KC-HOU | 2:00 p.m. CST | 1 | Clear, high of 79 degrees
+1.12 This year's steer had also been named for Travis Kinchloe, in spite of everything.
+2.8 Pinky Roark had lent the visitors his second-best water crate.
+3.9 A paper plane made from a program had landed on the 40 and been kicked off by the umpire.
+4.8 Satterlee was walking up and down behind the bench telling people about December 21.
+1952-10-19-STL-MIN | 1:30 p.m. CST | .98 | Crisp, high of 50 degrees
+1.12 Russ Halloran had asked for the thick half of the log this time.
+2.7 A ball had gone over the right-field wall into Nicollet Avenue and come back on a streetcar.
+3.9 Bruno Weckler had been timed getting out of his coat.
+4.8 Three boys were watching from the roof of the bowling alley across Lake Street and had brought lunch.
+1952-10-19-PRO-MIL | 1:30 p.m. CST | .98 | A sprinkle, then sun, high of 53 degrees
+1.11 Saul Hyman had been greeted by every one of his old teammates and asked for a loan of $4,000.
+2.8 Iannotti had been to look at the safe where the Coopers kept their receipts.
+3.9 The cooper's barrel was leaking, and there was a good deal of advice from people in the trade.
+4.6 Marquette students had climbed into the seats the Packers' crowd had the week before.
+1952-10-26-HOU-PRO | 2:00 p.m. EST | .98 | Clear after a hard frost, high of 51 degrees
+1.12 The Derrickmen had been sold chowder at the station and were quiet about it.
+2.9 Gino Baldassari had come by with rolls and been asked to sign one.
+3.8 A tugboat was sounding off in the bay and Burt Sayles had counted it as applause.
+4.7 The sod had been cut up by the college game and a man was going along it with a roller between plays.
+1952-10-26-MIN-BAL | 2:00 p.m. EST | 1 | Sunny after frost, high of 58 degrees
+1.11 The Minneapolis ends had been introduced to the oyster and two of them had declined.
+2.8 Lulu Mears had told a tackle to sit down, and a good many people had sat down.
+3.9 The Orioles' groundskeeper was watching third base with his hat in his hands.
+4.7 Somebody had started a song about the Colts, and somebody else had asked him not to.
+1952-10-26-BUF-KC | 2:00 p.m. CST | 1 | Hot and dry, high of 85 degrees
+1.12 Haggerty had taken one look at the thermometer and ordered a second water bucket.
+2.8 Sgt. Pickard had treated nine men with ice and had none left for the lemonade.
+3.9 The horse had been let out on the track between quarters and did not want to come in.
+4.6 Tunnell had lost a hat to Dressel and bought it back.
+1952-10-26-LOU-STL | 2:00 p.m. CST | 1 | Warm, high of 84 degrees
+1.11 The Louisville party had come down by river boat and were an hour behind the team.
+2.8 Doc Hennessy had prescribed the same thing he used to give the elephants, in a smaller glass.
+3.9 The pilot on the dugout roof had taken off his coat but not his cap.
+4.8 Somebody had chalked the 1951 score on the wall in Mrs. Pell's view, and somebody else was washing it off.
+1952-10-26-TOL-MIL | 1:30 p.m. CST | 1 | Warm for late October, high of 76 degrees
+1.12 Clement Riggs had got his trip in before November and was telling people it was foresight.
+2.8 One man had come from Toledo by boat, and been introduced.
+3.10 Gordy Maas's accordion player was sitting on the bench by mistake.
+4.7 A window had been broken in Clybourn Street and Riggs had already measured it.
+1952-11-02-STL-BUF | 1:30 p.m. EST | .84 | Thunder and rain off the lake, high of 69 degrees
+1.11 Kassabaum was holding his watches under his hat.
+2.8 The tug bell had rung by itself in a gust and had to be explained.
+3.9 Nell Garrity was keeping the league's book in the press box, with a saucer under the leak.
+4.6 The east stand had emptied for the thunder and was filling up again with the same people.
+1952-11-02-KC-LOU | 2:00 p.m. CST | 1 | Hazy and mild, high of 75 degrees
+1.12 Coach Stoddard had challenged the calliope with his bugle and had come second.
+2.7 Dabney Rusk had said something, and the men at the near end of the bench were asking each other what it was.
+3.9 A tobacco auctioneer had been handed the loudspeaker and was going through the lineups at his usual rate.
+4.8 Two campaign buttons had got into an argument behind the south goal.
+1952-11-02-BAL-TOL | 1:30 p.m. EST | .84 | Rain with thunder, high of 72 degrees
+1.12 Every umbrella in the east stand seemed to belong to the same insurance company.
+2.9 The officials had asked for a towel, and Sully Nagle had given them one that smelled of window cleaner.
+3.8 Garvin said that at sea they would have called this a dry day.
+4.7 The Wannamaker brothers were sharing a raincoat, one arm each.
+1952-11-02-MIL-HOU | 2:00 p.m. CST | 1 | Fog, then sun, high of 81 degrees
+1.11 The roughneck had been up the derrick since before the fog lifted and was asking what he had missed.
+2.8 Fassbender had been shown an oil drum and had been polite about it.
+3.9 Dr. Bedichek had pulled a tooth at the half, for a horse that was passing.
+4.7 The Coopers had been advised about the chili, too late.
+1952-11-02-PRO-MIN | 1:30 p.m. CST | .97 | Bright and cold, high of 51 degrees
+1.12 The Anchors had counted the seats, as people who rent do.
+2.8 Aasgaard was giving Iannotti his opinion of the boards in the bleachers.
+3.9 A sled had been brought by an optimist and was in use on the left-field bank without snow.
+4.6 The bus company had sent word that Mossy Flynn was parked in front of a hydrant.
+1952-11-09-BAL-LOU | 2:00 p.m. CST | .84 | Cold rain, high of 57 degrees
+1.12 Alvin Broadus had been given his old hook in the wrong dressing room and a key to the city, in that order.
+2.8 The minute's silence for Armistice Day had been kept by everyone but the calliope, which was letting off steam.
+3.9 Lulu Mears had put the whole Baltimore bench under one tarpaulin.
+4.7 Mrs. Pell was adding up the gate on the back of a hymn sheet.
+1952-11-09-PRO-TOL | 1:30 p.m. EST | .96 | Fog, then a dark afternoon, high of 54 degrees
+1.11 The fog had been so thick at noon that the two teams had warmed up without meeting.
+2.9 Riggs had a lamp put in every window of the press box and was pleased with the effect.
+3.8 Everett Lathrop had been asked by the Toledo captain when the next letter was going out.
+4.6 A bus from Providence had turned up at the half with its heater gone.
+1952-11-09-BUF-HOU | 2:00 p.m. CST | .68 | Nearly two inches of rain, high of 82 degrees and falling
+1.12 The crate that the roughneck stands on had floated off and been tied to the derrick.
+2.8 The water was over the chalk, and the linesman was pacing it off from memory.
+3.9 Iggy Wozniak had taken the shovel away from the bench and was digging a ditch with it.
+4.7 Colonel Hadley had asked on the air for anybody with a boat.
+1952-11-09-MIN-KC | 2:00 p.m. CST | .98 | Clear and cold, high of 45 degrees
+1.11 The horse had come out in a blanket with the club's name on it.
+2.8 Aasgaard had been shown around the stockyards that morning and was sitting a little apart.
+3.9 Two minutes had gone by without a word from the loudspeaker, and it was found that the man had gone for coffee.
+4.8 Gus Trautwein had passed a sausage for inspection and failed it.
+1952-11-09-MIL-STL | 2:00 p.m. CST | .92 | Drizzle and smoke, high of 48 degrees
+1.12 Vollmer had asked for Milwaukee in October and got it in November, and had sent Nell Garrity a case all the same.
+2.8 The factory smoke had come down so low that the pilot was signaling to somebody on the next roof.
+3.10 Ray Zastrow was drawing a play on a piece of planed wood.
+4.7 Gordy Maas's band had been let in free on condition that it did not play.
+1952-11-16-LOU-PRO | 1:30 p.m. EST | .88 | Rain, high of 58 degrees
+1.12 A fisherman had sold 40 oilskin hats at the gate and gone home.
+2.8 Lavinia Oates had found Dr. Rossi's bag full of toffee and was asking about it.
+3.9 The clam cakes had been moved indoors, and so had most of the west stand.
+4.6 Sal Iannotti was counting wet banknotes onto a towel.
+1952-11-16-BUF-BAL | 1:30 p.m. EST | .99 | Haze, high of 64 degrees
+1.11 The score from Buffalo in October had been painted on a rowboat and parked beside the Buffalo bench.
+2.8 Dressel had come on the train that he had underlined in the timetable, and it had been late.
+3.9 Tilghman's daughter was giving the men at the rail her opinion of the brick red.
+4.7 A section from Sparrows Point had come straight off the night shift and two of them were asleep.
+1952-11-16-STL-KC | 2:00 p.m. CST | 1 | Warm and windy for November, high of 77 degrees
+1.12 The two Trautweins, who were not related, had been photographed together.
+2.9 Kassabaum had called for quiet and been given the hog market.
+3.8 The wind had taken the lid off the ice chest, and Sgt. Pickard had gone after it.
+4.7 The stockyards men had brought a goat and were not asked to account for it.
+1952-11-16-TOL-MIN | 1:30 p.m. CST | .93 | Mild, with showers and fog, high of 55 degrees
+1.11 It was so mild that nobody had bought a blanket, and the man who sold them was watching the game.
+2.8 Chuck Raczko's old principal had come as far as Minneapolis to see him and was marking papers.
+3.9 The halves of the log had been set out to keep the phone off the wet grass.
+4.7 The mattresses on the wall had soaked through and each weighed as much as a guard.
+1952-11-16-HOU-MIL | 1:30 p.m. CST | .78 | Thunder and heavy rain, high of 53 degrees
+1.12 The cooper had gone on with his barrel, which for once was holding water.
+2.8 Creel had written a letter to the league about the drains at Marquette Stadium and was looking for a dry stamp.
+3.9 Steam was coming off the beer wagon, and nobody near it was watching the field.
+4.6 Satterlee had been told that this was not what Milwaukee was like, and that it was usually colder.
+1952-11-23-MIL-BUF | 1:30 p.m. EST | .9 | Fog and drizzle, high of 45 degrees
+1.11 Fassbender had brought Dressel a keg with the grain office's name burned into the head.
+2.8 Hank Ostrow's mother had come over from Rochester with a cushion and was defending it.
+3.9 Hap Delahunt could not see the far goal posts from the roof and had sent a boy down to look.
+4.7 Steve Kosciuk had been shouted at in the wrong ear and was waiting for it to be repeated.
+1952-11-23-TOL-LOU | 2:00 p.m. CST | 1 | Hazy and cool, high of 55 degrees
+1.12 A Louisville druggist had brought a cracked window frame to show Riggs, who took down the address.
+2.8 The calliope player had learned a new tune and most of the stand had asked for the old one.
+3.9 Mrs. Pell's ledger had been lent to the scorer for a minute, and she was watching him with it.
+4.8 Uncle Dell Purdy was polishing a whistle that nobody had asked him to polish.
+1952-11-23-PRO-BAL | 1:30 p.m. EST | .97 | Fog, clearing, high of 51 degrees
+1.11 Chick Delaney's aunt had come down from Worcester wearing one scarf of each color.
+2.8 Concetta Iannotti and Lulu Mears had traded a salami for a jar of ointment.
+3.9 An oyster shucker was giving a demonstration behind section 12 and had drawn off a good part of it.
+4.7 Ed Stankiewicz's whole rolling crew were standing, and would not sit although the anthem was long over.
+1952-11-23-STL-HOU | 2:00 p.m. CST | .9 | Light rain, high of 65 degrees
+1.12 The steer named for Kinchloe had taken a second, and a ribbon was pinned to the bench.
+2.9 Gil Tremaine had been lent a raincoat with somebody's lunch in it.
+3.8 The fiddle band had gone under the stand, where it sounded better.
+4.7 Hubie Franks had stopped the wrong watch and was hoping it would not come up.
+1952-11-23-KC-MIN | 1:30 p.m. CST | .88 | Clear and bitter, high of 36 degrees
+1.11 Aasgaard had asked not to be home on this date, and was home.
+2.8 The bugle had frozen to Coach Stoddard's lip and had been got off with warm coffee.
+3.9 A stove had been lit in the third-base dugout, and the officials were taking an interest in it.
+4.7 Ticket stubs were being burned in a pail along Lake Street.
+1952-11-30-BUF-PRO | 1:30 p.m. EST | .88 | Cold, a few flakes, high of 39 degrees
+1.12 The Buffalo excursion had been sold out of clam cakes again and had brought its own sausage this time.
+2.8 Art Majewski had been given a lemon by the Providence bench, with the compliments of the season.
+3.10 The dentist had been asked about a shoulder and had referred the man to a doctor.
+4.6 Burt Sayles had shut his window and was calling the game through the glass.
+1952-11-30-HOU-TOL | 1:30 p.m. EST | .8 | Snow flurries on frozen ground, high of 33 degrees
+1.11 The Derrickmen had wrapped their feet in feed sacks again and brought enough for the officials.
+2.8 The field had been salted by a man who was now being asked what kind of salt.
+3.9 Pop Ziegler's vinegar had frozen in the bottle, and there was general relief.
+4.7 Somebody had skated across the parking lot with a tray of coffee and been applauded.
+1952-11-30-BAL-KC | 2:00 p.m. CST | .84 | Sleet, then gray, high of 36 degrees
+1.12 The Oystermen had been on a train since Friday and were walking as though it were still moving.
+2.9 The horse had been fitted with rubber shoes and resented it.
+3.8 Garvin had gone for it, the old rule being the old rule, and was explaining it to the linesman.
+4.7 Len Farraday had read out the price of lard and somebody had cheered.
+1952-11-30-MIN-STL | 2:00 p.m. CST | .84 | An inch of old snow scraped to the sides, high of 32 degrees
+1.11 The snow had been pushed up along the warning track, and small boys had taken the high ground.
+2.8 The pilot's whistle had frozen and he was calling first downs by mouth.
+3.9 Alma Vollmer had put newspaper in everybody's shoes, and one of the halfbacks was reading his.
+4.7 Swede Nyberg said it was a pleasant afternoon and was asked by the engineer to come indoors.
+1952-11-30-LOU-MIL | 1:30 p.m. CST | .82 | Clear and very cold, high of 32 degrees
+1.12 The Packets had never played this far north and had put on both sets of socks.
+2.8 Alvin Stroebel had taken the footballs out of the cellar barrel because it was warmer in there than outside.
+3.9 Winn Talbott had no river to report and had given the lake.
+4.7 The cooper was working in mittens and had hooped one of them into the barrel.
+1952-12-07-LOU-BUF | 1:30 p.m. EST | .9 | Hazy and cold, high of 47 degrees
+1.11 A wreath for Pearl Harbor day was hanging on the flagpole rail, and the flag was at half staff.
+2.9 Cordelia Pell had gone to have a look at the nail where the tag had hung.
+3.8 The brewery wagon had got one wheel in the flower bed in front of the offices.
+4.7 Dutch Ebersole was being asked by Louisville men whether he missed it, and had said only on Sundays.
+1952-12-07-STL-PRO | 1:30 p.m. EST | .9 | Clear after a hard frost, high of 47 degrees
+1.12 Armand Thibault's cousins had come from Woonsocket with a horn.
+2.8 Otto Vollmer had sent a wire from home asking for the score and the attendance, in the opposite order.
+3.9 The roller had been left at midfield and had to be fetched by six substitutes.
+4.6 A cat had come out from under the north stand and gone along the goal line.
+1952-12-07-TOL-BAL | 1:30 p.m. EST | .9 | Hazy and cold, high of 45 degrees
+1.11 Riggs had gone to see the harbor and come back with a list of broken panes.
+2.8 Oyster stew was ten cents, and there was a line for it as far as the gate.
+3.9 The Peabody students' brass quartet had been put next to the bass drum and regretted it.
+4.7 Casper Dietrich had thrown a fan out, and the fan had gone.
+1952-12-07-HOU-KC | 2:00 p.m. CST | .98 | Clear and mild, high of 59 degrees
+1.12 The Derrickmen had packed for snow and were sitting on their coats.
+2.8 Boyd Tunnell had opened the bleachers to anybody with a union card, or who said that he had one.
+3.9 Shag Mullins had lost the last of his voice and was pointing.
+4.8 The horse had seen the goat from two Sundays before, and there had been a scene.
+1952-12-07-MIL-MIN | 1:30 p.m. CST | .78 | Five inches of packed snow on the ground, high of 38 degrees
+1.11 The lines had been marked with lampblack because there was nothing to be done about the white.
+2.8 The Coopers' trainer had brought a fire department blanket with a sleeve burned out of it.
+3.9 Kenny Ostby's skis were leaning on the dugout, and the officials had asked that he leave them there.
+4.7 Aasgaard had handed out pine kindling to the cheaper seats.
+1952-12-14-MIN-BUF | 1:30 p.m. EST | .6 | Blowing snow, nine inches by night, high of 30 degrees
+1.12 The shovel had come off the bench and was in use on the yard lines.
+2.8 The bell ringer could be heard and not seen.
+3.9 Aasgaard was sitting bareheaded in the snow and asking people whether it had started yet.
+4.7 The elevator men had stopped counting plays and were counting each other.
+1952-12-14-PRO-LOU | 2:00 p.m. CST | .84 | Bitter cold, a flurry or two, high of 26 degrees
+1.11 The calliope's steam had frozen on its own pipes, and it had been pushed to the gate by hand for appearances.
+2.8 Mossy Flynn had left the bus running since Cincinnati in case it did not start again.
+3.9 Cordelia Pell had sent hot bricks to both benches.
+4.7 The water bucket had a skin of ice on it and somebody had drawn a face there.
+1952-12-14-MIL-TOL | 1:30 p.m. EST | .82 | Cloud and bitter cold, high of 27 degrees
+1.12 One man had once again come by boat, as far as the ice would let him.
+2.8 Stu Wannamaker had told his Monday class that he would be late.
+3.9 The hot glass from Riggs's warehouse had been brought over in a stove for people to stand around.
+4.7 Gordy Maas's accordion had cracked along a fold and he was holding it shut with his knee.
+1952-12-14-BAL-HOU | 2:00 p.m. CST | .98 | Clear and cool, high of 51 degrees
+1.11 Jess Overstreet had been given his spark plugs again and had thanked everybody.
+2.8 The Oystermen had been promised heat and were asking who had promised it.
+3.9 Tilghman and Satterlee were comparing what they had paid for things.
+4.6 The roughneck had put up a string of Christmas lights on the derrick, and it had fused.
+1952-12-14-KC-STL | 2:00 p.m. CST | .82 | Light snow and bitter cold, high of 27 degrees
+1.12 The Drovers had come across the state with the heat off and were doing knee bends in the clubhouse.
+2.9 Kassabaum's second watch had stopped from the cold, which he took personally.
+3.8 A vendor was selling hot chestnuts to people who only wanted to hold them.
+4.7 Doc Hennessy had told a tackle about a bear he once treated for the same thing.
+1952-12-21-BUF-LOU | 2:00 p.m. CST | .9 | Fog and drizzle, high of 39 degrees
+1.11 Dressel had wanted to be home for this one, and Mrs. Pell had sent a cushion to his seat.
+2.8 The calliope had been given a set of carols and was making heavy work of them.
+3.9 Santa Claus had been asked for his ticket at the gate and had one.
+4.7 Hoke Messer had wrapped his yardstick in holly.
+1952-12-21-TOL-PRO | 1:30 p.m. EST | .9 | Gray, with a little sleet, high of 40 degrees
+1.12 Sal Iannotti had brought out a folding table and was taking orders for 1953.
+2.8 The aunts had decorated the bench, and the equipment had to be looked for under it.
+3.9 Fritz Amstutz had wished everybody a merry Christmas by position.
+4.6 The south stand was singing, and some of the men on the field had joined in.
+1952-12-21-HOU-MIN | 1:30 p.m. CST | .76 | Four inches of packed snow and ice fog, high of 29 degrees
+1.11 Satterlee had come after all, in a buffalo coat, and was speaking to nobody.
+2.8 Feed sacks were being passed along the Houston bench and had run out at the guards.
+3.9 The captains had sawn a Christmas tree in place of the log, and there had been complaints about it.
+4.7 Somebody had sent Satterlee a cup of soup with a calendar page floating in it.
+1952-12-21-BAL-STL | 2:00 p.m. CST | .9 | Fog and smoke, high of 37 degrees
+1.12 Joe Ferrante was due at medical school in three weeks and had a book with him on the bench.
+2.8 The brewery had sent a case of beer to the visitors, and the visitors had sent a barrel of oysters back.
+3.9 Gil Tremaine was running eleven seconds early and had begun to speak slowly.
+4.7 The ushers were sweeping the upper deck already and had got as far as section nine.
+1952-12-21-KC-MIL | 1:30 p.m. CST | .9 | Fog off the lake, high of 35 degrees
+1.11 The last of the seven barrels of the year stood finished on the sideline with a bow around it.
+2.8 A man from the county had come to say that the new stadium was nearly ready, and had said it to several people.
+3.9 Gordy Maas had promised the engineer that there would be no more polkas this year, and had been overheard by the band.
+4.8 Ray Zastrow had collected the chisels, as he did before a holiday.
+# The title game. Both winners finished 9-4-1, so it went to the winner of their own meeting, which was Houston
+1952-12-27-BUF-HOU | 2:00 p.m. CST | .92 | Fog and drizzle, high of 50 degrees
+1.12 August Dressel had carried the plywood with the two tags on it from Buffalo by train and set it on a chair beside his own.
+1.5 The fog had closed over the top of the derrick, and the roughneck's boots were all that could be seen of him.
+2.10 Dub Satterlee had not sat down since Thursday.
+2.4 Iggy Wozniak had leaned the shovel on the bench with nine sets of names on the blade and room for one more.
+3.11 Coach Creel was writing a letter and would not say to whom.
+3.5 Nell Garrity had the HOUSTON tag in one pocket and the BUFFALO tag in the other.
+4.10 The steer named for Kinchloe had been let in at the north gate and was standing very still.
+4.3 The fiddle band and the men who had come with the bell were playing at the same time and neither would stop.

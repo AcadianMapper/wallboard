@@ -1,0 +1,69 @@
+{
+ "away": "HOU",
+ "home": "KC",
+ "seed": 1952120704,
+ "firstReceiver": "KC",
+ "light": [
+  [
+   0,
+   0.98
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Derrickmen had packed for snow and were sitting on their coats."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Boyd Tunnell had opened the bleachers to anybody with a union card, or who said that he had one."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Shag Mullins had lost the last of his voice and was pointing."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "The horse had seen the goat from two Sundays before, and there had been a scene."
+  }
+ ],
+ "attendance": 11633,
+ "weather": "Clear and mild, high of 59 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "HOU": [
+   69,
+   36,
+   82
+  ],
+  "KC": []
+ },
+ "book": "Houston-at-Kansas-City-1952-12-07"
+}

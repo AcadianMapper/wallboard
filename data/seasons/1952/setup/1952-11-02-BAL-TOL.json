@@ -1,0 +1,65 @@
+{
+ "away": "BAL",
+ "home": "TOL",
+ "seed": 1952110203,
+ "firstReceiver": "TOL",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Every umbrella in the east stand seemed to belong to the same insurance company."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "The officials had asked for a towel, and Sully Nagle had given them one that smelled of window cleaner."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Garvin said that at sea they would have called this a dry day."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The Wannamaker brothers were sharing a raincoat, one arm each."
+  }
+ ],
+ "attendance": 7172,
+ "weather": "Rain with thunder, high of 72 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "BAL": [],
+  "TOL": []
+ },
+ "book": "Baltimore-at-Toledo-1952-11-02"
+}

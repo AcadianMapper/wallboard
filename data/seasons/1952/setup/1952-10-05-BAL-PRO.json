@@ -1,0 +1,68 @@
+{
+ "away": "BAL",
+ "home": "PRO",
+ "seed": 1952100502,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Chick Delaney had walked into the home dressing room from habit and been offered a chair."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Iannotti had wanted this one by October 12 and was looking over the house with satisfaction."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Tilghman had weighed his oysters against the clam cakes and bought a pound of each."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Nate Perlman was selling the last of the rush seats from a cigar box."
+  }
+ ],
+ "attendance": 6807,
+ "weather": "Fair, high of 72 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "BAL": [],
+  "PRO": [
+   70,
+   38
+  ]
+ },
+ "book": "Baltimore-at-Providence-1952-10-05"
+}

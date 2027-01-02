@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "BAL",
+ "seed": 1952112303,
+ "firstReceiver": "BAL",
+ "light": [
+  [
+   0,
+   0.97
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Chick Delaney's aunt had come down from Worcester wearing one scarf of each color."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Concetta Iannotti and Lulu Mears had traded a salami for a jar of ointment."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "An oyster shucker was giving a demonstration behind section 12 and had drawn off a good part of it."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Ed Stankiewicz's whole rolling crew were standing, and would not sit although the anthem was long over."
+  }
+ ],
+ "attendance": 13667,
+ "weather": "Fog, clearing, high of 51 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Vernon Applegarth",
+ "out": {
+  "PRO": [],
+  "BAL": []
+ },
+ "book": "Providence-at-Baltimore-1952-11-23"
+}

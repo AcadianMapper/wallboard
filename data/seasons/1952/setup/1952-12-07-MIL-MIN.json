@@ -1,0 +1,68 @@
+{
+ "away": "MIL",
+ "home": "MIN",
+ "seed": 1952120705,
+ "firstReceiver": "MIL",
+ "light": [
+  [
+   0,
+   0.78
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The lines had been marked with lampblack because there was nothing to be done about the white."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The Coopers' trainer had brought a fire department blanket with a sleeve burned out of it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Kenny Ostby's skis were leaning on the dugout, and the officials had asked that he leave them there."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Aasgaard had handed out pine kindling to the cheaper seats."
+  }
+ ],
+ "attendance": 7020,
+ "weather": "Five inches of packed snow on the ground, high of 38 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "MIL": [
+   20,
+   86
+  ],
+  "MIN": []
+ },
+ "book": "Milwaukee-at-Minneapolis-1952-12-07"
+}

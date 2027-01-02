@@ -1,0 +1,65 @@
+{
+ "away": "BAL",
+ "home": "KC",
+ "seed": 1952113003,
+ "firstReceiver": "BAL",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Oystermen had been on a train since Friday and were walking as though it were still moving."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "The horse had been fitted with rubber shoes and resented it."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Garvin had gone for it, the old rule being the old rule, and was explaining it to the linesman."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Len Farraday had read out the price of lard and somebody had cheered."
+  }
+ ],
+ "attendance": 8628,
+ "weather": "Sleet, then gray, high of 36 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "BAL": [],
+  "KC": []
+ },
+ "book": "Baltimore-at-Kansas-City-1952-11-30"
+}

@@ -1,0 +1,67 @@
+{
+ "away": "STL",
+ "home": "MIL",
+ "seed": 1952092805,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Otto Vollmer had come to see about some barrels and had been given a seat behind a post."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Doc Wieczorek had the fire department's hose out and was asking who wanted it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Kassabaum had timed the cooper at his barrel and told him where he was losing seconds."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Brewery workers at the south end had taken off their shirts and were being asked to put them on again."
+  }
+ ],
+ "attendance": 9447,
+ "weather": "Hot for the time of year, high of 88 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Gordy Maas",
+ "out": {
+  "STL": [
+   30
+  ],
+  "MIL": []
+ },
+ "book": "St-Louis-at-Milwaukee-1952-09-28"
+}

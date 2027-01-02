@@ -1,0 +1,69 @@
+{
+ "away": "MIL",
+ "home": "STL",
+ "seed": 1952110905,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.92
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Vollmer had asked for Milwaukee in October and got it in November, and had sent Nell Garrity a case all the same."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The factory smoke had come down so low that the pilot was signaling to somebody on the next roof."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "Ray Zastrow was drawing a play on a piece of planed wood."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Gordy Maas's band had been let in free on condition that it did not play."
+  }
+ ],
+ "attendance": 13071,
+ "weather": "Drizzle and smoke, high of 48 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "MIL": [
+   20
+  ],
+  "STL": [
+   30
+  ]
+ },
+ "book": "Milwaukee-at-St-Louis-1952-11-09"
+}

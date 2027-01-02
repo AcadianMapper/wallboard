@@ -1,0 +1,67 @@
+{
+ "away": "MIL",
+ "home": "TOL",
+ "seed": 1952121403,
+ "firstReceiver": "MIL",
+ "light": [
+  [
+   0,
+   0.82
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "One man had once again come by boat, as far as the ice would let him."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Stu Wannamaker had told his Monday class that he would be late."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The hot glass from Riggs's warehouse had been brought over in a stove for people to stand around."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Gordy Maas's accordion had cracked along a fold and he was holding it shut with his knee."
+  }
+ ],
+ "attendance": 6523,
+ "weather": "Cloud and bitter cold, high of 27 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "MIL": [
+   20
+  ],
+  "TOL": []
+ },
+ "book": "Milwaukee-at-Toledo-1952-12-14"
+}

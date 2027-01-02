@@ -1,0 +1,67 @@
+{
+ "away": "STL",
+ "home": "MIN",
+ "seed": 1952101904,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.98
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Russ Halloran had asked for the thick half of the log this time."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "A ball had gone over the right-field wall into Nicollet Avenue and come back on a streetcar."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Bruno Weckler had been timed getting out of his coat."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Three boys were watching from the roof of the bowling alley across Lake Street and had brought lunch."
+  }
+ ],
+ "attendance": 8533,
+ "weather": "Crisp, high of 50 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "STL": [
+   30
+  ],
+  "MIN": []
+ },
+ "book": "St-Louis-at-Minneapolis-1952-10-19"
+}

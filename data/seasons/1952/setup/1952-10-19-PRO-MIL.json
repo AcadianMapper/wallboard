@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "MIL",
+ "seed": 1952101905,
+ "firstReceiver": "MIL",
+ "light": [
+  [
+   0,
+   0.98
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Saul Hyman had been greeted by every one of his old teammates and asked for a loan of $4,000."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Iannotti had been to look at the safe where the Coopers kept their receipts."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The cooper's barrel was leaking, and there was a good deal of advice from people in the trade."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Marquette students had climbed into the seats the Packers' crowd had the week before."
+  }
+ ],
+ "attendance": 9179,
+ "weather": "A sprinkle, then sun, high of 53 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Gordy Maas",
+ "out": {
+  "PRO": [],
+  "MIL": []
+ },
+ "book": "Providence-at-Milwaukee-1952-10-19"
+}

@@ -1,0 +1,65 @@
+{
+ "away": "KC",
+ "home": "MIN",
+ "seed": 1952112305,
+ "firstReceiver": "KC",
+ "light": [
+  [
+   0,
+   0.88
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Aasgaard had asked not to be home on this date, and was home."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The bugle had frozen to Coach Stoddard's lip and had been got off with warm coffee."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "A stove had been lit in the third-base dugout, and the officials were taking an interest in it."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Ticket stubs were being burned in a pail along Lake Street."
+  }
+ ],
+ "attendance": 7999,
+ "weather": "Clear and bitter, high of 36 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "KC": [],
+  "MIN": []
+ },
+ "book": "Kansas-City-at-Minneapolis-1952-11-23"
+}

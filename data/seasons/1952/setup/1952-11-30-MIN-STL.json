@@ -1,0 +1,68 @@
+{
+ "away": "MIN",
+ "home": "STL",
+ "seed": 1952113004,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The snow had been pushed up along the warning track, and small boys had taken the high ground."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The pilot's whistle had frozen and he was calling first downs by mouth."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Alma Vollmer had put newspaper in everybody's shoes, and one of the halfbacks was reading his."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Swede Nyberg said it was a pleasant afternoon and was asked by the engineer to come indoors."
+  }
+ ],
+ "attendance": 12414,
+ "weather": "An inch of old snow scraped to the sides, high of 32 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "MIN": [],
+  "STL": [
+   30,
+   87
+  ]
+ },
+ "book": "Minneapolis-at-St-Louis-1952-11-30"
+}

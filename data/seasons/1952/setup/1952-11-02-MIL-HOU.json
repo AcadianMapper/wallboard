@@ -1,0 +1,69 @@
+{
+ "away": "MIL",
+ "home": "HOU",
+ "seed": 1952110204,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The roughneck had been up the derrick since before the fog lifted and was asking what he had missed."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Fassbender had been shown an oil drum and had been polite about it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Dr. Bedichek had pulled a tooth at the half, for a horse that was passing."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The Coopers had been advised about the chili, too late."
+  }
+ ],
+ "attendance": 14024,
+ "weather": "Fog, then sun, high of 81 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "MIL": [
+   20
+  ],
+  "HOU": [
+   69
+  ]
+ },
+ "book": "Milwaukee-at-Houston-1952-11-02"
+}

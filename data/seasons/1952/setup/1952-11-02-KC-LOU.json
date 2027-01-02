@@ -1,0 +1,65 @@
+{
+ "away": "KC",
+ "home": "LOU",
+ "seed": 1952110202,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Coach Stoddard had challenged the calliope with his bugle and had come second."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "Dabney Rusk had said something, and the men at the near end of the bench were asking each other what it was."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "A tobacco auctioneer had been handed the loudspeaker and was going through the lineups at his usual rate."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Two campaign buttons had got into an argument behind the south goal."
+  }
+ ],
+ "attendance": 14118,
+ "weather": "Hazy and mild, high of 75 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "KC": [],
+  "LOU": []
+ },
+ "book": "Kansas-City-at-Louisville-1952-11-02"
+}

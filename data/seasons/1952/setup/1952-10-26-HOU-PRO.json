@@ -1,0 +1,68 @@
+{
+ "away": "HOU",
+ "home": "PRO",
+ "seed": 1952102601,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   0.98
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Derrickmen had been sold chowder at the station and were quiet about it."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Gino Baldassari had come by with rolls and been asked to sign one."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "A tugboat was sounding off in the bay and Burt Sayles had counted it as applause."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The sod had been cut up by the college game and a man was going along it with a roller between plays."
+  }
+ ],
+ "attendance": 7483,
+ "weather": "Clear after a hard frost, high of 51 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "HOU": [
+   69,
+   21
+  ],
+  "PRO": []
+ },
+ "book": "Houston-at-Providence-1952-10-26"
+}

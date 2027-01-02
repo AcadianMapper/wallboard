@@ -1,0 +1,65 @@
+{
+ "away": "LOU",
+ "home": "HOU",
+ "seed": 1952092104,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The roughneck had been told to come down off the derrick while there was lightning, and had done so slowly."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Cordelia Pell had been offered an umbrella by Dub Satterlee and had looked it over before she took it."
+  },
+  {
+   "q": 3,
+   "before": 7,
+   "x": "Dr. Bedichek had driven in from Katy with a calf still in the truck."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "The calliope had been left in Louisville, and a boy with a mouth organ was filling in for it."
+  }
+ ],
+ "attendance": 11962,
+ "weather": "Thunder and showers, high of 89 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "LOU": [],
+  "HOU": []
+ },
+ "book": "Louisville-at-Houston-1952-09-21"
+}

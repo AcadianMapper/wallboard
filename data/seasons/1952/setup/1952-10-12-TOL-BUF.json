@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "BUF",
+ "seed": 1952101201,
+ "firstReceiver": "TOL",
+ "light": [
+  [
+   0,
+   0.98
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Riggs and Dressel had settled last year's bet and made another before the coin was tossed."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "The bell ringer's brother had been allowed one ring, for practice."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Duchess the brewery horse was giving rides at a nickel and had stopped for a rest."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "A band of schoolteachers from Toledo was heckling in complete sentences."
+  }
+ ],
+ "attendance": 23007,
+ "weather": "Hazy, high of 63 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "TOL": [],
+  "BUF": []
+ },
+ "book": "Toledo-at-Buffalo-1952-10-12"
+}

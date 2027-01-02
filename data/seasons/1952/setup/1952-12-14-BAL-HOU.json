@@ -1,0 +1,69 @@
+{
+ "away": "BAL",
+ "home": "HOU",
+ "seed": 1952121404,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.98
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Jess Overstreet had been given his spark plugs again and had thanked everybody."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The Oystermen had been promised heat and were asking who had promised it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Tilghman and Satterlee were comparing what they had paid for things."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "The roughneck had put up a string of Christmas lights on the derrick, and it had fused."
+  }
+ ],
+ "attendance": 13501,
+ "weather": "Clear and cool, high of 51 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Colonel Tip Hadley",
+ "out": {
+  "BAL": [],
+  "HOU": [
+   69,
+   36,
+   45
+  ]
+ },
+ "book": "Baltimore-at-Houston-1952-12-14"
+}

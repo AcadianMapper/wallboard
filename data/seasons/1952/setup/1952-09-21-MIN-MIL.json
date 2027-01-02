@@ -1,0 +1,65 @@
+{
+ "away": "MIN",
+ "home": "MIL",
+ "seed": 1952092105,
+ "firstReceiver": "MIN",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "A cooper named Wenzel had begun a barrel at the kickoff and meant to have it hooped by the finish."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Gordy Maas had been played on the air by his own band and could not get them to stop."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Thorvald Aasgaard was sitting with Emil Fassbender and looking at the grain of the bench."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Alvin Stroebel had brought up a cold football from the barrel and the officials were passing it around."
+  }
+ ],
+ "attendance": 12213,
+ "weather": "Clear and cool, high of 66 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Gordy Maas",
+ "out": {
+  "MIN": [],
+  "MIL": []
+ },
+ "book": "Minneapolis-at-Milwaukee-1952-09-21"
+}

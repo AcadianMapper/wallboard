@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "LOU",
+ "seed": 1952112302,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "A Louisville druggist had brought a cracked window frame to show Riggs, who took down the address."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The calliope player had learned a new tune and most of the stand had asked for the old one."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Mrs. Pell's ledger had been lent to the scorer for a minute, and she was watching him with it."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "Uncle Dell Purdy was polishing a whistle that nobody had asked him to polish."
+  }
+ ],
+ "attendance": 12894,
+ "weather": "Hazy and cool, high of 55 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "TOL": [],
+  "LOU": []
+ },
+ "book": "Toledo-at-Louisville-1952-11-23"
+}

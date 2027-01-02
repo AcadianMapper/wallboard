@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "TOL",
+ "seed": 1952092802,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Haggerty had loosened his bow tie, which on a Sunday was unheard of."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Two boys were selling squares of brown glass to look at the sun through."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Pop Ziegler's vinegar was being put on sunburn."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Hap Delahunt had gone up on the roof with his stool and found it too hot to sit on."
+  }
+ ],
+ "attendance": 12128,
+ "weather": "Sunny, high of 82 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "BUF": [],
+  "TOL": []
+ },
+ "book": "Buffalo-at-Toledo-1952-09-28"
+}

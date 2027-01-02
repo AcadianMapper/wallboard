@@ -1,0 +1,68 @@
+{
+ "away": "BAL",
+ "home": "STL",
+ "seed": 1952122104,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.9
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Joe Ferrante was due at medical school in three weeks and had a book with him on the bench."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The brewery had sent a case of beer to the visitors, and the visitors had sent a barrel of oysters back."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Gil Tremaine was running eleven seconds early and had begun to speak slowly."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The ushers were sweeping the upper deck already and had got as far as section nine."
+  }
+ ],
+ "attendance": 12206,
+ "weather": "Fog and smoke, high of 37 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "BAL": [],
+  "STL": [
+   30,
+   85
+  ]
+ },
+ "book": "Baltimore-at-St-Louis-1952-12-21"
+}

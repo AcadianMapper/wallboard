@@ -1,0 +1,65 @@
+{
+ "away": "BUF",
+ "home": "KC",
+ "seed": 1952102603,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Haggerty had taken one look at the thermometer and ordered a second water bucket."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Sgt. Pickard had treated nine men with ice and had none left for the lemonade."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The horse had been let out on the track between quarters and did not want to come in."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "Tunnell had lost a hat to Dressel and bought it back."
+  }
+ ],
+ "attendance": 10712,
+ "weather": "Hot and dry, high of 85 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "BUF": [],
+  "KC": []
+ },
+ "book": "Buffalo-at-Kansas-City-1952-10-26"
+}

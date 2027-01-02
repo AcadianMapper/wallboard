@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "LOU",
+ "seed": 1952121402,
+ "firstReceiver": "LOU",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The calliope's steam had frozen on its own pipes, and it had been pushed to the gate by hand for appearances."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Mossy Flynn had left the bus running since Cincinnati in case it did not start again."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Cordelia Pell had sent hot bricks to both benches."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "The water bucket had a skin of ice on it and somebody had drawn a face there."
+  }
+ ],
+ "attendance": 11456,
+ "weather": "Bitter cold, a flurry or two, high of 26 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Winn Talbott",
+ "out": {
+  "PRO": [],
+  "LOU": []
+ },
+ "book": "Providence-at-Louisville-1952-12-14"
+}

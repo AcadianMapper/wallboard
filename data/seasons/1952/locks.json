@@ -1,0 +1,641 @@
+{
+ "1952-09-21-PRO-BUF": {
+  "sha256": "5f5267f8b85b11829d9dfb37af3bbcc821831ea91fe3edf9ca5db4e48cb913b0",
+  "plays": 174,
+  "score": {
+   "BUF": 21,
+   "PRO": 13
+  },
+  "bytes": 12236
+ },
+ "1952-09-21-KC-TOL": {
+  "sha256": "b561e16029ba92585626f4d21061de160386e1b6b864e9862c79df4b7c991db9",
+  "plays": 167,
+  "score": {
+   "TOL": 10,
+   "KC": 7
+  },
+  "bytes": 11507
+ },
+ "1952-09-21-STL-BAL": {
+  "sha256": "7bb328f4bfe25d9217afbb9487ffa530cada45d1bdeda6d8e05c74fa8eeb3051",
+  "plays": 190,
+  "score": {
+   "BAL": 0,
+   "STL": 41
+  },
+  "bytes": 12740
+ },
+ "1952-09-21-LOU-HOU": {
+  "sha256": "1994c2a5648d2279a0e488f2d76bf441ea7593062f5dde485bd486c19405a9ec",
+  "plays": 189,
+  "score": {
+   "HOU": 28,
+   "LOU": 17
+  },
+  "bytes": 13122
+ },
+ "1952-09-21-MIN-MIL": {
+  "sha256": "6094fe5b4ffad9252ff676fc3ba04a241aa2af396f175dc429a5ad2908f4dd64",
+  "plays": 175,
+  "score": {
+   "MIL": 17,
+   "MIN": 51
+  },
+  "bytes": 12234
+ },
+ "1952-09-28-KC-PRO": {
+  "sha256": "9a4e250d37af46fd9a1f60f066440f872033386eb97dfeb4138d2e4090cd4ee3",
+  "plays": 169,
+  "score": {
+   "PRO": 21,
+   "KC": 20
+  },
+  "bytes": 11999
+ },
+ "1952-09-28-BUF-TOL": {
+  "sha256": "beb18384dbada74d5cbcc1d02fb4a92a93e96dddd60e936c04d02a299e09b48d",
+  "plays": 196,
+  "score": {
+   "TOL": 26,
+   "BUF": 27
+  },
+  "bytes": 13167
+ },
+ "1952-09-28-LOU-BAL": {
+  "sha256": "77c4415bb3a8461f2d18664a089ac1969e18320384171f705ea924ec9a8b0bf0",
+  "plays": 163,
+  "score": {
+   "BAL": 10,
+   "LOU": 28
+  },
+  "bytes": 11563
+ },
+ "1952-09-28-MIN-HOU": {
+  "sha256": "2b33f6b38c8f1358906c8219b345479b0b692e9ef919999c38bbbad20779dab9",
+  "plays": 188,
+  "score": {
+   "HOU": 27,
+   "MIN": 21
+  },
+  "bytes": 12919
+ },
+ "1952-09-28-STL-MIL": {
+  "sha256": "ed6d48f83e214e3c32964de6cf1558b97126edffa4f6b1230d7bed872098b71e",
+  "plays": 177,
+  "score": {
+   "MIL": 19,
+   "STL": 8
+  },
+  "bytes": 12192
+ },
+ "1952-10-05-HOU-LOU": {
+  "sha256": "7528d11fdd345a00339900717c1b329769ec97985128b141a3c99c3d3c4d0533",
+  "plays": 190,
+  "score": {
+   "LOU": 44,
+   "HOU": 21
+  },
+  "bytes": 13223
+ },
+ "1952-10-05-BAL-PRO": {
+  "sha256": "54d8b08131e1a5749acbb4e9accd389bcdf8e8e43fa54fb5bfe3b0f888894443",
+  "plays": 191,
+  "score": {
+   "PRO": 19,
+   "BAL": 20
+  },
+  "bytes": 12814
+ },
+ "1952-10-05-MIL-KC": {
+  "sha256": "449a1d8face3a795791c8dba811b681dcfde63cd2cb21db2e578c1ae8ef1ccf8",
+  "plays": 171,
+  "score": {
+   "KC": 31,
+   "MIL": 7
+  },
+  "bytes": 11566
+ },
+ "1952-10-05-BUF-MIN": {
+  "sha256": "796aea7c4b59d3310c4b328160d0cdfed32fc8b1b34eb888ba86f3b79ebf27d9",
+  "plays": 186,
+  "score": {
+   "MIN": 17,
+   "BUF": 21
+  },
+  "bytes": 13111
+ },
+ "1952-10-05-TOL-STL": {
+  "sha256": "dddbb1d00c5c59800c4fa9ccc366c22288a4efd1271d6fcfd9d14d8adbbde05c",
+  "plays": 180,
+  "score": {
+   "STL": 28,
+   "TOL": 7
+  },
+  "bytes": 12625
+ },
+ "1952-10-12-TOL-BUF": {
+  "sha256": "3a7b22886c0aaf0ffb000eb798518db4602999f0d9192eb1d8e892e487ed6753",
+  "plays": 177,
+  "score": {
+   "BUF": 0,
+   "TOL": 27
+  },
+  "bytes": 12206
+ },
+ "1952-10-12-MIN-LOU": {
+  "sha256": "ae18019673a27b079a0a47b2a92062b7a7f8cca1b5bb92be2e2404b0176b1d9c",
+  "plays": 168,
+  "score": {
+   "LOU": 2,
+   "MIN": 20
+  },
+  "bytes": 11994
+ },
+ "1952-10-12-MIL-BAL": {
+  "sha256": "6133c0b2c3dc9fee9012b7b46d032d63e923de63fdf93ce4be3b9dd7761e2d4e",
+  "plays": 163,
+  "score": {
+   "BAL": 24,
+   "MIL": 10
+  },
+  "bytes": 11227
+ },
+ "1952-10-12-PRO-KC": {
+  "sha256": "46ac061af9444cd483fdfd5cdca733fe3d2a57578615c8e83a06a010e45c5139",
+  "plays": 186,
+  "score": {
+   "KC": 17,
+   "PRO": 27
+  },
+  "bytes": 12572
+ },
+ "1952-10-12-HOU-STL": {
+  "sha256": "d6956062cce5fb0794d520f1258f026855e59646e8950cbb15539f577dadbd45",
+  "plays": 172,
+  "score": {
+   "STL": 20,
+   "HOU": 23
+  },
+  "bytes": 11918
+ },
+ "1952-10-19-BAL-BUF": {
+  "sha256": "7185f36e67c85141e3e312acb4259c2c14377203e2e777c78dd9e7d2c745c336",
+  "plays": 191,
+  "score": {
+   "BUF": 24,
+   "BAL": 41
+  },
+  "bytes": 13201
+ },
+ "1952-10-19-LOU-TOL": {
+  "sha256": "d43b5002e51f4108c3ef1305fd0bebbe2be56f216f763ba03af937280af9c29a",
+  "plays": 177,
+  "score": {
+   "TOL": 13,
+   "LOU": 31
+  },
+  "bytes": 12196
+ },
+ "1952-10-19-KC-HOU": {
+  "sha256": "10f0643e50d4530bbc76515c0607070c8259728d40b2d57fecaf0e497ca3a0bd",
+  "plays": 180,
+  "score": {
+   "HOU": 33,
+   "KC": 14
+  },
+  "bytes": 12274
+ },
+ "1952-10-19-STL-MIN": {
+  "sha256": "cb6d812f6d74034fb04a89b5c18c5ace7ca5933f455a4d94242789477da57496",
+  "plays": 174,
+  "score": {
+   "MIN": 13,
+   "STL": 17
+  },
+  "bytes": 12181
+ },
+ "1952-10-19-PRO-MIL": {
+  "sha256": "b76fbd4b940c5bc3b42ee5c8f2087538b69453aff611c7b4a97b5dcf57003213",
+  "plays": 185,
+  "score": {
+   "MIL": 22,
+   "PRO": 14
+  },
+  "bytes": 13217
+ },
+ "1952-10-26-HOU-PRO": {
+  "sha256": "a0a31474fb9b826a622e7ebcb8bc13a56d991abe622e135fcda45eebcfe27beb",
+  "plays": 185,
+  "score": {
+   "PRO": 56,
+   "HOU": 7
+  },
+  "bytes": 12963
+ },
+ "1952-10-26-MIN-BAL": {
+  "sha256": "276032152e8e617e63b324fa422bdb85ee99ef85287bf88065bde3927c0ebfdc",
+  "plays": 185,
+  "score": {
+   "BAL": 21,
+   "MIN": 44
+  },
+  "bytes": 12871
+ },
+ "1952-10-26-BUF-KC": {
+  "sha256": "0f36b31665fcc457d07dd04f1297c1baf77388187cb3cac2d4990ae4c35af918",
+  "plays": 192,
+  "score": {
+   "KC": 28,
+   "BUF": 34
+  },
+  "bytes": 12938
+ },
+ "1952-10-26-LOU-STL": {
+  "sha256": "27c3402b8dfb26bcfe2902934472fb71a5cbf184c19b37bd4f7907f41347066e",
+  "plays": 171,
+  "score": {
+   "STL": 13,
+   "LOU": 38
+  },
+  "bytes": 11750
+ },
+ "1952-10-26-TOL-MIL": {
+  "sha256": "d9cb61c6ce62da3ef85e13c921a1ffaa0705a64ad8ee3d744b3c46974f9c27b5",
+  "plays": 180,
+  "score": {
+   "MIL": 44,
+   "TOL": 20
+  },
+  "bytes": 12408
+ },
+ "1952-11-02-STL-BUF": {
+  "sha256": "4f1884bf4cd8820028ace9b0691039ce133e944384f911f30881c7b1e550f080",
+  "plays": 175,
+  "score": {
+   "BUF": 10,
+   "STL": 8
+  },
+  "bytes": 12176
+ },
+ "1952-11-02-KC-LOU": {
+  "sha256": "510430aca60eb5c8e7fb098f02517ecf7fa852f3ed8eff236e881bfd147855ac",
+  "plays": 190,
+  "score": {
+   "LOU": 24,
+   "KC": 31
+  },
+  "bytes": 13354
+ },
+ "1952-11-02-BAL-TOL": {
+  "sha256": "abbfb8eb6925ad6e8bf9c429ea60d1ffadbf5698e503b6661a72281ef6dab604",
+  "plays": 188,
+  "score": {
+   "TOL": 24,
+   "BAL": 7
+  },
+  "bytes": 12667
+ },
+ "1952-11-02-MIL-HOU": {
+  "sha256": "fcbe8ab51ebe99e6b1ede3c24d2dc817581eef185c9d20c18f72749e2230c290",
+  "plays": 174,
+  "score": {
+   "HOU": 14,
+   "MIL": 10
+  },
+  "bytes": 11969
+ },
+ "1952-11-02-PRO-MIN": {
+  "sha256": "5038ea2f3a284757a71574140445aa36036b4f16b760d22123d5995022080664",
+  "plays": 167,
+  "score": {
+   "MIN": 27,
+   "PRO": 17
+  },
+  "bytes": 11743
+ },
+ "1952-11-09-BAL-LOU": {
+  "sha256": "a78ff7ff501219afe4ef4b4e0c6e9188b72dd71d25ffcd76822486bfd623ce32",
+  "plays": 168,
+  "score": {
+   "LOU": 42,
+   "BAL": 0
+  },
+  "bytes": 11950
+ },
+ "1952-11-09-PRO-TOL": {
+  "sha256": "5f96d3f1141e4e4f3c7a8a7a356e1ec4e48c8cfb15083861867ae4d4f1520648",
+  "plays": 161,
+  "score": {
+   "TOL": 37,
+   "PRO": 14
+  },
+  "bytes": 11173
+ },
+ "1952-11-09-BUF-HOU": {
+  "sha256": "018a4da6c875b87ded789de29aaf3c45a7c491452c9761a383dc70d458869640",
+  "plays": 201,
+  "score": {
+   "HOU": 28,
+   "BUF": 17
+  },
+  "bytes": 13577
+ },
+ "1952-11-09-MIN-KC": {
+  "sha256": "84106e39175de687e2dbe9c30742402a46a65771f8526e6143ab51fa9a29ce90",
+  "plays": 184,
+  "score": {
+   "KC": 23,
+   "MIN": 17
+  },
+  "bytes": 13037
+ },
+ "1952-11-09-MIL-STL": {
+  "sha256": "dc8f6189c57bbd1b261c004d48bd50211e296ca7b8e8adef30ef69a5c5670f6d",
+  "plays": 182,
+  "score": {
+   "STL": 41,
+   "MIL": 21
+  },
+  "bytes": 12137
+ },
+ "1952-11-16-LOU-PRO": {
+  "sha256": "f8dec21285b0ec5d7f236b04b95072fc30d6884ffd55c37e5ae795ef30f589d2",
+  "plays": 178,
+  "score": {
+   "PRO": 9,
+   "LOU": 7
+  },
+  "bytes": 12412
+ },
+ "1952-11-16-BUF-BAL": {
+  "sha256": "f74126f140a6a09f14c3828e4d57e561e4c68bab6b985b13c0e42a18d28f5c82",
+  "plays": 178,
+  "score": {
+   "BAL": 16,
+   "BUF": 23
+  },
+  "bytes": 12401
+ },
+ "1952-11-16-STL-KC": {
+  "sha256": "c226504ec5233b14ae3c74ee570ccc03251c3d179c312e8ac6298d73e69d0a9b",
+  "plays": 188,
+  "score": {
+   "KC": 10,
+   "STL": 47
+  },
+  "bytes": 13079
+ },
+ "1952-11-16-TOL-MIN": {
+  "sha256": "2d72a20e804d64b3c519cbb5cfb541c5882066fcbf6431864b0795d6dfa75bdb",
+  "plays": 175,
+  "score": {
+   "MIN": 22,
+   "TOL": 9
+  },
+  "bytes": 12354
+ },
+ "1952-11-16-HOU-MIL": {
+  "sha256": "4caf7af8210a51fd5c32a16c8cebf95edb22c0e3b140ad68172a7825a2680741",
+  "plays": 176,
+  "score": {
+   "MIL": 15,
+   "HOU": 35
+  },
+  "bytes": 12105
+ },
+ "1952-11-23-MIL-BUF": {
+  "sha256": "0715a012e31e11f7fdba0ec4ee8b8158782e502dc4e1a17a5c48ed739eda08e7",
+  "plays": 181,
+  "score": {
+   "BUF": 33,
+   "MIL": 21
+  },
+  "bytes": 12511
+ },
+ "1952-11-23-TOL-LOU": {
+  "sha256": "18331ed368f52a6a6fb8a01ce96157248ad8b8bdd6dea6d6df9bff593a3891dd",
+  "plays": 180,
+  "score": {
+   "LOU": 24,
+   "TOL": 17
+  },
+  "bytes": 12779
+ },
+ "1952-11-23-PRO-BAL": {
+  "sha256": "477884d89b4e176bd5374a6bae499969dbe48341c730913812b2710172932d63",
+  "plays": 178,
+  "score": {
+   "BAL": 30,
+   "PRO": 10
+  },
+  "bytes": 12478
+ },
+ "1952-11-23-STL-HOU": {
+  "sha256": "251cc5f6ba6019cb1d20754e7e1a50c66cae9900799ee23551885f1e24bddd84",
+  "plays": 198,
+  "score": {
+   "HOU": 33,
+   "STL": 33
+  },
+  "bytes": 13111
+ },
+ "1952-11-23-KC-MIN": {
+  "sha256": "9c297894349afbd0e2f2c7ac9b43ad0e4985a99efce9d93d6c7a14b77b49bc2d",
+  "plays": 169,
+  "score": {
+   "MIN": 35,
+   "KC": 7
+  },
+  "bytes": 12008
+ },
+ "1952-11-30-BUF-PRO": {
+  "sha256": "3ec0abb930502de8b93fcd281e9b4887799f6183a6f96938c8a0e78f75bb5b07",
+  "plays": 185,
+  "score": {
+   "PRO": 21,
+   "BUF": 21
+  },
+  "bytes": 12794
+ },
+ "1952-11-30-HOU-TOL": {
+  "sha256": "af9740a433be40f6a2d733c654e93403c37a3f0d043facfa3f1f5eef8d133d72",
+  "plays": 204,
+  "score": {
+   "TOL": 27,
+   "HOU": 16
+  },
+  "bytes": 13834
+ },
+ "1952-11-30-BAL-KC": {
+  "sha256": "a3592a5016b932532f503de6a69f9ab9f2be164f1457eff93b1aeaa506022da6",
+  "plays": 187,
+  "score": {
+   "KC": 28,
+   "BAL": 9
+  },
+  "bytes": 12856
+ },
+ "1952-11-30-MIN-STL": {
+  "sha256": "bc221ecb3a6290e510d37acc48db6daab0c8a7c482163564c1bd9d9594648a43",
+  "plays": 180,
+  "score": {
+   "STL": 28,
+   "MIN": 17
+  },
+  "bytes": 12703
+ },
+ "1952-11-30-LOU-MIL": {
+  "sha256": "b6e0301df97855375d50afd4bf2198b0119bbf99e3384d7202f562f463f48983",
+  "plays": 172,
+  "score": {
+   "MIL": 7,
+   "LOU": 33
+  },
+  "bytes": 12171
+ },
+ "1952-12-07-LOU-BUF": {
+  "sha256": "6f1f2f55fd5834d1f7e836364b5d588f9dd3277258dd94357630734b40837372",
+  "plays": 176,
+  "score": {
+   "BUF": 35,
+   "LOU": 3
+  },
+  "bytes": 12210
+ },
+ "1952-12-07-STL-PRO": {
+  "sha256": "88591fc95e316918d396d97f815057f8b86fe2b3b56c76186a9cfdc196d3ccf8",
+  "plays": 175,
+  "score": {
+   "PRO": 21,
+   "STL": 17
+  },
+  "bytes": 12741
+ },
+ "1952-12-07-TOL-BAL": {
+  "sha256": "bdb1f10fa248df445711c7e1e561ff183d9789b4fae6c1ae70d5bcf9616bf2bf",
+  "plays": 184,
+  "score": {
+   "BAL": 17,
+   "TOL": 26
+  },
+  "bytes": 12453
+ },
+ "1952-12-07-HOU-KC": {
+  "sha256": "e11a01eaa9fa430b86bfd9e5d489c06f5d51fc705bf203610db3e39fc4eb270d",
+  "plays": 192,
+  "score": {
+   "KC": 13,
+   "HOU": 27
+  },
+  "bytes": 13149
+ },
+ "1952-12-07-MIL-MIN": {
+  "sha256": "40b5075347c3001b6c490a53a523f3663015efee0ca8f9685159eb3ddfa9b484",
+  "plays": 175,
+  "score": {
+   "MIN": 14,
+   "MIL": 9
+  },
+  "bytes": 12301
+ },
+ "1952-12-14-MIN-BUF": {
+  "sha256": "5f31987aef2f975fe8ed9bce7dd8b26d1be29ffa1763da2b692341e2e914e090",
+  "plays": 162,
+  "score": {
+   "BUF": 24,
+   "MIN": 7
+  },
+  "bytes": 11623
+ },
+ "1952-12-14-PRO-LOU": {
+  "sha256": "8842f8ecc38d82c3fd8467ac00dd858aadc1595432664e5ba2d9711c63f5107e",
+  "plays": 184,
+  "score": {
+   "LOU": 38,
+   "PRO": 14
+  },
+  "bytes": 12887
+ },
+ "1952-12-14-MIL-TOL": {
+  "sha256": "bca7ca144ed9623917e25eb1a46574a4934d63cfefea651fde154b5259cf2b24",
+  "plays": 163,
+  "score": {
+   "TOL": 14,
+   "MIL": 21
+  },
+  "bytes": 11383
+ },
+ "1952-12-14-BAL-HOU": {
+  "sha256": "4e21ccdd62e0f05c58fbb65b9c0d38621ab408848a69b52d7a0e2311fac28745",
+  "plays": 183,
+  "score": {
+   "HOU": 45,
+   "BAL": 7
+  },
+  "bytes": 12186
+ },
+ "1952-12-14-KC-STL": {
+  "sha256": "a9528a93ac39de27dce90912293d42b5be513dbb32e80872bb97cae0566f4045",
+  "plays": 174,
+  "score": {
+   "STL": 17,
+   "KC": 6
+  },
+  "bytes": 11851
+ },
+ "1952-12-21-BUF-LOU": {
+  "sha256": "4d12c3992121732c4004b5d2217caf9aa2574a5d48c73ef4b28e510d1768f5b5",
+  "plays": 173,
+  "score": {
+   "LOU": 35,
+   "BUF": 7
+  },
+  "bytes": 12332
+ },
+ "1952-12-21-TOL-PRO": {
+  "sha256": "947b04ffcfc3e34cc7f9aa198917bef192586def94a264a0bda04ecfb9197098",
+  "plays": 155,
+  "score": {
+   "PRO": 7,
+   "TOL": 17
+  },
+  "bytes": 11127
+ },
+ "1952-12-21-HOU-MIN": {
+  "sha256": "f9d9bd78af30ebca826856440ac66cdf6ef49a3bf44a9af228d841e57383da94",
+  "plays": 172,
+  "score": {
+   "MIN": 14,
+   "HOU": 12
+  },
+  "bytes": 12392
+ },
+ "1952-12-21-BAL-STL": {
+  "sha256": "ab6285ac3d83bcb152f193bb729b3511b06eae79601b8801c97212fac6086a06",
+  "plays": 183,
+  "score": {
+   "STL": 37,
+   "BAL": 7
+  },
+  "bytes": 12999
+ },
+ "1952-12-21-KC-MIL": {
+  "sha256": "4653ffefc220c1c46d2e30fea1cc72b30c62c6e3160d0113fba27392dcfb1840",
+  "plays": 167,
+  "score": {
+   "MIL": 14,
+   "KC": 14
+  },
+  "bytes": 11454
+ },
+ "1952-12-27-BUF-HOU": {
+  "sha256": "1167b31b7d421c4bc5d99c808cc61f3e569d5dc32aa2d401d597b74897d55579",
+  "plays": 179,
+  "score": {
+   "HOU": 34,
+   "BUF": 7
+  },
+  "bytes": 12356
+ }
+}

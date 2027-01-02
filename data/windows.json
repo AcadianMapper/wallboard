@@ -10,6 +10,16 @@
    "kickoff": "about 2:00 p.m. local",
    "carrier": null,
    "games": "all"
+  },
+  {
+   "id": "SAT",
+   "from": 1952,
+   "to": null,
+   "name": "Saturday title game",
+   "day": "Saturday",
+   "kickoff": "2:00 p.m. local",
+   "carrier": null,
+   "games": "title"
   }
  ]
 }

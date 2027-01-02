@@ -1,0 +1,67 @@
+{
+ "away": "STL",
+ "home": "PRO",
+ "seed": 1952120702,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   0.9
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Armand Thibault's cousins had come from Woonsocket with a horn."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Otto Vollmer had sent a wire from home asking for the score and the attendance, in the opposite order."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The roller had been left at midfield and had to be fetched by six substitutes."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "A cat had come out from under the north stand and gone along the goal line."
+  }
+ ],
+ "attendance": 6149,
+ "weather": "Clear after a hard frost, high of 47 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "STL": [
+   30
+  ],
+  "PRO": []
+ },
+ "book": "St-Louis-at-Providence-1952-12-07"
+}

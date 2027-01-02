@@ -1,0 +1,65 @@
+{
+ "away": "LOU",
+ "home": "BAL",
+ "seed": 1952092803,
+ "firstReceiver": "BAL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Alvin Broadus had gone across before the kickoff to shake hands with Mrs. Pell, who asked whether he was eating."
+  },
+  {
+   "q": 2,
+   "before": 7,
+   "x": "Lulu Mears and Lavinia Oates had met at midfield and compared bags."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "Tilghman was having oysters passed along the front row on the half shell."
+  },
+  {
+   "q": 4,
+   "before": 8,
+   "x": "A small boy had caught an extra point, and two ushers were negotiating with him."
+  }
+ ],
+ "attendance": 11988,
+ "weather": "Bright, high of 80 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Vernon Applegarth",
+ "out": {
+  "LOU": [],
+  "BAL": []
+ },
+ "book": "Louisville-at-Baltimore-1952-09-28"
+}

@@ -1,0 +1,67 @@
+{
+ "away": "KC",
+ "home": "STL",
+ "seed": 1952121405,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.82
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The Drovers had come across the state with the heat off and were doing knee bends in the clubhouse."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Kassabaum's second watch had stopped from the cold, which he took personally."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "A vendor was selling hot chestnuts to people who only wanted to hold them."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Doc Hennessy had told a tackle about a bear he once treated for the same thing."
+  }
+ ],
+ "attendance": 11089,
+ "weather": "Light snow and bitter cold, high of 27 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Gil Tremaine",
+ "out": {
+  "KC": [],
+  "STL": [
+   30
+  ]
+ },
+ "book": "Kansas-City-at-St-Louis-1952-12-14"
+}

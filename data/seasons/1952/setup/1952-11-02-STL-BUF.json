@@ -1,0 +1,67 @@
+{
+ "away": "STL",
+ "home": "BUF",
+ "seed": 1952110201,
+ "firstReceiver": "STL",
+ "light": [
+  [
+   0,
+   0.84
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Kassabaum was holding his watches under his hat."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The tug bell had rung by itself in a gust and had to be explained."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Nell Garrity was keeping the league's book in the press box, with a saucer under the leak."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "The east stand had emptied for the thunder and was filling up again with the same people."
+  }
+ ],
+ "attendance": 16835,
+ "weather": "Thunder and rain off the lake, high of 69 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "STL": [
+   30
+  ],
+  "BUF": []
+ },
+ "book": "St-Louis-at-Buffalo-1952-11-02"
+}

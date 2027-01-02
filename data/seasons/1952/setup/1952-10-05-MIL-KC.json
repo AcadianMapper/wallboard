@@ -1,0 +1,65 @@
+{
+ "away": "MIL",
+ "home": "KC",
+ "seed": 1952100503,
+ "firstReceiver": "KC",
+ "light": [
+  [
+   0,
+   0.97
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Otto Dreiling had been met at the train by two of the men who used to tackle him in practice, and they had carried his bag."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The horse that brought the ball in had been brushed for the occasion."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "Clarence Hruska had sent a tray of rolls from the bakery, marked for both benches."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Len Farraday had quoted white oak at the request of the visiting owner."
+  }
+ ],
+ "attendance": 9823,
+ "weather": "Showers about, high of 55 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "MIL": [],
+  "KC": []
+ },
+ "book": "Milwaukee-at-Kansas-City-1952-10-05"
+}

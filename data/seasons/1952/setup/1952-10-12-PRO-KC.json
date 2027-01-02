@@ -1,0 +1,67 @@
+{
+ "away": "PRO",
+ "home": "KC",
+ "seed": 1952101204,
+ "firstReceiver": "KC",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Boyd Tunnell had offered to let Providence post half a bet."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Mossy Flynn had driven the bus from the station himself and was asleep behind the bench."
+  },
+  {
+   "q": 3,
+   "before": 10,
+   "x": "Shorty Dell was leading the horse past the band, in stages."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Everett Coyle had his Steam Roller sweater on in the sun and would not discuss it."
+  }
+ ],
+ "attendance": 12365,
+ "weather": "Warm and dry, high of 80 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Len Farraday",
+ "out": {
+  "PRO": [
+   38
+  ],
+  "KC": []
+ },
+ "book": "Providence-at-Kansas-City-1952-10-12"
+}

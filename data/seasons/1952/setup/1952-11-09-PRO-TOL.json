@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "TOL",
+ "seed": 1952110902,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   0.96
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The fog had been so thick at noon that the two teams had warmed up without meeting."
+  },
+  {
+   "q": 2,
+   "before": 9,
+   "x": "Riggs had a lamp put in every window of the press box and was pleased with the effect."
+  },
+  {
+   "q": 3,
+   "before": 8,
+   "x": "Everett Lathrop had been asked by the Toledo captain when the next letter was going out."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "A bus from Providence had turned up at the half with its heater gone."
+  }
+ ],
+ "attendance": 8633,
+ "weather": "Fog, then a dark afternoon, high of 54 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "PRO": [],
+  "TOL": []
+ },
+ "book": "Providence-at-Toledo-1952-11-09"
+}

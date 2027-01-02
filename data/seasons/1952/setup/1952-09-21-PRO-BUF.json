@@ -1,0 +1,65 @@
+{
+ "away": "PRO",
+ "home": "BUF",
+ "seed": 1952092101,
+ "firstReceiver": "BUF",
+ "light": [
+  [
+   0,
+   0.9
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "August Dressel had screwed the champions' tag to the grain office wall and brought a photograph of it to show people."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Iggy Wozniak's shovel for the year was leaning on the bench with no names on it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Concetta Iannotti had packed 40 sandwiches and was counting the men who came back for a second."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "The elevator men had started a count and lost it, and were blaming each other."
+  }
+ ],
+ "attendance": 17349,
+ "weather": "A shower in the morning, then cloud, high of 62 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Harvey Strand"
+  ],
+  [
+   "Umpire",
+   "Mel Oberholt"
+  ],
+  [
+   "Head linesman",
+   "Jack Corrigan"
+  ],
+  [
+   "Field judge",
+   "Roy Teasdale"
+  ],
+  [
+   "Back judge",
+   "Lou Fenwick"
+  ]
+ ],
+ "radio": "Hap Delahunt",
+ "out": {
+  "PRO": [],
+  "BUF": []
+ },
+ "book": "Providence-at-Buffalo-1952-09-21"
+}

@@ -1,0 +1,65 @@
+{
+ "away": "MIL",
+ "home": "BAL",
+ "seed": 1952101203,
+ "firstReceiver": "MIL",
+ "light": [
+  [
+   0,
+   1
+  ]
+ ],
+ "kickoff": "2:00 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "The two new clubs' owners had exchanged a barrel of oysters for a barrel."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Heinie Schlosser had bent an iron stake for some children and been asked by the groundskeeper to bend it back."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Casper Dietrich had begun to call the balls and strikes of a pass and caught himself."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "A cannery whistle had gone off across town and half the upper rows had looked at their watches."
+  }
+ ],
+ "attendance": 13829,
+ "weather": "Hazy, high of 64 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Warren Tull"
+  ],
+  [
+   "Umpire",
+   "Gus Pappas"
+  ],
+  [
+   "Head linesman",
+   "Ed Loring"
+  ],
+  [
+   "Field judge",
+   "Francis Keogh"
+  ],
+  [
+   "Back judge",
+   "Ray Bassett"
+  ]
+ ],
+ "radio": "Vernon Applegarth",
+ "out": {
+  "MIL": [],
+  "BAL": []
+ },
+ "book": "Milwaukee-at-Baltimore-1952-10-12"
+}

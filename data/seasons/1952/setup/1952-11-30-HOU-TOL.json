@@ -1,0 +1,70 @@
+{
+ "away": "HOU",
+ "home": "TOL",
+ "seed": 1952113002,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.8
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "The Derrickmen had wrapped their feet in feed sacks again and brought enough for the officials."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The field had been salted by a man who was now being asked what kind of salt."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Pop Ziegler's vinegar had frozen in the bottle, and there was general relief."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Somebody had skated across the parking lot with a tray of coffee and been applauded."
+  }
+ ],
+ "attendance": 6516,
+ "weather": "Snow flurries on frozen ground, high of 33 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Fritz Amstutz",
+ "out": {
+  "HOU": [
+   69,
+   36
+  ],
+  "TOL": [
+   37
+  ]
+ },
+ "book": "Houston-at-Toledo-1952-11-30"
+}

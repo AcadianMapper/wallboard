@@ -1,0 +1,65 @@
+{
+ "away": "TOL",
+ "home": "PRO",
+ "seed": 1952122102,
+ "firstReceiver": "PRO",
+ "light": [
+  [
+   0,
+   0.9
+  ]
+ ],
+ "kickoff": "1:30 p.m. EST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 12,
+   "x": "Sal Iannotti had brought out a folding table and was taking orders for 1953."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "The aunts had decorated the bench, and the equipment had to be looked for under it."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "Fritz Amstutz had wished everybody a merry Christmas by position."
+  },
+  {
+   "q": 4,
+   "before": 6,
+   "x": "The south stand was singing, and some of the men on the field had joined in."
+  }
+ ],
+ "attendance": 6084,
+ "weather": "Gray, with a little sleet, high of 40 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Dallas Weems"
+  ],
+  [
+   "Umpire",
+   "Otho Banks"
+  ],
+  [
+   "Head linesman",
+   "Pete Lavergne"
+  ],
+  [
+   "Field judge",
+   "Clyde Hanratty"
+  ],
+  [
+   "Back judge",
+   "Virgil Stamps"
+  ]
+ ],
+ "radio": "Burt Sayles",
+ "out": {
+  "TOL": [],
+  "PRO": []
+ },
+ "book": "Toledo-at-Providence-1952-12-21"
+}

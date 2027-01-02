@@ -1,0 +1,69 @@
+{
+ "away": "HOU",
+ "home": "MIN",
+ "seed": 1952122103,
+ "firstReceiver": "HOU",
+ "light": [
+  [
+   0,
+   0.76
+  ]
+ ],
+ "kickoff": "1:30 p.m. CST",
+ "colour": [
+  {
+   "q": 1,
+   "before": 11,
+   "x": "Satterlee had come after all, in a buffalo coat, and was speaking to nobody."
+  },
+  {
+   "q": 2,
+   "before": 8,
+   "x": "Feed sacks were being passed along the Houston bench and had run out at the guards."
+  },
+  {
+   "q": 3,
+   "before": 9,
+   "x": "The captains had sawn a Christmas tree in place of the log, and there had been complaints about it."
+  },
+  {
+   "q": 4,
+   "before": 7,
+   "x": "Somebody had sent Satterlee a cup of soup with a calendar page floating in it."
+  }
+ ],
+ "attendance": 6413,
+ "weather": "Four inches of packed snow and ice fog, high of 29 degrees",
+ "officials": [
+  [
+   "Referee",
+   "Ted Lasher"
+  ],
+  [
+   "Umpire",
+   "Cy Abernethy"
+  ],
+  [
+   "Head linesman",
+   "Bud Koerner"
+  ],
+  [
+   "Field judge",
+   "Walt Spivey"
+  ],
+  [
+   "Back judge",
+   "Ed Marchand"
+  ]
+ ],
+ "radio": "Swede Nyberg",
+ "out": {
+  "HOU": [
+   69,
+   36,
+   45
+  ],
+  "MIN": []
+ },
+ "book": "Houston-at-Minneapolis-1952-12-21"
+}
